@@ -1,7 +1,7 @@
 {
   "name": "basicmusic",
   "displayName": "Basic Music",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Chord shapes, easier chords with a capo, tunings, strums, a metronome and songs to play.",
   "author": {
     "name": "system operator",
@@ -13,7 +13,7 @@
   "privacyPolicyUrl": "https://basicmusic.app/privacy",
   "keywords": [
     "basicmusic",
-    "education",
+    "education & research",
     "mcp"
   ]
 }
