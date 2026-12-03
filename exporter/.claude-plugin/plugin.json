@@ -1,6 +1,6 @@
 {
-  "name": "exporter",
-  "displayName": "Exporter",
+  "name": "exporter-dev",
+  "displayName": "Exporter.dev",
   "version": "1.0.0",
   "description": "Search and read your Linear and Notion, and see what changed.",
   "author": {
@@ -12,7 +12,7 @@
   "license": "MIT",
   "privacyPolicyUrl": "https://exporter.dev/privacy",
   "keywords": [
-    "exporter",
+    "exporter-dev",
     "productivity",
     "mcp"
   ]

@@ -25,7 +25,7 @@
       "description": "Find, read, save and edit files in your Folder folders: every change is a new version in the file's history, so any of it can be put back."
     },
     {
-      "name": "wander",
+      "name": "wander-md",
       "source": "./wander",
       "description": "Search, read, create and edit notes in Wander: every change is a new version you can undo, and publishing or trashing a note asks you first."
     },
@@ -35,7 +35,7 @@
       "description": "Find free, openly licensed fonts by style, use or language, read a font's weights, license and pairings, and get the CSS that loads them."
     },
     {
-      "name": "exporter",
+      "name": "exporter-dev",
       "source": "./exporter",
       "description": "Search and read your Linear and Notion, see what changed and what a page said before; and with Exporter for Mac, export Apple Notes, Messages and more and read them through its local server."
     },

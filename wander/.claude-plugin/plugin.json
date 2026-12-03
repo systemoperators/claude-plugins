@@ -1,6 +1,6 @@
 {
-  "name": "wander",
-  "displayName": "Wander",
+  "name": "wander-md",
+  "displayName": "Wander.md",
   "version": "0.2.0",
   "description": "Search, read, create and edit notes in Wander.",
   "author": {
@@ -12,7 +12,7 @@
   "license": "MIT",
   "privacyPolicyUrl": "https://wander.md/privacy",
   "keywords": [
-    "wander",
+    "wander-md",
     "productivity",
     "mcp"
   ]
