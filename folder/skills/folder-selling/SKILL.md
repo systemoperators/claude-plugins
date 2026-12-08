@@ -15,7 +15,7 @@ Any file or folder in their folder on Folder: an ebook, music, beats and sample 
 
 A free product needs nothing. A price needs their own Stripe account, connected once on folder.dev › Settings › Payments. Connect Stripe opens Stripe, where they pick their account and allow File Sales by Folder; with no Stripe account, they make one there. Or Use My Own Stripe Key takes a restricted key with Checkout Sessions, Products and Prices set to Write, and Payment Intents and Charges set to Read.
 
-Buyers pay that account directly. Folder never holds the money and takes nothing during the beta; the fee is Stripe's own. The same card asks two things: Stripe takes care of tax (it adds 3.5% to Stripe's fee) or they do it themselves, and whether the price includes tax or adds it on top. This connection cannot connect Stripe or make those choices: send them to the page. Until real payments open on Folder, Stripe connects in test mode: no money moves, and free products work as they will later.
+Buyers pay that account directly. Folder never holds the money and takes nothing during the beta; the fee is Stripe's own. The same card asks two things: Stripe takes care of tax (it adds 3.5% to Stripe's fee) or they do it themselves, and whether the price includes tax or adds it on top. This connection cannot connect Stripe or make those choices: send them to the page.
 
 ## Put it on sale
 
