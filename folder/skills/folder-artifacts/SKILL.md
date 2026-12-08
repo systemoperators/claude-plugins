@@ -12,7 +12,7 @@ Use these when the person asks to publish, keep or share a page you made (a repo
 Write the page as HTML: index.html, with styles, scripts, data and pictures as other files beside it by relative path. publish_artifact keeps them in Artifacts/{name} in their folder on Folder and answers the page's address, folder.dev/artifact/{code}. Only they can open it until they share it. Give it an icon word for its tab, like chart, calendar or recipe, and give them the address.
 
 - In a chat: pass the files in files, text as {path, text} and a picture or a font as {path, base64}, up to 255 files and 20 MB in one call.
-- Where you can run commands, as in Claude Code: zip the page's folder, send the zip with create_upload_link and its one curl, then call publish_artifact with from set to the zip's path. Pass session as $CLAUDE_CODE_SESSION_ID and rex_block as $REX_BLOCK when they are set, so the person can go back to where it was made.
+- Where you can run commands, as in Claude Code: zip the page's folder, send the zip with create_upload_link and its one curl, then call publish_artifact with from set to the zip's path; Folder deletes the zip once its files are in the artifact. A new version where only the page's text changed needs no zip: update_artifact with files [{path: index.html, text}] keeps every other file. Pass session as $CLAUDE_CODE_SESSION_ID and rex_block as $REX_BLOCK when they are set, so the person can go back to where it was made.
 - Over 20 MB: send each file with its own create_upload_link into one folder, then set from to that folder. from may name any folder already in their folder on Folder; it is published where it is.
 
 A version holds up to 511 files and 256 MB; a page or text file up to 16 MB, any other file up to 15 MB.
