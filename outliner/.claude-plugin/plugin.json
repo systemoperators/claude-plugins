@@ -9,7 +9,7 @@
   },
   "homepage": "https://outliner.app",
   "repository": "https://github.com/systemoperators/claude-plugins",
-  "documentationUrl": "https://outliner.app/docs/mcp",
+  "documentationUrl": "https://outliner.app/mcp",
   "supportUrl": "https://outliner.app/contact",
   "privacyPolicyUrl": "https://mcp.outliner.app/privacy",
   "license": "MIT",
