@@ -93,6 +93,11 @@
       "name": "basicmusic",
       "source": "./basicmusic",
       "description": "Chord shapes, easier chords with a capo, tunings, strums, a metronome and songs to play."
+    },
+    {
+      "name": "tinyphone",
+      "source": "./tinyphone",
+      "description": "See and change your family's iPhones from a conversation: put a phone in a mode or another for a while, answer what it asked for, add or remove a contact, and walk through setting up an iPhone or iPad."
     }
   ]
 }

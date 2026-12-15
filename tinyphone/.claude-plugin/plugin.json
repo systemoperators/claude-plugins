@@ -1,0 +1,19 @@
+{
+  "name": "tinyphone",
+  "displayName": "Tinyphone",
+  "version": "1.0.0",
+  "description": "See and change your family's iPhones from a conversation.",
+  "author": {
+    "name": "system operator",
+    "url": "https://systemoperator.com"
+  },
+  "homepage": "https://tinyphone.app/docs/mcp",
+  "repository": "https://github.com/systemoperators/claude-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://tinyphone.app/privacy",
+  "keywords": [
+    "tinyphone",
+    "productivity",
+    "mcp"
+  ]
+}
