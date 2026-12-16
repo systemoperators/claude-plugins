@@ -4,7 +4,7 @@ Tinyphone sets up a kid's or a parent's iPhone with a Mac, once, so the phone ke
 
 Ask Claude what mode a phone is in, put a phone in Kid, Essentials, Dumbphone or Easy, give a phone another mode for an hour, answer what a phone asked for, or add someone it can call. Every change shows in the phone's History with who made it, and removing a contact always asks you first.
 
-It needs Tinyphone for Mac to set a phone up, and Change From Anywhere turned on for changes to reach the phone in seconds; any other phone takes them the next time it is plugged into your Mac. Tinyphone never reads messages, photos or where someone is.
+It needs Tinyphone for Mac to set a phone up, and Wireless Changes turned on for changes to reach the phone in seconds; any other phone takes them the next time it is plugged into your Mac. Tinyphone never reads messages, photos or where someone is.
 
 ## What the plugin holds
 

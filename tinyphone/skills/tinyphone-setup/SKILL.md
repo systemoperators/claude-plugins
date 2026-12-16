@@ -29,7 +29,7 @@ Use this when someone wants to set up a phone or an iPad with Tinyphone, asks ho
 ## changing it after
 
 - plugged into the Mac: change the mode or its apps and apply; seconds, no erase
-- from anywhere: in Tinyphone for Mac, Add to My Account, then Turn On Change From Anywhere. After that the phone changes from tinyphone.app, the iPhone app and here, within seconds, and it can ask for more time or an app
+- from anywhere: in Tinyphone for Mac, Add to My Account, then Turn On Wireless Changes. After that the phone changes from tinyphone.app, the iPhone app and here, within seconds, and it can ask for more time or an app
 - when it is done, call list_phones: the new phone shows with its mode
 
 ## undo

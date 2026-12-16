@@ -18,5 +18,5 @@ Tinyphone gives each iPhone in a family only the apps chosen for it. A phone is 
 - change_mode puts a mode on: one the phone has, or one of Tinyphone's it does not have yet, made and put on
 - switch_mode_for_a_while puts another mode on for 15 minutes, an hour or 3 hours, then the phone goes back by itself
 - add_contact adds someone the phone can call or text; remove_contact takes two calls: the first gives a confirm code, ask the person, and only after they say yes call again with it
-- say back what changed and when the phone gets it: a phone with Change From Anywhere within seconds, any other the next time it is plugged into the family's Mac
+- say back what changed and when the phone gets it: a phone with Wireless Changes within seconds, any other the next time it is plugged into the family's Mac
 - send_feedback, when they ask to tell the people who make Tinyphone something, or a tool could not do what they asked: a sentence or two, never the conversation or anything personal
