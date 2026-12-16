@@ -10,7 +10,8 @@ Allow Read and File, and it can also suggest a category for a row, which waits f
 
 - one MCP server, Bigmission, at https://mcp.bigmission.com/mcp over streamable HTTP. Connecting opens Bigmission's own sign-in page (OAuth 2.1); the plugin carries no key, token or password
 - skills, which tell Claude how to use its tools:
-  - bigmission: Answer questions about a company's books from Bigmission: cash, rows, statements, products, tax, dates and documents, and suggest categories or keep receipts when the person allows it.
+  - bigmission: Answer questions about a company's books from Bigmission: cash, rows, statements, products, tax, dates and documents, and suggest categories or keep receipts when the person allows it. Use when the person asks about their company's money.
+  - close-the-month: Walk the person through closing a month of their books with Bigmission: what is left to file, what waits on them, the month in figures, then where to lock it. Use when the person asks to close a month or get their books ready for their accountant.
 
 ## Install
 
