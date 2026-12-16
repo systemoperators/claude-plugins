@@ -1,6 +1,6 @@
 # Tinysend
 
-Read how your newsletter issues did, who subscribed and who opened. Turn notes into a draft, change it, and send it when you ask: tinysend asks before every send, every new subscriber and every removal, and a sent email cannot be taken back. Your tinysend address gets a new label per site, so Claude can fill in a sign-up form and read the code the site sends, and only mail to a label is readable.
+Read how your newsletter issues did, who subscribed and who opened. Turn notes into a draft, change it, and send it when you ask: tinysend asks before every send, every new subscriber and every removal, and a sent email cannot be taken back.
 
 ## What the plugin holds
 
