@@ -1,6 +1,6 @@
 ---
-name: supersurf
-description: Answer where and when to surf, a spot's forecast and tides, and the surf schools near it, from Supersurf's forecasts.
+name: supersurf-forecast
+description: Answer where and when to surf, a spot's forecast and tides, and the surf schools near it, from Supersurf's forecasts. Use when the person asks where or when to surf, how the waves or wind look at a spot, when the tide turns, or where to take a lesson or rent a board.
 ---
 
 # Surf with Supersurf
@@ -15,8 +15,6 @@ send_feedback tells the people who make Supersurf what was wrong or missing, onl
 
 ## Available tools
 
-Generated from ops-registry.json: 7 tools. Only v1 operations are available.
-
 | Read tool | Returns |
 |---|---|
 | search_surf_spots | surf spots whose name, town, area or country match the words in any order, plurals, case or a typo: each with its id, name, town, country, kind (beach break, reef, point) and which way it faces; the closest names when nothing matches; at most 50 |
@@ -26,6 +24,6 @@ Generated from ops-registry.json: 7 tools. Only v1 operations are available.
 | get_tide_times | a spot's high and low tides for the coming days (at most 14) in its own time zone, with heights, worked out from the tide constants of the nearest station; says so where there is none |
 | list_surf_schools | surf schools, board rentals and surf shops within 2 km of a spot, each with its name, kind, distance, address and link where known, from Apple Maps' places |
 
-| Write tool | Action | Operation | Approval |
-|---|---|---|---|
-| send_feedback | send | Send feedback | No extra approval |
+| Write tool | What it does | Asks first |
+|---|---|---|
+| send_feedback | Send feedback | No |

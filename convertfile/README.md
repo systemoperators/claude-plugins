@@ -4,9 +4,9 @@ Convertfile turns a file into the version you need: a photo into a JPG or a PDF,
 
 ## What the plugin holds
 
-- one MCP server, Convertfile, at https://mcp.convertfile.io/mcp over streamable HTTP. Connecting opens Convertfile's own sign-in page (OAuth 2.1); the plugin carries no key, token or password
+- one MCP server, Convertfile, at https://mcp.convertfile.io/mcp over streamable HTTP. It needs no account and no sign-in; the plugin carries no key, token or password
 - skills, which tell Claude how to use its tools:
-  - convertfile: Answer what a file format is and how a conversion goes in the Convertfile app: what it keeps and loses, the settings, the steps and whether it is free.
+  - convertfile-conversions: Answer what a file format is and how a conversion goes in the Convertfile app: what it keeps and loses, the settings, the steps and whether it is free. Use when the person asks what a file format is, whether a file can be opened or converted, or how to turn one format into another on a Mac, iPhone or iPad.
 
 ## Install
 

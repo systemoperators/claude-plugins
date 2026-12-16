@@ -1,7 +1,7 @@
 {
   "name": "convertfile",
   "displayName": "Convertfile",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "What a file format is and how a conversion goes, from the Convertfile app.",
   "author": {
     "name": "system operator",

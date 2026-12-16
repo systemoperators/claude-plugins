@@ -1,11 +1,11 @@
 ---
 name: bloodwork-reference
-description: "Look up blood tests in the Bloodwork reference: what a marker measures, its published reference ranges, the tests in a panel and the tests followed for a condition."
+description: "Look up blood tests in the Bloodwork reference: what a marker measures, its published reference ranges, the tests in a panel and the tests followed for a condition. Use when the person asks what a blood test or marker measures, its usual ranges or LOINC code, which tests a lab panel holds, or which tests are followed for a condition."
 ---
 
 # Use the Bloodwork reference
 
-Use it when someone asks about a blood test, a marker, a lab panel or a condition: what a marker measures, its usual reference ranges, its LOINC code, what a high or low value can be associated with, which tests a panel holds, or which tests are followed for a condition. Weather, general writing and anything that is not about blood tests do not need it.
+Use it for questions about a blood test, a lab panel or a condition. It says what a marker measures, its usual reference ranges and LOINC code, and what a high or low value can be associated with. It also lists the tests in a panel and the tests followed for a condition. Weather, general writing and anything that is not about blood tests do not need it.
 
 Find the slug first with search_reference (a name, an abbreviation, a slug or a LOINC or ICD-10 code), then read the page with get_biomarker, get_panel or get_condition. Every answer is the page's own words with the page's link; pass the link on.
 

@@ -6,7 +6,7 @@ Superpass tells you where the chip is in your passport or ID card and how to hol
 
 - one MCP server, Superpass, at https://mcp.superpass.me/mcp over streamable HTTP. It needs no account and no sign-in; the plugin carries no key, token or password
 - skills, which tell Claude how to use its tools:
-  - superpass: Answer where the chip is in a passport or ID card, and how to hold an iPhone to read it, from Superpass's research.
+  - superpass-passport: Answer where the chip is in a passport or ID card, and how to hold an iPhone to read it, from Superpass's research. Use when the person asks where the chip is in their passport or ID card, why their iPhone will not read it, or which countries Superpass covers.
 
 ## Install
 

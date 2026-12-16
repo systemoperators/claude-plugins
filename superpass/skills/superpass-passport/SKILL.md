@@ -1,6 +1,6 @@
 ---
-name: superpass
-description: Answer where the chip is in a passport or ID card, and how to hold an iPhone to read it, from Superpass's research.
+name: superpass-passport
+description: Answer where the chip is in a passport or ID card, and how to hold an iPhone to read it, from Superpass's research. Use when the person asks where the chip is in their passport or ID card, why their iPhone will not read it, or which countries Superpass covers.
 ---
 
 # Where the chip is, with Superpass
@@ -15,13 +15,11 @@ send_feedback tells the people who make Superpass what failed or was missing, on
 
 ## Available tools
 
-Generated from ops-registry.json: 3 tools. Only v1 operations are available.
-
 | Read tool | Returns |
 |---|---|
 | list_countries | the countries Superpass has researched, each with its code, its name and where the chip is in its passport in a few words; only the ones whose name has the words, when given |
 | get_chip_location | where the chip is in that country's passport and how to hold an iPhone to read it, the older design if one is still valid, whether its ID card has a chip an iPhone reads and what opens it, the source the answer comes from and how sure it is, and the page on superpass.me |
 
-| Write tool | Action | Operation | Approval |
-|---|---|---|---|
-| send_feedback | send | Send feedback | No extra approval |
+| Write tool | What it does | Asks first |
+|---|---|---|
+| send_feedback | Send feedback | No |
