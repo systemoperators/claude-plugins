@@ -10,8 +10,8 @@ Connect your Wander account and choose which vaults Claude can access.
 
 - one MCP server, Wander.md, at https://mcp.wander.md/mcp over streamable HTTP. Connecting opens Wander.md's own sign-in page (OAuth 2.1); the plugin carries no key, token or password
 - skills, which tell Claude how to use its tools:
-  - wander-notes: Search, read, create, edit and organize Wander notes, attach images, inspect history, undo changes and publish when asked.
-  - wander-onboarding: Connect to Wander and choose a vault on first use, explaining how writes and undo work.
+  - wander-notes: Searches, reads, creates, edits and organizes Wander notes, keeps images and files in a vault, shows history, undoes changes, and publishes or deletes a note when asked. Use when the person asks what they wrote, or asks to save, change, move, restore, publish or delete notes in Wander.
+  - wander-onboarding: Starts a person on Wander: lists the vaults this connection can see, offers a new vault when there is none, and says how writes and undo work. Use when the person first asks about Wander or their notes, or when no vault is known yet.
 
 ## Install
 

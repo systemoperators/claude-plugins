@@ -1,6 +1,6 @@
 ---
 name: folder-websites
-description: Put a folder from Folder online as a website, at a free name on folder.dev or at a domain the person owns, and take it down.
+description: Put a folder from Folder online as a website, at a free name on folder.dev or at a domain the person owns, and take it down. Use when the person asks to put a site, a portfolio or a folder of pages on the web, or to take one down.
 ---
 
 # Put a folder online as a website
@@ -20,6 +20,6 @@ list_domains lists their websites and domains, what each shows, whether it is li
 
 ## Publish and take down
 
-publish_site takes the folder, the path of the site's folder inside it, and domain: one of theirs, a free name, or left out for the name Folder offers. The first call says who will be able to open it and answers a confirm code. Ask the person, and only after they say yes call again with that code. Give them the address it returns.
+publish_site takes the folder, the path of the site's folder inside it, and domain: one of theirs, a free name, or left out for the name Folder offers. It asks first, and its first call says who will be able to open the website. A tool that asks first never acts on its first call. That call answers what would happen and a confirm code: tell the person in plain words, and call again with the same arguments and confirm set to that code only after they say yes. Where the app asks the person in a form instead, their Yes there lets the call go on. Give them the address it returns.
 
 unpublish_site takes a website down the same way. The folder and its files stay; a free name is let go, and their own domain shows their share links and shop again. Removing a domain from Folder is done in Settings › Domains on folder.dev.

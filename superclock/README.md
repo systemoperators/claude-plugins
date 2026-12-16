@@ -12,9 +12,9 @@ A limit made here counts once you pick its apps in Superclock on your iPhone. It
 
 - one MCP server, Superclock, at https://mcp.superclock.app/mcp over streamable HTTP. Connecting opens Superclock's own sign-in page (OAuth 2.1); the plugin carries no key, token or password
 - skills, which tell Claude how to use its tools:
-  - superclock-alarms: Set, change and remove real alarms on the person's iPhone with Superclock.
-  - superclock-limits: What Superclock cannot do, so an agent says so instead of pretending.
-  - superclock-onboarding: Set up Superclock: connect it, then check an iPhone is signed in.
+  - superclock-alarms: Set, change and remove real alarms on the person's iPhone with Superclock, start and stop timers, set limits on time in apps, see and undo changes, and send feedback. Use when the person asks for an alarm or to be woken at a time, a timer, a limit on their time in apps, what changed on their alarms, or to undo a change.
+  - superclock-cannot-do: What Superclock cannot do, so an assistant says so instead of pretending. Use when the person asks Superclock to pick the apps a limit counts, read their texts, calendar, Health or contacts, ring for a missed call, ring someone else's phone, or pay for a feature.
+  - superclock-onboarding: Set up Superclock: connect it, then check an iPhone (or, for timers, a Mac) is signed in. Use when the person first connects Superclock, asks what it can do, or a tool answers that no iPhone or Mac is signed in.
 
 ## Install
 

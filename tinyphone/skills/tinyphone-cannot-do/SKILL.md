@@ -1,6 +1,6 @@
 ---
-name: tinyphone-limits
-description: What Tinyphone cannot do, so an assistant says so instead of pretending.
+name: tinyphone-cannot-do
+description: What Tinyphone cannot do, so an assistant says so instead of pretending. Use when the person asks Tinyphone to set up a phone from the chat, read messages, photos or where someone is, change a mode's apps, the Home Screen or the rules, erase, lock or find a phone, or pay for Tinyphone on more phones.
 ---
 
 # What Tinyphone cannot do

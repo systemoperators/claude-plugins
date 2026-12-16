@@ -1,6 +1,6 @@
 ---
 name: tinyphone-phones
-description: "See and change a family's iPhones with Tinyphone: their modes, apps, requests and contacts."
+description: "See and change a family's iPhones with Tinyphone: their modes, apps, requests and contacts. Use when the person asks what mode a phone is in or what it has, wants to put a mode on for good or for a while, answer what a phone asked for, or add or remove someone a phone can call."
 ---
 
 # Tinyphone phones
@@ -17,6 +17,9 @@ Tinyphone gives each iPhone in a family only the apps chosen for it. A phone is 
 
 - change_mode puts a mode on: one the phone has, or one of Tinyphone's it does not have yet, made and put on
 - switch_mode_for_a_while puts another mode on for 15 minutes, an hour or 3 hours, then the phone goes back by itself
-- add_contact adds someone the phone can call or text; remove_contact takes two calls: the first gives a confirm code, ask the person, and only after they say yes call again with it
+- add_contact adds someone the phone can call or text; remove_contact takes someone off, and asks first
+- switch_mode_for_a_while and add_contact need Wireless Changes on that phone; for any other phone the answer says how to turn it on: say that
 - say back what changed and when the phone gets it: a phone with Wireless Changes within seconds, any other the next time it is plugged into the family's Mac
 - send_feedback, when they ask to tell the people who make Tinyphone something, or a tool could not do what they asked: a sentence or two, never the conversation or anything personal
+
+A tool that asks first never acts on its first call. That call answers what would happen and a confirm code: tell the person in plain words, and call again with the same arguments and confirm set to that code only after they say yes. Where the app asks the person in a form instead, their Yes there lets the call go on.

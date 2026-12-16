@@ -7,6 +7,7 @@ Exporter keeps your Linear issues, projects and documents and your Notion pages 
 - one MCP server, Exporter.dev, at https://mcp.exporter.dev/mcp over streamable HTTP. Connecting opens Exporter.dev's own sign-in page (OAuth 2.1); the plugin carries no key, token or password
 - skills, which tell Claude how to use its tools:
   - exporter-linear-notion: Search and read the person's Linear and Notion through Exporter's tools, see what changed and what a page said before. Use when asked about Linear issues, projects or documents, Notion pages or databases, what changed today or this week, or an earlier version of a spec.
+  - exporter-onboarding: Starts a person on Exporter's Linear and Notion connection: checks which workspaces it can read and says how to add one when there are none. Use when the person first asks about Exporter, or about their Linear or Notion here and no workspace is known yet.
 
 ## Install
 

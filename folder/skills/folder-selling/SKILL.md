@@ -1,6 +1,6 @@
 ---
 name: folder-selling
-description: "Sell or give away files and folders from Folder: connect Stripe, what can be sold, prices, free downloads and emails, previews, changes, and how a product did."
+description: "Sell or give away files and folders from Folder: connect Stripe, what can be sold, prices, free downloads and emails, previews, changes, and how a product did. Use when the person asks to sell or give away something they made, to set up payments, or how a product sold."
 ---
 
 # Sell or give away files and folders
@@ -27,7 +27,7 @@ sell_file puts one file on its own page; sell_folder puts a whole folder there, 
 - show: what buyers see before paying: watermark (PREVIEW across each photo, the default), plain, small, blurred, or names only. video_seconds plays 0, 10 or 30 seconds of a video.
 - For a folder: layout grid or list, and later_files included (files added later reach buyers, the default) or snapshot.
 
-The first call says what will be public and answers a confirm code. Ask the person, and only after they say yes call again with that code. Give them the link it returns.
+sell_file and sell_folder ask first, and the first call says what will be public. A tool that asks first never acts on its first call. That call answers what would happen and a confirm code: tell the person in plain words, and call again with the same arguments and confirm set to that code only after they say yes. Where the app asks the person in a form instead, their Yes there lets the call go on. Give them the link it returns.
 
 ## After it is on sale
 

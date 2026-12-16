@@ -1,6 +1,6 @@
 ---
 name: folder-sharing
-description: "Share a file or a folder from Folder with a link: anyone with the link, a password, anyone, an end date; stop a link; and where company sharing and invites are set."
+description: "Share a file or a folder from Folder with a link: anyone with the link, a password, anyone, an end date; stop a link; and where company sharing and invites are set. Use when the person asks for a link someone else can open, or asks to stop one."
 ---
 
 # Share a file or a folder
@@ -17,7 +17,7 @@ create_share_link makes a link to a file, or to a folder and everything in it. P
 
 name is a short name for the address: lowercase letters, digits and hyphens. expires_in_days is 1 to 365; left out, the link opens until they stop it.
 
-The first call says who will be able to open it and answers a confirm code. Ask the person, and only after they say yes call again with the same choices and that code. Give them the link it returns.
+create_share_link asks first, and its first call says who will be able to open the link. A tool that asks first never acts on its first call. That call answers what would happen and a confirm code: tell the person in plain words, and call again with the same arguments and confirm set to that code only after they say yes. Where the app asks the person in a form instead, their Yes there lets the call go on. Give them the link it returns.
 
 ## Stop a link
 

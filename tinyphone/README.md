@@ -10,10 +10,10 @@ It needs Tinyphone for Mac to set a phone up, and Wireless Changes turned on for
 
 - one MCP server, Tinyphone, at https://mcp.tinyphone.app/mcp over streamable HTTP. Connecting opens Tinyphone's own sign-in page (OAuth 2.1); the plugin carries no key, token or password
 - skills, which tell Claude how to use its tools:
-  - tinyphone-limits: What Tinyphone cannot do, so an assistant says so instead of pretending.
-  - tinyphone-onboarding: Connect Tinyphone, then show the family's phones, or start setting one up when there are none.
-  - tinyphone-phones: See and change a family's iPhones with Tinyphone: their modes, apps, requests and contacts.
-  - tinyphone-setup: Walk a person through setting up an iPhone or iPad with Tinyphone for Mac, step by step, then changing it from anywhere.
+  - tinyphone-cannot-do: What Tinyphone cannot do, so an assistant says so instead of pretending. Use when the person asks Tinyphone to set up a phone from the chat, read messages, photos or where someone is, change a mode's apps, the Home Screen or the rules, erase, lock or find a phone, or pay for Tinyphone on more phones.
+  - tinyphone-onboarding: Connect Tinyphone, then show the family's phones, or start setting one up when there are none. Use when the person first connects Tinyphone, asks what it can do, or has no phones in it yet.
+  - tinyphone-phones: See and change a family's iPhones with Tinyphone: their modes, apps, requests and contacts. Use when the person asks what mode a phone is in or what it has, wants to put a mode on for good or for a while, answer what a phone asked for, or add or remove someone a phone can call.
+  - tinyphone-setup: Walk a person through setting up an iPhone or iPad with Tinyphone for Mac, step by step, then changing it from anywhere. Use when someone wants to set up a phone or an iPad with Tinyphone, asks how setup works, or the family has no phones yet.
 
 ## Install
 

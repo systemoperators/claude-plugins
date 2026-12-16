@@ -1,6 +1,6 @@
 ---
 name: folder-onboarding
-description: "Start with Folder: the folders this connection reaches, reading or changing, connecting again, guest folders, the apps, and undo."
+description: "Start with Folder: the folders this connection reaches, reading or changing, connecting again, guest folders, the apps, and undo. Use when the person first uses Folder here, asks what Folder can reach or do, or no folder is listed."
 ---
 
 # Start using Folder

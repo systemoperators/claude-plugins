@@ -6,8 +6,8 @@ Read how your newsletter issues did, who subscribed and who opened. Turn notes i
 
 - one MCP server, Tinysend, at https://mcp.tinysend.com/mcp over streamable HTTP. Connecting opens Tinysend's own sign-in page (OAuth 2.1); the plugin carries no key, token or password
 - skills, which tell Claude how to use its tools:
-  - tinysend-newsletters: Read how newsletters and issues did, write and edit drafts, send when asked, and manage subscribers in tinysend.
-  - tinysend-onboarding: Start with tinysend: find the newsletters this connection may use and explain what sending does.
+  - tinysend-newsletters: Read how tinysend newsletters and issues did, start a newsletter, write and edit drafts, send an issue, and add, import or remove subscribers. Use when the person asks about their newsletters, their issues or their subscribers, or asks to start a newsletter, write, change or send an issue, or bring in a list of subscribers.
+  - tinysend-onboarding: Start with tinysend: find the newsletters this connection may use, offer to start one when there are none, and say what sending does. Use when the person first connects tinysend, asks what it can do, or has no newsletter yet.
 
 ## Install
 

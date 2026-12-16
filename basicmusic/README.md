@@ -16,9 +16,10 @@ No account, no ads. Every answer links to basicmusic.app and to the Basic Music 
 
 - one MCP server, Basic Music, at https://mcp.basicmusic.app/mcp over streamable HTTP. It needs no account and no sign-in; the plugin carries no key, token or password
 - skills, which tell Claude how to use its tools:
-  - basicmusic-chord-helper: Answer chord questions in plain words: how to play a chord, why F is hard, capo or transpose, what a shape is called, what a chord name means, with the Basic Music tools.
-  - basicmusic-learn-a-song: Learn or play a song on guitar, ukulele, bass, mandolin, banjo or piano the way a teacher would: the easiest chords with a capo, the hardest change first, the strum and a tempo that climbs, with the Basic Music tools.
-  - basicmusic-practice-routine: Plan a daily practice routine on guitar, ukulele or piano from the minutes someone has: tuning, a warm-up, one-minute chord changes, a strum and a song, with the Basic Music tools.
+  - basicmusic-chord-helper: Answer chord questions in plain words: how to play a chord, why F is hard, capo or transpose, what a shape is called, what a chord name means, with the Basic Music tools. Use when someone asks how to play a chord, what a chord or shape is called, whether to use a capo or transpose, or what notes a tuning has.
+  - basicmusic-learn-a-song: Learn or play a song on guitar, ukulele, bass, mandolin, banjo or piano the way a teacher would: the easiest chords (with a capo on a fretted instrument), the hardest change first, a strum on guitar, ukulele or bass, and a tempo that climbs, with the Basic Music tools. Use when someone wants to learn or play a song, gives a song's chords, or asks for a song to play.
+  - basicmusic-onboarding: Start with Basic Music: no account to set up, which instrument they play, and the first things to ask for. Use when the person first uses Basic Music, asks what it can do, or names an instrument without a question yet.
+  - basicmusic-practice-routine: Plan a daily practice routine from the minutes someone has, with the Basic Music tools: on guitar or ukulele, tuning, a warm-up, one-minute chord changes, a strum and a song; on piano, a warm-up, chord changes and a song. Use when someone asks what to practise, how to get better at their instrument, or wants a routine for the minutes they have.
 
 ## Install
 

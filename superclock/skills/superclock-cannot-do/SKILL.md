@@ -1,6 +1,6 @@
 ---
-name: superclock-limits
-description: What Superclock cannot do, so an agent says so instead of pretending.
+name: superclock-cannot-do
+description: What Superclock cannot do, so an assistant says so instead of pretending. Use when the person asks Superclock to pick the apps a limit counts, read their texts, calendar, Health or contacts, ring for a missed call, ring someone else's phone, or pay for a feature.
 ---
 
 # What Superclock cannot do
