@@ -14,7 +14,8 @@ It cannot install fonts on your computer, name the font in a picture, or find pa
 
 - one MCP server, OnlyFonts, at https://mcp.onlyfonts.ai/mcp over streamable HTTP. It needs no account and no sign-in; the plugin carries no key, token or password
 - skills, which tell Claude how to use its tools:
-  - onlyfonts-fonts: Choose, pair and set free fonts for a project the way a good designer would, with sources, and give the code to use them, with the onlyfonts tools.
+  - onlyfonts-fonts: Choose, pair and set free fonts and icons for a project the way a good designer would, with sources, and give the code to use them, with the OnlyFonts tools. Use when someone wants a font or an icon for something they make (a site, an app, a document, slides, a menu, a logo), asks what pairs with a font or how to set text, or wants the code that loads fonts.
+  - onlyfonts-onboarding: Start with OnlyFonts: no account or sign-in, the first call for a font or an icon, and what it cannot do. Use when the person first connects OnlyFonts or asks what it can do.
 
 ## Install
 

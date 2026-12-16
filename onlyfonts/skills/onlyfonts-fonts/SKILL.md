@@ -1,18 +1,18 @@
 ---
 name: onlyfonts-fonts
-description: Choose, pair and set free fonts for a project the way a good designer would, with sources, and give the code to use them, with the onlyfonts tools.
+description: Choose, pair and set free fonts and icons for a project the way a good designer would, with sources, and give the code to use them, with the OnlyFonts tools. Use when someone wants a font or an icon for something they make (a site, an app, a document, slides, a menu, a logo), asks what pairs with a font or how to set text, or wants the code that loads fonts.
 ---
 
 # Choosing, pairing and setting fonts with OnlyFonts
 
-Use this when someone wants a font for something they make: a site, an app, a document, slides, a menu, a logo. Use it too when they ask what pairs with a font, how to set text, or for the code that loads fonts. Each rule ends with a source number such as (S10); references/sources.md names the source and its link.
+Each rule ends with a source number such as (S10); references/sources.md names the source and its link.
 
 ## The tools
 
-- search_fonts: free families from the OnlyFonts catalog for the person's words. category narrows to sans-serif, serif, monospace, display or handwriting; language keeps families that fully cover a language or script.
+- search_fonts: free families from the OnlyFonts catalog for the person's words. category narrows to sans-serif, serif, monospace, display or handwriting; language keeps families that fully cover a language or script. limit is 1 to 20; leave it out for the default of 8.
 - get_font: one family's styles (weights and italics), designer, license, the languages it fully covers, its measures (x-height, width, stroke contrast, classification), computed pairings and look-alikes.
 - get_font_css: one stylesheet link and the font-family lines for up to four families, with the weights and italics asked for, and the same ready for Next.js and Tailwind CSS.
-- search_icons: icons from six open sets (Lucide, Heroicons, Material Symbols, Phosphor, Pierre, Tabler) as SVG in a color and style, with each set's license line and React code. Pick one set for a whole design, and one whose stroke weight sits well beside the type.
+- search_icons: icons from six open sets (Lucide, Heroicons, Material Symbols, Phosphor, Pierre, Tabler) as SVG in a color and style, with each set's license line and React code. limit is 1 to 20; leave it out for the default of 6. Pick one set for a whole design, and one whose stroke weight sits well beside the type.
 - Every catalog font is under an open license and free for any use, commercial too. The tools cannot install fonts on a computer, and they know nothing about paid fonts or the fonts a person already has.
 
 ## Steps
