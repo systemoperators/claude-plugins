@@ -60,6 +60,11 @@
       "description": "Ask your company's books: the cash, the ledger, statements, money by product, taxes and dates, from Bigmission."
     },
     {
+      "name": "jarkeeper",
+      "source": "./jarkeeper",
+      "description": "Ask how your App Store apps are doing and whether your last change worked, from Apple's own numbers in jarkeeper."
+    },
+    {
       "name": "tinysend",
       "source": "./tinysend",
       "description": "Write, send and follow your tinysend newsletters."

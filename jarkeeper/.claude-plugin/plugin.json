@@ -1,0 +1,19 @@
+{
+  "name": "jarkeeper",
+  "displayName": "jarkeeper",
+  "version": "0.1.0",
+  "description": "Ask how your App Store apps are doing and whether your last change worked, from Apple's own numbers in jarkeeper.",
+  "author": {
+    "name": "system operator",
+    "url": "https://systemoperator.com"
+  },
+  "homepage": "https://jarkeeper.com/docs/chatgpt-and-claude",
+  "repository": "https://github.com/systemoperators/claude-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://jarkeeper.com/privacy",
+  "keywords": [
+    "jarkeeper",
+    "data & analytics",
+    "mcp"
+  ]
+}

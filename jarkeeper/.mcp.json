@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "jarkeeper": {
+      "type": "http",
+      "url": "https://mcp.jarkeeper.com/mcp"
+    }
+  }
+}
