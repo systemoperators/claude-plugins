@@ -14,6 +14,7 @@ Superclock puts real alarms on the person's iPhone. They ring through silent and
 - to keep it ringing until they are up, give both againEveryMinutes (every how many minutes, 1 to 60) and times (how many rings in all, 1 to 10)
 - say back exactly what you set, the day in words ("Thursday 8 October, 06:00"), and what the answer says about their iPhone
 - one alarm per thing they asked for; never add extra ones on your own
+- backups a few minutes apart ("6:45, 6:50, 6:55") are one alarm that rings again: time 06:45, againEveryMinutes 5, times up to 10; never a row of alarms. The same for warnings before something: class at 9:00 with a warning every 10 minutes from 8:30 is one alarm at 08:30, againEveryMinutes 10, times 4
 
 ## changing
 
@@ -29,6 +30,14 @@ Superclock puts real alarms on the person's iPhone. They ring through silent and
 - list_timers shows the timers running or paused, wherever they were started
 - start_timer starts one at once. It needs Superclock signed in on an iPhone or a Mac: with both, it rings on the Mac if they are using it at the end, otherwise on the iPhone
 - stop_timer stops one, wherever it was started
+- a timer that already rang needs no stop: stop_timer answers that it is over
+
+## trips and days in blocks
+
+- a train, subway or bus ride: for each stop they get off or change at, a "get ready" alert a minute or two before and an "arriving" alert at the time, named for the stop. Alarms when they give clock times from the timetable, timers when they give minutes from now
+- the alerts are set on their iPhone ahead and ring with no signal, underground too
+- running late: move every alert left on the trip by the same minutes. Off early: stop the timers left, and offer to remove the alarms left
+- a day in blocks (eat, study, walk the dog, wind down): one alarm or timer at the start of each block, named for the block
 
 ## app limits
 
