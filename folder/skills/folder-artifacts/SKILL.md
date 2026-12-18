@@ -31,4 +31,4 @@ People leave numbered notes on the page (#1, #2), each pinned to the words they 
 
 Read it with get_artifact first: it gives base_version and the files. update_artifact saves the next version from that one, with a one-line summary, and answers naming the notes it settles (#2). Small changes go as edits (old text that appears once in the file, and the new text), whole files as files, and files to delete in remove; a zip through from replaces them all. When someone saved a newer version, it is refused: read again. When the change answers a note, reply_to_artifact_note says what you did, under the note, and resolves it.
 
-list_artifacts lists their pages with each address and who can open it. Report an address or a version only after the tool answers with it.
+list_artifacts lists their pages with each address and who can open it, and list_visits how many people opened each. Report an address or a version only after the tool answers with it.

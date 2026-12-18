@@ -31,7 +31,7 @@ sell_file and sell_folder ask first, and the first call says what will be public
 
 ## After it is on sale
 
-The page always gives the newest version of the file: they change it in their folder. list_products lists what they sell, with each link. update_product changes the words, price, pictures, preview, whether it shows on their page (show_on_page), and whether buyers get an email when it changes (email_updates). unpublish_product stops it; buyers who paid keep their download. Both ask first the same way. list_sales answers how one did, with the count and the total earned.
+The page always gives the newest version of the file: they change it in their folder. list_products lists what they sell, with each link. update_product changes the words, price, pictures, preview, whether it shows on their page (show_on_page), and whether buyers get an email when it changes (email_updates). unpublish_product stops it; buyers who paid keep their download. Both ask first the same way. list_sales answers how one did, with the count and the total earned, and list_visits how many people opened its page.
 
 Refunds are made in their Stripe Dashboard, and a refunded buyer's download stops. Versions such as Personal and Commercial licenses, and discount codes, are added on the product's Edit on folder.dev.
 

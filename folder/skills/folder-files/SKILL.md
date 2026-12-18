@@ -44,6 +44,7 @@ Deleting, moving and renaming files are not available. Say so and point to Finde
 | get_artifact | one artifact: its address, who can open it, its files, and every version with who made it, why, and the notes it answered |
 | list_artifact_notes | the artifact's notes (numbered, each with the quote it is pinned to, the version it was made on, its state and every reply) and its chat |
 | list_domains | each free name on folder.dev and each of their own domains: its address, what it shows (a website from a folder, or their share links and shop), whether it is live, what is wrong, and the DNS records still to add; how many free names are left, whether they have Folder Pro, and the free name offered for a new website |
+| list_visits | how many people opened each of their websites, share links, artifacts and product pages, with opens, people a day and where they came from |
 
 | Write tool | What it does | Asks first |
 |---|---|---|

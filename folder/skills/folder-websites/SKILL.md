@@ -23,3 +23,5 @@ list_domains lists their websites and domains, what each shows, whether it is li
 publish_site takes the folder, the path of the site's folder inside it, and domain: one of theirs, a free name, or left out for the name Folder offers. It asks first, and its first call says who will be able to open the website. A tool that asks first never acts on its first call. That call answers what would happen and a confirm code: tell the person in plain words, and call again with the same arguments and confirm set to that code only after they say yes. Where the app asks the person in a form instead, their Yes there lets the call go on. Give them the address it returns.
 
 unpublish_site takes a website down the same way. The folder and its files stay; a free name is let go, and their own domain shows their share links and shop again. Removing a domain from Folder is done in Settings › Domains on folder.dev.
+
+list_visits says how many people opened each website.

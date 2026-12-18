@@ -23,6 +23,10 @@ create_share_link asks first, and its first call says who will be able to open t
 
 revoke_share stops every link to a file, and asks first the same way. The file itself is never touched. Shared Links, on folder.dev and in the Folder apps, lists every link they made and the ones that ended.
 
+## Who opened it
+
+list_visits says how many people opened each of their links, websites, artifacts and product pages, over 7, 30 or 90 days. A person counts once a day; their own opens and bots are not counted.
+
 ## Set outside this chat
 
 - Anyone at a company: only people signed in to Folder with an email at the company's domain, never free mail like gmail.com. They pick it in the file's Share panel on folder.dev. For a page, share_artifact takes it.
