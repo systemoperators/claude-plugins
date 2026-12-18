@@ -1,6 +1,6 @@
 # Convertfile
 
-Convertfile turns a file into the version you need: a photo into a JPG or a PDF, a video into a smaller MP4, a Word file into a PDF, a WAV into an M4A. Drop a picture or a sound in the chat, or give its web address, and Convertfile converts it on its server and answers a download link; both files are deleted after a day. Up to 50 MB a file, no account needed. Ask what a format is and whether Convertfile opens or makes it. Ask how a conversion goes: what it keeps and what it loses, the settings, and whether it is free. Video and documents convert in the Convertfile app on your Mac, iPhone or iPad, where nothing is uploaded: 10 of each are free, then one purchase.
+Convertfile turns a file into the version you need. Drop a picture or a sound in the chat, or give its web address, and Convertfile converts it on its server and answers a download link; both files are deleted after a day. Up to 50 MB a file, no account needed. Ask what a format is and whether Convertfile opens or makes it. Ask how a conversion goes: what it keeps and what it loses, and the settings. Video and documents convert in the Convertfile app on your Mac, iPhone or iPad, where nothing is uploaded.
 
 ## What the plugin holds
 
