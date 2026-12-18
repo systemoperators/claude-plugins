@@ -28,6 +28,11 @@ The person can ask:
 - list_apple_notes_tags: The person asks which tags their notes use, or how many notes carry one.
 - update_apple_notes_tag: The person asks to rename a tag in every note that carries it.
 
+## Writing a note's text
+
+- A blank line is an empty line in the note, the gap the person sees in Notes. Put one wherever the note needs space between two blocks: a picture, its caption, a quote, a table, a heading. Leave none where two lines belong together. Two blank lines are two empty lines.
+- A bare https:// address in the text becomes a link, as [words](https://…) does. In `code` it stays text.
+
 ## What an item says
 
 Every item has id, kind, app, title, url (opens it on any device), updated_at and version; most have in (its folder, list or calendar), people, snippet and icon. Its own fields:
