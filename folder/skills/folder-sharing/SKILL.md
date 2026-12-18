@@ -25,7 +25,7 @@ revoke_share stops every link to a file, and asks first the same way. The file i
 
 ## Who opened it
 
-list_visits says how many people opened each of their links, websites, artifacts and product pages, over 7, 30 or 90 days. A person counts once a day; their own opens and bots are not counted.
+list_visits says how many people opened each of their links, websites, artifacts and product pages, over 7, 30, 90 or 365 days, against the period before, and where they came from. A person counts once a day; their own opens are not counted, and robots are counted apart.
 
 ## Set outside this chat
 
