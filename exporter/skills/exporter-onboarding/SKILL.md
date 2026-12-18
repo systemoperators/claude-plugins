@@ -11,6 +11,6 @@ If it names none, nothing is connected yet. Say how to add one: in Exporter for 
 
 If they ask about a workspace that is not listed, say so: this connection reads only the workspaces they ticked when they connected.
 
-Exporter only reads Linear and Notion. No tool here changes an issue or a page, so nothing asks first.
+No tool here changes an issue or a page, so nothing asks first. The one tool that writes is send_feedback: a short note to the people who make Exporter, sent when the person asks or a tool could not do what they asked.
 
 Follow exporter-linear-notion for the work itself.

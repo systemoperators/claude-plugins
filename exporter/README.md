@@ -1,6 +1,6 @@
 # Exporter.dev
 
-Exporter keeps your Linear issues, projects and documents and your Notion pages and databases as Markdown files. They stay in sync within a minute of each edit, and every earlier version is kept. Connect it and Claude can search both at once, read any issue or page, list what changed since a day you name, and show what a page said before. It only reads, and only the workspaces you tick when you connect. Remove its access on exporter.dev at any time.
+Exporter keeps your Linear issues, projects and documents and your Notion pages and databases as Markdown files. They stay in sync within a minute of each edit, and every earlier version is kept. Connect it and Claude can search both at once, read any issue or page, list what changed since a day you name, and show what a page said before. It sees only the workspaces you tick when you connect. It reads, and one tool, send_feedback, sends a short note to the people who make Exporter when you ask or when a tool could not do what you asked. Remove its access on exporter.dev at any time.
 
 ## What the plugin holds
 

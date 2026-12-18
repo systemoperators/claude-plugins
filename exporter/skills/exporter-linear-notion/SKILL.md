@@ -11,6 +11,6 @@ description: Search and read the person's Linear and Notion through Exporter's t
 - For how a page changed or what it said before, call list_file_versions, then read_file with version for the older one, and say what moved.
 - An issue's front matter has state, priority, assignee, labels, project, cycle and due. A Notion row's has its database's columns. Answer what is open or due from those.
 - Give each file's source_url so the person can open it in Linear or Notion.
-- Exporter only reads: it cannot change an issue or a page. Say so, and point to Linear or Notion.
+- Exporter cannot change an issue or a page. Say so, and point to Linear or Notion.
 - To add a workspace: in Exporter for Mac, Connect beside Linear or Notion under Cloud on Home, or Add a Source at exporter.dev/app. The first connect starts a 7-day trial of Exporter Cloud.
 - Apple Notes, Messages, Mail and the person's other Mac apps are not in the cloud, and this connection cannot read them. Exporter for Mac exports them to files on that Mac, where an assistant running on the same Mac can read them through the app's own local server. Say so, and that Exporter for Mac is at exporter.dev/download.
