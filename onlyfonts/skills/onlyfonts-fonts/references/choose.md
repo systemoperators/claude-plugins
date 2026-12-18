@@ -67,11 +67,6 @@ How to pick a face for a job. Numbers in brackets point to sources.md. Rules mar
 - Ship the full files the catalog serves: cut-down copies can lack glyphs, weights or OpenType features. (S10, S3)
 - Fonts named in slides or a Word file render on the reader's machine. Say the reader needs the font installed, or the file must embed it. (S62)
 
-## Who made it
-
-- Read the designer in get_font before naming a family. We never recommend a family with a Russian maker or contributor: ParaType, Cyreal, Brownfox, Jovanny Lemonad or Denis Masharov in its designers, or a Russian foundry anywhere in it. When unsure of a maker, pick another family. (house rule)
-- Some have the tie only in their Cyrillic, which the designer line may not show. Never recommend these: Roboto, Nunito, Nunito Sans, Mulish, Oswald, Rubik, Lora, Inconsolata, Caveat, Comfortaa, Play, Yanone Kaffeesatz, Press Start 2P, Didact Gothic, Jura, PT Sans, PT Serif, PT Mono, Golos Text, JetBrains Mono, Fira Code. (house rule)
-
 ## The default trap
 
 - Without direction a model samples the most likely fonts: Roboto, Open Sans, Inter, Montserrat, Poppins and Lato lead real web use and the Google Fonts popularity ranks. (S40, S41, S42)

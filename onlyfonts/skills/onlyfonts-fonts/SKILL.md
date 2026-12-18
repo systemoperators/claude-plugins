@@ -50,7 +50,7 @@ Each rule ends with a source number such as (S10); references/sources.md names t
 
 ## References
 
-- references/choose.md: picking a face by job, mood, size, license and maker; the default trap in detail.
+- references/choose.md: picking a face by job, mood, size and license; the default trap in detail.
 - references/pair.md: when to add a second face, the rules for pairing, the strongest free pairs, how to read get_font's pairings.
 - references/set.md: sizes, line length, line height, tracking, caps, emphasis, figures, scales and hierarchy.
 - references/web.md: loading with get_font_css, font-display, preconnect, fallbacks, variable fonts, subsetting, apps and documents.

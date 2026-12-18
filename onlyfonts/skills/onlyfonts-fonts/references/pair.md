@@ -52,7 +52,6 @@ These share a skeleton by design and need no tuning. Check each with get_font (s
 
 - Merriweather with Merriweather Sans (Sorkin Type). (S10)
 - Roboto Slab with Roboto Mono (Christian Robertson). (S10)
-- Nunito with Nunito Sans. (S10)
 - Quattrocento with Quattrocento Sans (Pablo Impallari). (S10)
 - IBM Plex Sans, IBM Plex Serif and IBM Plex Mono. (S42)
 - Source Sans 3, Source Serif 4 and Source Code Pro (Adobe's set, by different designers). (S42)
