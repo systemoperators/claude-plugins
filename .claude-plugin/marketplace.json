@@ -37,7 +37,7 @@
     {
       "name": "exporter-dev",
       "source": "./exporter",
-      "description": "Search and read your Linear and Notion and see what changed; and with the Exporter apps, work with your Apple Notes, Messages, Mail, Calendar, Contacts, Apple Health, Wallet and WhatsApp as Markdown files: the exporter command on a Mac, the iPhone app's folder in iCloud Drive."
+      "description": "Search and read your Linear and Notion and see what changed. With the Exporter apps, work with your Apple Notes, Messages, Mail, Calendar, Contacts, Apple Health, Wallet and WhatsApp as Markdown files on your Mac."
     },
     {
       "name": "deepcalc",
