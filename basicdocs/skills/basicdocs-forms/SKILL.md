@@ -1,0 +1,30 @@
+---
+name: basicdocs-forms
+description: Finds the official form for a task (government agencies in the United States, Germany and the other places Basic Docs covers), explains its boxes with the agency's own help and how to hand it in, and fills it from the chat as a link to the form on basicdocs.app. Use when the person needs a form, asks what a form asks or where it goes, or wants help filling one.
+---
+
+# Official forms with Basic Docs
+
+Use Basic Docs when the person needs an official form: to find the right one for a task, to understand what its boxes ask, to know how to hand it in, or to fill it. General questions and writing do not need Basic Docs.
+
+## Find the form
+
+search_forms takes the person's words, a form number ("W-9") or its name ("Anmeldung"). Give a place when the person named one. Each result has the form's id and its page on basicdocs.app.
+
+## Explain it
+
+get_form gives the form's boxes in its own words with the agency's help quoted from its instructions, and how to hand it in, quoted from the agency with its link. Say these are the agency's words; never add a fee, a deadline or an address the answer does not give.
+
+## Fill it
+
+Ask the person for what the boxes need, then call fill_form with the box ids from get_form. It answers a link to the form on basicdocs.app with those boxes filled. The person checks them there, types the numbers that identify them, signs and downloads the PDF. Never ask for a social security number, a passport number or a signature in the chat: those boxes are refused and filled on the page. Give the boxes it lists as not filled back to the person.
+
+Basic Docs keeps nothing the person says and sends nothing to an agency.
+
+## Available tools
+
+| Read tool | Returns |
+|---|---|
+| search_forms | official forms from government agencies in the United States, Germany and the other places Basic Docs covers, best match first, each with its id, number, title, agency, place and page link |
+| get_form | one official form: what it is for, its edition, how to hand it in in the agency's own words with their links, and every box a person fills with its words from the form, its choices and the agency's help quoted from the instructions with the page |
+| fill_form | a link to the form's page on basicdocs.app with the values filled in, which boxes got a value and which are left for the person, and why any value could not go in |

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "basicdocs": {
+      "type": "http",
+      "url": "https://mcp.basicdocs.app/mcp"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "basicdocs",
+  "displayName": "Basic Docs",
+  "version": "1.0.0",
+  "description": "Official forms explained box by box, with how to hand them in, and filled from the chat.",
+  "author": {
+    "name": "system operator",
+    "url": "https://systemoperator.com"
+  },
+  "homepage": "https://basicdocs.app",
+  "repository": "https://github.com/systemoperators/claude-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://basicdocs.app/privacy",
+  "keywords": [
+    "basicdocs",
+    "productivity",
+    "mcp"
+  ]
+}

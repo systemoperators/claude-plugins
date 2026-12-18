@@ -103,6 +103,11 @@
       "name": "tinyphone",
       "source": "./tinyphone",
       "description": "See and change your family's iPhones from a conversation: put a phone in a mode or another for a while, answer what it asked for, add or remove a contact, and walk through setting up an iPhone or iPad."
+    },
+    {
+      "name": "basicdocs",
+      "source": "./basicdocs",
+      "description": "Official forms explained box by box, with how to hand them in, and filled from the chat."
     }
   ]
 }
