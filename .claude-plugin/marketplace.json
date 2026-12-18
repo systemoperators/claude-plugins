@@ -37,7 +37,7 @@
     {
       "name": "exporter-dev",
       "source": "./exporter",
-      "description": "Search and read your Linear and Notion, see what changed and what a page said before; and with Exporter for Mac, export Apple Notes, Messages and more and read them through its local server."
+      "description": "Search and read your Linear and Notion and see what changed; and with the Exporter apps, work with your Apple Notes, Messages, Mail, Calendar, Contacts, Apple Health, Wallet and WhatsApp as Markdown files: the exporter command on a Mac, the iPhone app's folder in iCloud Drive."
     },
     {
       "name": "deepcalc",
