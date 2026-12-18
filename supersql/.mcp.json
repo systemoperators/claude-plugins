@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "supersql": {
+      "type": "http",
+      "url": "https://mcp.supersql.app/mcp"
+    }
+  }
+}
