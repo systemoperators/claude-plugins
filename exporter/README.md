@@ -35,7 +35,9 @@ In Claude, add Exporter.dev from the directory. In Claude Code:
 
 ## What it runs and sends
 
-Nothing runs on your computer: no command, hook or script. Claude sends a tool call to https://mcp.exporter.dev/mcp only when you ask for something Exporter.dev does, and the call carries only what that tool needs. Data handling is in the privacy policy below.
+The plugin installs no command, hook or script. Claude sends a tool call to https://mcp.exporter.dev/mcp only when you ask for something Exporter.dev does, and the call carries only what that tool needs.
+
+In Claude Code on a Mac where you installed Exporter's own command, the skills have Claude run it, and Claude Code asks you before each command. `exporter sync` and `exporter export` write Markdown files into folders you granted in the Exporter app. When you ask for exports on a schedule, Claude shows you a crontab line or a LaunchAgent and adds it only after you say yes. `exporter status`, `list`, `log` and `doctor` only read. Data handling is in the privacy policy below.
 
 ## Links
 
