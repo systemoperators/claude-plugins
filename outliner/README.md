@@ -2,7 +2,7 @@
 
 Outliner is a Mac app that keeps a private index of your Apple Notes, Reminders, Calendar, Contacts, Messages and Mail on your own Mac. This plugin connects Claude to it: Claude finds what you wrote, reads a note, sees what is due today, and saves a note, a reminder or an event for you through the Apple apps.
 
-You need Outliner Pro on your Mac: https://outliner.app/download
+You need the free Outliner app on your Mac: https://outliner.app/download
 
 What the plugin adds:
 
