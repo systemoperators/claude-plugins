@@ -19,9 +19,10 @@ If list_sources does not name appleNotes, this connection cannot read the notes.
 ## In Claude Code on the same Mac
 
 - `exporter status --json` says whether Apple Notes is connected and whether the app is running. `exporter list dests --json` gives each app's export folder.
-- While the app is open the files are current. When it is closed, `exporter sync --source apple --json --quiet` brings them up to date.
-- A one-off copy: `exporter export --dest <granted folder> --folder "Work" --format markdown|html`. `exporter list folders --json` and `exporter list tags --json` give the names; `--dry-run` writes nothing.
-- Then read the files with your own tools; grep across the folder is the fastest search.
+- Find and read: `exporter search "<words>" --app notes --json`, then `exporter read <path>`. `exporter files notes --folder Work` lists a folder's notes, newest first; `exporter changes --since 2d --app notes` what changed; `exporter versions <path>`, then `exporter read <path> --version <n>`, what a note said before.
+- While the app is open the files are current. When it is closed, `exporter sync notes --json --quiet` brings them up to date.
+- A one-off copy: `exporter export notes --to <granted folder> --folder "Work" --format markdown|html`. `exporter list folders --json` and `exporter list tags --json` give the names; `--dry-run` writes nothing.
+- An older Exporter's command has no `search`, `read` or `changes` (bare `exporter` does not list them): then `exporter sync --source apple` and `export --dest` work, and grep the folder.
 - If `exporter` is not found, follow exporter-onboarding.
 
 ## The files

@@ -19,8 +19,9 @@ If list_sources names none of them, this connection cannot read them. Say so: th
 ## In Claude Code on the same Mac
 
 - `exporter status --json` says what is connected and whether the app is running; `exporter list dests --json` gives each export folder.
-- When the app is closed: `exporter sync --source safari --json --quiet`, or `--source chrome`, or `--source screentime`.
-- A day's file is named by the day, so open that file rather than searching.
+- `exporter search "<site or topic>" --app safari` (or chrome), then `exporter read <path>`. A day's file is named by the day: `exporter files safari --folder history` or `exporter files screen-time`, then read that day's file.
+- When the app is closed: `exporter sync safari chrome screen-time --json --quiet`.
+- An older Exporter's command has no `search`, `read` or `changes` (bare `exporter` does not list them): then `exporter sync --source safari`, `--source chrome` or `--source screentime` works, and grep the folder.
 - If `exporter` is not found, follow exporter-onboarding.
 
 ## The files

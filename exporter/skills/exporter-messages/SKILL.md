@@ -18,9 +18,10 @@ If list_sources does not name messages, this connection cannot read them. Say so
 ## In Claude Code on the same Mac
 
 - `exporter status --json` says whether Messages is connected and whether the app is running; `exporter list dests --json` gives its export folder.
-- While the app is open the files are current. When it is closed, `exporter sync --source messages --json --quiet` brings them up to date.
+- Find and read: `exporter search "<words>" --app messages --json`, then `exporter read <path>` for the whole conversation; `exporter changes --since 1d --app messages` for conversations with new messages.
+- While the app is open the files are current. When it is closed, `exporter sync messages --json --quiet` brings them up to date.
 - The conversations exported are the ones ticked on the Messages card in the app; the free version exports the most recent ones.
-- Read the files with your own tools; grep for a word or a name across the folder.
+- An older Exporter's command has no `search`, `read` or `changes` (bare `exporter` does not list them): then `exporter sync --source messages` works, and grep the folder.
 - If `exporter` is not found, follow exporter-onboarding.
 
 ## The files

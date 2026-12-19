@@ -18,9 +18,10 @@ If list_sources does not name contacts, this connection cannot read them. Say so
 ## In Claude Code on a Mac
 
 - `exporter status --json` says whether Contacts is connected and whether the app is running; `exporter list dests --json` gives the export folder.
-- When the app is closed: `exporter sync --source contacts --json --quiet`. A one-off copy: `exporter export --dest <granted folder> --source contacts`.
+- `exporter search "<name, company or number>" --app contacts --json`, then `exporter read <path>` for the card. grep the front matter (email:, phones:, organization:, birthday:) across the folder for a list.
+- When the app is closed: `exporter sync contacts --json --quiet`. A one-off copy: `exporter export contacts --to <granted folder>`.
+- An older Exporter's command has no `search`, `read` or `changes` (bare `exporter` does not list them): then `exporter sync --source contacts` and `export --dest` work, and grep the folder.
 - iPhone files in iCloud Drive › Exporter are on the Mac at ~/Library/Mobile Documents/iCloud~dev~exporter~app/Documents/Contacts.
-- grep the front matter (email:, phones:, organization:, birthday:) across the folder rather than reading every card.
 - If `exporter` is not found, follow exporter-onboarding.
 
 ## The files

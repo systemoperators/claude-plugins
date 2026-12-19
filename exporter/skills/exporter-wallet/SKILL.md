@@ -16,7 +16,7 @@ Call list_sources. If it names wallet from a Mac, that Mac backs its passes and 
 ## In Claude Code on a Mac
 
 - iPhone files in iCloud Drive › Exporter are on the Mac at ~/Library/Mobile Documents/iCloud~dev~exporter~app/Documents/Wallet. There is no command for them: the iPhone writes them.
-- For the Mac's passes: `exporter status --json`, `exporter list dests --json` for the folder, and when the app is closed `exporter sync --source wallet --json --quiet`. If `exporter` is not found, follow exporter-onboarding.
+- For the Mac's passes: `exporter status --json`, `exporter list dests --json` for the folder, `exporter search "<airline, shop or event>" --app wallet`, and when the app is closed `exporter sync wallet --json --quiet` (an older command: `--source wallet`). If `exporter` is not found, follow exporter-onboarding.
 - For sums, read the month's .csv rather than adding up the Markdown.
 
 ## The files

@@ -19,8 +19,9 @@ If list_sources names neither, this connection cannot read them. Say so: they re
 ## In Claude Code on the same Mac
 
 - `exporter status --json` says what is connected and whether the app is running; `exporter list dests --json` gives each export folder.
-- When the app is closed: `exporter sync --source calls --json --quiet`, or `--source voice-memos`.
-- Read the files with your own tools; grep the transcripts for words.
+- `exporter search "<name or number>" --app calls`, or `--app voice-memos` with words said in a recording, then `exporter read <path>`; `exporter changes --since 1d --app calls` for new calls and voicemails.
+- When the app is closed: `exporter sync calls voice-memos --json --quiet`.
+- An older Exporter's command has no `search`, `read` or `changes` (bare `exporter` does not list them): then `exporter sync --source calls` or `--source voice-memos` works, and grep the folder.
 - If `exporter` is not found, follow exporter-onboarding.
 
 ## The files

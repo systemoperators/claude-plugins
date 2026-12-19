@@ -19,7 +19,8 @@ If list_sources names none of them, this connection cannot read them. Say so: th
 ## In Claude Code on the same Mac
 
 - `exporter status --json` says what is connected and whether the app is running; `exporter list dests --json` gives each export folder.
-- When the app is closed: `exporter sync --source apple-books --json --quiet`. Kindle and Podcasts have no `--source`: they export while the app is open, or by a Scheduled Export, which `exporter schedules run` runs.
+- `exporter search "<words>" --app books`, then `exporter read <path>`.
+- When the app is closed: `exporter sync books --json --quiet` (an older command: `--source apple-books`). Kindle and Podcasts have no name for the command: they export while the app is open, or by a Scheduled Export, which `exporter schedules run` runs.
 - If `exporter` is not found, follow exporter-onboarding.
 
 ## The files

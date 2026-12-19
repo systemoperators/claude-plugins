@@ -19,9 +19,10 @@ If list_sources does not name mail, this connection cannot read it. Say so: it r
 ## In Claude Code on the same Mac
 
 - `exporter status --json` says whether Mail is connected and whether the app is running; `exporter list dests --json` gives its export folder.
-- While the app is open the files are current. When it is closed, `exporter sync --source mail --json --quiet` brings them up to date.
+- Find and read: `exporter search "<words>" --app mail --json`, then `exporter read <path>`. `exporter files mail --folder 2026/09` lists one month; `exporter changes --since 1d --app mail` the mail that arrived lately. grep the front matter (from:, to:, account:) to narrow before reading bodies.
+- While the app is open the files are current. When it is closed, `exporter sync mail --json --quiet` brings them up to date.
 - The mailboxes exported are the ones ticked on the Mail card; the free version exports the most recent emails.
-- Read the files with your own tools. grep the front matter (from:, to:, account:) to narrow before reading bodies.
+- An older Exporter's command has no `search`, `read` or `changes` (bare `exporter` does not list them): then `exporter sync --source mail` works, and grep the folder.
 - If `exporter` is not found, follow exporter-onboarding.
 
 ## The files

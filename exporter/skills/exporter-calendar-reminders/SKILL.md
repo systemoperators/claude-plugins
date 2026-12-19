@@ -19,7 +19,9 @@ If list_sources does not name them, this connection cannot read them. Say so: th
 ## In Claude Code on a Mac
 
 - `exporter status --json` says what is connected and whether the app is running; `exporter list dests --json` gives each export folder.
-- When the app is closed: `exporter sync --source calendar --json --quiet`, or `--source reminders`.
+- `exporter files calendar` lists the month files, newest first; `exporter search "<words>" --app calendar` finds an event, `--app reminders` a reminder; `exporter read <path>` prints the file.
+- When the app is closed: `exporter sync calendar reminders --json --quiet`.
+- An older Exporter's command has no `search`, `read` or `changes` (bare `exporter` does not list them): then `exporter sync --source calendar` or `--source reminders` works, and grep the folder.
 - iPhone files in iCloud Drive › Exporter are on the Mac at ~/Library/Mobile Documents/iCloud~dev~exporter~app/Documents. Read them there.
 - If `exporter` is not found, follow exporter-onboarding.
 
