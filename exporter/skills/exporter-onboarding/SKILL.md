@@ -8,12 +8,12 @@ description: "Starts a person on Exporter: says which device exports which app (
 Exporter writes a person's apps as Markdown files. Each device exports different apps:
 - Exporter for Mac (the Mac App Store, or exporter.dev/download) writes into a folder on that Mac, and has a command, `exporter`. It exports Apple Notes, Messages, Mail, Calendar, Reminders, Contacts, Phone calls and voicemail, Voice Memos, Safari, Chrome and Screen Time. Also Wallet passes and orders, Apple Books, Kindle, Podcasts, Claude Code sessions, Bear, Logseq, Granola and a folder of documents.
 - Exporter for iPhone: Apple Health (one file per day), Wallet transactions, Contacts, Calendar, Reminders and WhatsApp chats, into a folder the person picks in Files. iCloud Drive › Exporter is the folder both apps can share.
-- Exporter Cloud (this connection, mcp.exporter.dev): Linear and Notion workspaces; and, when the account has All cloud and a Mac has Cloud Backup on, the apps that Mac backs up.
+- Exporter Cloud (this connection, mcp.exporter.dev): Linear and Notion workspaces. A Mac's apps and the iPhone's files are not read here yet: they stay in their folders.
 
 ## Here, through Exporter's tools
 
 Call list_sources first. It names each app this connection may read, where its files come from (a Mac by its name, or a workspace), how many files and when one last changed.
-- Names none: nothing is connected. Linear or Notion: Connect under Cloud on Home in Exporter for Mac, or Add a Source at exporter.dev/app (the first connect starts a 7-day trial). A Mac's apps: Cloud Backup in Exporter for Mac, with All cloud.
+- Names none: nothing is connected, and its answer says what to connect. Linear or Notion: Connect under Cloud on Home in Exporter for Mac, or Add a Source at exporter.dev/app/add (the first connect starts a 7-day trial). A Mac's apps and Apple Health: say which device exports them (above) and that this connection does not read them yet.
 - An app the person asks about is not listed: say this connection cannot read it, and which device exports it (above).
 - The iPhone's files (Health, WhatsApp, Wallet transactions) are not in Exporter Cloud.
 
