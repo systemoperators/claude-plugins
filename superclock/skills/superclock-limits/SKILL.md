@@ -10,6 +10,7 @@ A limit in Superclock counts time in apps on the person's iPhone and acts when i
 - a limit is minutes a day (or a week) in apps they pick, and what happens when the time is up: ring, ring then block the apps (the default), or block
 - list_limits finds one by its name; add_limit makes one; change_limit changes only what they asked; remove_limit removes one, and asks first
 - Apple keeps which apps a limit counts on the iPhone they were picked on: a limit made here counts once they pick its apps in Superclock on the iPhone, so always tell them
+- an empty list of apps in Apple's picker means Superclock has no Screen Time access on that iPhone. They turn it on in Settings › Screen Time, then pick again
 - say back the minutes, which days, and what happens at the end
 
 ## asking first
