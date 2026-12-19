@@ -37,7 +37,7 @@ Every item you name is a link: its title as a markdown link to the `link` in the
 - Every change takes dry_run. Use it when the person has not said exactly what to change, and show them what it would do.
 - A send, a share, a stop sharing and every delete ask first, and so does create_apple_calendar_event when it invites people; each app's skill marks its tools that ask. A tool that asks first never acts on its first call. That call answers what would happen and a confirm code: tell the person in plain words, and call again with the same arguments and confirm set to that code only after they say yes. Where the app asks the person in a form instead, their Yes there lets the call go on.
 - Every change's answer has `undo`: whether it can be undone (in Outliner's History on the Mac) or why not. After a change say it in a few words ("You can undo this in Outliner's History."); before a send, that it cannot be taken back. A deleted event is made again, without inviting the people again.
-- Several items at once go in ONE call: refs for deleting, completing, moving or changing reminders, deleting or moving notes and deleting events; items for several new reminders. A delete of many asks the person once for all of them. Never one call per item.
+- Each tool changes one item (one `ref`). For several items, make the calls together in one turn, one per item. Before a delete or send of several, ask the person once for all of them, then confirm each call with its own code.
 - Never explain how links work or what a link field is: show the item linked, nothing about the address.
 
 ## When the Mac is not there
