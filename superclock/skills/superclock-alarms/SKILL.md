@@ -20,6 +20,8 @@ Superclock puts real alarms on the person's iPhone. They ring through silent and
 
 - list_alarms finds an alarm by words in its name, or by the day it rings
 - change_alarm changes only what they asked: the time, date or days, the name, ringing again, off (until a day, or until turned on) or on again
+- a color and an icon, as a list has in Reminders: color and icon by name on add_alarm, change_alarm or start_timer, such as red with gym for a gym alarm. color null takes them off
+- colors and icons come with Superclock Pro. When the answer says so, tell them, and set the alarm without them
 - ringing again takes againEveryMinutes 1 to 60 and times 1 to 10; times counts every ring, the first included: 1 rings once with no repeats, 5 rings up to five times
 - remove_alarm removes an alarm, and asks first
 - list_changes shows what changed and who did it, and whether their iPhone has it; undo_change takes one back, and asks first
