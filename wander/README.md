@@ -1,10 +1,14 @@
 # Wander.md
 
-Use your Wander notes in Claude. Search and read notes, summarize what you've written, and save conversations as new notes. Edit a section, append text, add images from a URL or an uploaded file, and organize notes into folders.
+Claude and Claude see your vaults in Wander Cloud. Vaults on your Mac or in iCloud Drive stay on your devices.
 
-View your note history, see what changed and who changed it, and restore earlier versions. Changes save directly to Wander as new versions you can undo. Publish notes to the web when you want to share them. Publishing and deletion require your approval.
+Save what you make with Claude as a markdown note in your own vault: a plan, a summary, a draft. Say "save this to Wander" and it is there on wander.md, where you can read it, edit it and write new notes in the browser. There is no app to install. Sign in with Apple or Google, or try it for a day without an account.
 
-Connect your Wander account and choose which vaults Claude can access.
+Later, in any chat, search and read your notes, edit a section, add text or an image, and organize notes into folders. Every change is kept as a version you can look at and restore.
+
+Publish a note as a page on the web when you want to share it. Publishing and deleting ask you first.
+
+Free with one private vault and 5 GB. Use the Wander app for Mac, iPhone and iPad? Sign in with the same Apple Account and your Wander Cloud vaults are here too.
 
 ## What the plugin holds
 

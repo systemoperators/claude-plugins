@@ -1,8 +1,8 @@
 {
   "name": "wander-md",
   "displayName": "Wander.md",
-  "version": "0.3.0",
-  "description": "Search, read, create and edit notes in Wander.",
+  "version": "0.4.0",
+  "description": "Save anything from a chat as a markdown note on wander.md, edit it there and publish it as a page.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"
