@@ -1,6 +1,6 @@
 # Folder
 
-Use the files in your Folder folders in Claude. Find files by name, read them, and answer from what they say. Save a summary of the chat as a new file, save a file you uploaded, or edit the text of one.
+Folder is a new place for your files, on the web at folder.dev and in Finder and the Files app. Save a summary of a chat, a plan or a file you upload, then find, read and edit it in any later chat. It starts empty: it does not read your computer, Google Drive or Dropbox.
 
 Every change is a new version in the file's history, so any of it can be put back. Make a share link for any file; Claude asks you before a link reaches anyone. Nothing is deleted or moved.
 

@@ -19,7 +19,7 @@ When no folders are listed, say so and tell them to connect again and tick one. 
 
 - Signing in with Apple or Google starts an account with 5 GB free on Folder, stored in the EU. Folder Pro adds 200 GB and their own domains, on folder.dev › Settings.
 - Try Without an Account makes a guest's folder that lasts 24 hours. Each change you make in one answers until when, and the link where they keep it with Apple or Google. Tell them both, once.
-- When a folder holds nothing yet, offer to save one real thing from the chat: a note, a plan or a draft.
+- Folder starts empty and holds only what is put into it: it does not see their computer, Google Drive, Dropbox or iCloud. When a folder holds nothing yet, say so once and look no further: another list or search finds nothing. Offer to save one real thing from the chat: a note, a plan or a draft.
 - Folder for Mac (Mac App Store, macOS 27 or later) puts the folder in Finder's sidebar. Folder for iPhone and iPad (App Store, iOS 27 or later) puts it in the Files app. What you save shows there and at folder.dev.
 
 ## A folder's own instructions
