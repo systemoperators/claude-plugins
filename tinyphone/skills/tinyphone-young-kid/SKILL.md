@@ -18,7 +18,8 @@ On the Mac, once (tinyphone-setup walks it step by step): sign in to Tinyphone f
 - list_requests shows when the child asks for more time; respond_to_request with the parent's own yes or no. Yes gives Full Phone for the 15 minutes or the hour asked, then the phone goes back by itself
 - switch_mode_for_a_while puts another of the phone's modes on for 15 minutes, an hour or 3 hours
 - school hours: tinyphone-schedules
-- another app, such as FaceTime or a school app: on the phone's Apps page at tinyphone.app or in Tinyphone for Mac, not from the chat
+- another app, such as FaceTime or a school app: add_app_to_mode, by its App Store name; remove_app_from_mode takes one away again
+- a website for school: change_web_access with approved_sites, then add_allowed_website for each
 
 ## what to tell them
 

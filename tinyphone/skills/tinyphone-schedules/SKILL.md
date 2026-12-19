@@ -9,9 +9,11 @@ A schedule puts one of the phone's modes on, on set days from one time to anothe
 
 ## making one
 
-- on the phone's Schedules page at tinyphone.app: Add a Schedule…, then a name, the mode, the days, from and to. Not from the chat
+- create_schedule with a name, the mode, the days (mon to sun) and from and to as 24-hour times (08:00, 15:00); the same on the phone's Schedules page at tinyphone.app, Add a Schedule…
+- update_schedule changes its hours, days or mode, or pauses it with on false; delete_schedule asks first
 - the phone needs Wireless Changes, because the account switches it at the hour (tinyphone-setup says how to turn it on)
 - the mode is one the phone has. A Tinyphone mode it lacks is added first, with Add a Mode on the phone's page or change_mode here; either also puts it on now
+- an end before the start runs past midnight: 21:00 to 07:00 is a night
 - a window under 15 minutes is refused
 
 ## from the chat
