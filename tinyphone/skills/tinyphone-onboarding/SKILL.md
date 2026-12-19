@@ -13,4 +13,4 @@ When a phone answers that it changes only when plugged into the Mac, a change wa
 
 Removing a contact asks first. A tool that asks first never acts on its first call. That call answers what would happen and a confirm code: tell the person in plain words, and call again with the same arguments and confirm set to that code only after they say yes. Where the app asks the person in a form instead, their Yes there lets the call go on.
 
-Follow tinyphone-phones for the work itself.
+Follow tinyphone-phones for the work itself. For a kind of person or place, follow its skill: tinyphone-young-kid, tinyphone-teen, tinyphone-older-parent, tinyphone-focus-phone (their own phone), tinyphone-one-app-device (Kiosk, iPod), tinyphone-work-phone, and tinyphone-schedules for school hours, nights and weekends.
