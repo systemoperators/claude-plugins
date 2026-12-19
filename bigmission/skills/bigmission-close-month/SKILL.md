@@ -1,17 +1,15 @@
 ---
 name: bigmission-close-month
-description: "Walk the person through closing a month of their books with Bigmission: what still needs a category, what waits on them, the month in figures, then where to lock it. Use when the person asks to close a month or get their books ready for their accountant."
+description: "Close a month of the books with Bigmission: file what is left, attach receipts, answer what waits, say yes to Mercury updates, then lock the month. Use when the person asks to close a month, clear To Do, or get the books ready for their accountant."
 ---
 
 # Close the month
 
-This reads, and suggests a category only when the person says yes; it never locks a month.
+1. list_todo. Each item names the tool that answers it (answer_with) and the ids it takes, with Bigmission's pick and why.
+2. Rows to file: ask the person, one payee at a time, giving Bigmission's pick first. file_transaction with apply_to counterparty when they mean every row from that payee. "Mine, by Mistake" (cat_owner_mistake) is the owner's own purchase on the company card. A category the person chose themselves asks first: relay the question, and call again with the confirm code only after they say yes.
+3. Ad networks: "Which app are these ads for?" is set_payee_product.
+4. Receipts Bigmission matched: attach_document. A new receipt the person hands you: add_document.
+5. Mercury updates waiting: say what each writes to the bank. approve_mercury_update answers a confirm code first; call again with it only after the person says yes. A no is refuse_mercury_update.
+6. When the month's items are gone, get_statements for the month, then close_month. It asks first with the month's figures; after the person's yes, call again with the code. If something still stops it, the answer says what.
 
-1. list_todo: what waits. Keep the transactions waiting for a category, what else waits on the person (a month that cannot lock, a check, a note to write to the bank) and the links. Keep the invoices too: those no company account paid, and those Bigmission matched to a payment that wait for a Confirm.
-2. get_statements for the month: what came in, what went out and what it kept, as the books count it.
-3. search_transactions with to_file and the month: the transactions still waiting for a category, each with Bigmission's suggestion and why.
-4. For each transaction, or each counterparty's transactions, ask the person which category it is. When they answer, suggest_transaction_category, with apply_to counterparty when they mean every transaction like it. Say each waits in To Do until they confirm it on bigmission.com.
-5. Name the invoices with their link: the person answers them on bigmission.com, where a yes to "did you pay it?" books what the company owes them.
-6. When nothing waits for a category, say the month is ready, with the month's figures, and give the link to the month on bigmission.com, where they lock it.
-
-Report each figure as Bigmission's, with its link. Never say a transaction is categorized or a month is locked: the person confirms and locks on bigmission.com. Nothing here is tax or legal advice.
+Report each figure as Bigmission's, with its link. list_changes shows what was done; undo_change takes one back. Nothing here is tax or legal advice.
