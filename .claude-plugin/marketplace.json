@@ -108,6 +108,11 @@
       "name": "basicdocs",
       "source": "./basicdocs",
       "description": "Official forms explained box by box, with how to hand them in, and filled from the chat."
+    },
+    {
+      "name": "vintage",
+      "source": "./vintage",
+      "description": "See which Claude Code sessions on your Macs wait for you, what they asked, and answer them; each Claude account's room and each Mac's load."
     }
   ]
 }

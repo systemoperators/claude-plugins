@@ -1,0 +1,19 @@
+{
+  "name": "vintage",
+  "displayName": "Vintage",
+  "version": "1.0.0",
+  "description": "See which Claude Code sessions on your Macs wait for you, what they asked, and answer them; each Claude account's room and each Mac's load.",
+  "author": {
+    "name": "system operator",
+    "url": "https://systemoperator.com"
+  },
+  "homepage": "https://vintage.dev/claude",
+  "repository": "https://github.com/systemoperators/claude-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://mcp.vintage.dev/privacy",
+  "keywords": [
+    "vintage",
+    "developer tools",
+    "mcp"
+  ]
+}
