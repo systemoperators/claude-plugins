@@ -1,11 +1,26 @@
 ---
 name: folder-onboarding
-description: "Start with Folder: the folders this connection reaches, reading or changing, connecting again, guest folders, the apps, and undo. Use when the person first uses Folder here, asks what Folder can reach or do, or no folder is listed."
+description: "Start with Folder: what the Mac, iPhone and iPad apps and folder.dev do and where to get them, then the folders this connection reaches, reading or changing, connecting again, guest folders, and undo. Use when the person first uses Folder here, asks what Folder is, a cloud storage folder for Finder, or what it can reach or do, or no folder is listed."
 ---
 
 # Start using Folder
 
-Folder keeps a person's files in folders they see in Finder, in the Files app on iPhone and iPad, and on the web at folder.dev. Every overwrite and delete is kept.
+Folder keeps a person's files in folders they see in Finder, in the Files app on iPhone and iPad, and on the web at folder.dev. Every overwrite and delete is kept. A folder lives on Folder (free with 5 GB, stored in the EU), in their own Cloudflare R2 buckets, or, on a Mac, stays on that Mac.
+
+## The apps
+
+- Folder, on Mac: your cloudflare r2 buckets as real folders.
+  - Mac: the Mac App Store, https://apps.apple.com/app/id6819667588?mt=12&pt=128232389&ct=folder-plugin
+  - Site: https://folder.dev/?ref=folder-plugin
+  - Free and Pro: https://folder.dev/pricing
+
+Give the person these links when they ask where to get an app or what it costs. Prices differ by App Store country and on the site, so never quote a number: send them to the Free and Pro page.
+
+## First things to try
+
+- "Save a summary of this chat as a file in my folder" writes one there.
+- "What does my plan say about the launch?" finds and reads a file.
+- "Make a link to it I can send to Sam" makes a share link, after asking.
 
 ## The folders this connection reaches
 
@@ -19,7 +34,7 @@ When no folders are listed, say so and tell them to connect again and tick one. 
 
 - Signing in with Apple or Google starts an account with 5 GB free on Folder, stored in the EU. Folder Pro adds 200 GB and their own domains, on folder.dev › Settings.
 - Try Without an Account makes a guest's folder that lasts 24 hours. Each change you make in one answers until when, and the link where they keep it with Apple or Google. Tell them both, once.
-- Folder starts empty and holds only what is put into it: it does not see their computer, Google Drive, Dropbox or iCloud. When a folder holds nothing yet, say so once and look no further: another list or search finds nothing. Offer to save one real thing from the chat: a note, a plan or a draft.
+- Folder starts empty and holds only what is put into it: it does not see their computer, Google Drive, Dropbox or iCloud. When a folder holds nothing yet, say so once and stop looking: another list or search finds nothing. Offer to save one real thing from the chat: a note, a plan or a draft.
 - Folder for Mac (Mac App Store, macOS 27 or later) puts the folder in Finder's sidebar. Folder for iPhone and iPad (App Store, iOS 27 or later) puts it in the Files app. What you save shows there and at folder.dev.
 
 ## A folder's own instructions
@@ -30,4 +45,4 @@ A folder may hold the person's instructions for it: INSTRUCTIONS.md, AGENTS.md, 
 
 Every change is a new version in the file's history, and restore_version puts any version back. Changes land at once; there is nothing to accept. This connection never deletes, moves or renames a file: they do that in Finder, the Files app or on folder.dev.
 
-Explain only what the next task needs. Then follow folder-files for files, folder-sharing for links, folder-artifacts for pages, folder-websites for websites, and folder-selling to sell.
+Explain only what the next task needs. Then follow folder-files for files, folder-sharing for links, folder-artifacts for pages, folder-websites for websites, and folder-selling to sell. folder-on-this-mac, folder-claude-code, folder-cloudflare, folder-switching and folder-pro answer questions about the apps.
