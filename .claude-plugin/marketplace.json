@@ -37,7 +37,7 @@
     {
       "name": "exporter-dev",
       "source": "./exporter",
-      "description": "Search and read your Linear and Notion and see what changed. With the Exporter apps, work with your Apple Notes, Messages, Mail, Calendar, Contacts, Apple Health, Wallet and WhatsApp as Markdown files on your Mac."
+      "description": "Export Apple Notes, Messages, Mail, Bear, Logseq, Claude Code sessions, documents, Apple Health, WhatsApp and more to Markdown files and Obsidian with Exporter for Mac and iPhone, and search and read your Linear and Notion."
     },
     {
       "name": "deepcalc",

@@ -1,8 +1,8 @@
 {
   "name": "exporter-dev",
   "displayName": "Exporter.dev",
-  "version": "1.4.0",
-  "description": "Search and read your Linear and Notion. Skills read what Exporter for Mac (Mac App Store or exporter.dev/download) and Exporter for iPhone export.",
+  "version": "1.5.0",
+  "description": "Export Apple Notes, Messages, Mail, Bear, Logseq, Claude Code sessions, documents, Apple Health, WhatsApp and more to Markdown files and Obsidian with Exporter for Mac and iPhone, and search and read your Linear and Notion.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"
