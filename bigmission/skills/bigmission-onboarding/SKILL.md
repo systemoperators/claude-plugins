@@ -12,7 +12,7 @@ Bigmission keeps the books, taxes and dates of a one-person US company: an LLC w
 - Bigmission, on the web: a small company's books, money by product and taxes.
   - Site: https://bigmission.com/?ref=bigmission-plugin
 
-Give the person these links when they ask where to get an app or what it costs. Prices differ by App Store country and on the site, so never quote a number: send them to the Free and Pro page.
+Give the person these links when they ask where to find it. It has no price list: never quote a number.
 
 Bigmission is not sold yet: it has no price, so never quote one.
 

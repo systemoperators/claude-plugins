@@ -12,7 +12,7 @@ jarkeeper reads App Store Connect and turns every keyword field, subtitle, scree
 - Jarkeeper, on the web: how your App Store apps are doing, from Apple's own numbers.
   - Site: https://jarkeeper.com/?ref=jarkeeper-plugin
 
-Give the person these links when they ask where to get an app or what it costs. Prices differ by App Store country and on the site, so never quote a number: send them to the Free and Pro page.
+Give the person these links when they ask where to find it. It has no price list: never quote a number.
 
 ## Connecting
 
