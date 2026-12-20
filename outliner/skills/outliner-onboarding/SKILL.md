@@ -1,9 +1,28 @@
 ---
 name: outliner-onboarding
-description: "Start with Outliner: see which Apple apps it reaches on the person's Mac, say what to set up when it is not there yet, and how changes and sends work. Use when the person first adds Outliner, asks what it can do, asks about their Apple Notes, Reminders or Calendar while Outliner's tools are missing, or a tool says Outliner is not set up or their Mac is offline."
+description: "Start with Outliner: what the free Mac app does and where to get it, which Apple apps it reaches on the person's Mac, what to set up when it is not there yet, and how changes and sends work. Use when the person first adds Outliner, asks what it can do, asks about their Apple Notes, Reminders or Calendar while Outliner's tools are missing, or a tool says Outliner is not set up or their Mac is offline."
 ---
 
 # Start using Outliner
+
+Outliner is a Mac app that reads Apple Notes, Messages, Mail, Calendar, Reminders, Contacts and the files in the person's folders, where each app already keeps them. It searches them at once and connects them through the people and days they share. What it reads stays on the Mac. It runs on macOS 27 and later, on Apple silicon.
+
+## The apps
+
+- Outliner, on Mac: six apple apps, joined into one.
+  - Mac: download it from https://outliner.app
+  - Site: https://outliner.app/?ref=outliner-plugin
+  - Free and Pro: https://outliner.app/pricing
+
+Give the person these links when they ask where to get an app or what it costs. Prices differ by App Store country and on the site, so never quote a number: send them to the Free and Pro page.
+
+## First things to try
+
+- "When does my flight to Lisbon leave, and where am I staying?" searches every app at once.
+- "What is on my calendar this week, and what is due today?" reads Calendar and Reminders.
+- "Add sunscreen to my Packing list note" writes through Apple Notes (changes need Outliner Pro).
+
+## This connection
 
 Outliner, a free app on the person's Mac, keeps an index of their Apple Notes, Reminders, Calendar, Contacts, Messages and Mail, and this connection reaches that Mac. Call list_connected_apple_apps first: it says which apps Outliner sees and how fresh each one is.
 
@@ -13,4 +32,4 @@ Say once how changes work: a note, a reminder or an event is written through the
 
 A message waits a few seconds before it goes, so the person can press Stop; after that it cannot be taken back. Every other change can be undone in Outliner's History.
 
-Explain only what the next task needs. Follow outliner-apple-apps for the work itself, and the app's own skill (outliner-notes, outliner-reminders, outliner-calendar, outliner-contacts, outliner-messages-mail, outliner-files) for its tools and fields.
+Explain only what the next task needs. Follow outliner-apple-apps for the work itself, and the app's own skill (outliner-notes, outliner-reminders, outliner-calendar, outliner-contacts, outliner-messages-mail, outliner-files) for its tools and fields. outliner-install, outliner-pro, outliner-window, outliner-spotlight, outliner-rex and outliner-history answer questions about the Mac app.
