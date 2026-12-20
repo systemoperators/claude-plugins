@@ -10,10 +10,10 @@ Use this when someone asks what to practise, how to get better at an instrument,
 ## The day's minutes on guitar or ukulele, the way the Basic Music app plans them
 
 - Tune first, under a minute: get_tuning gives the notes. Where the chat shows Basic Music's tuner, it plays each string's note to tune by.
-- A warm-up, about a fifth of the time: one finger a fret, 1 2 3 4 on every string, slowly, with start_metronome at 60.
+- A warm-up, about a fifth of the time: one finger a fret, 1 2 3 4 on every string, slowly, with start_metronome at 60 (subdivision 3 for triplets once that is easy).
 - One-minute chord changes, about two fifths: two chords from the level they are at, back and forth for one minute, counting the clean changes. The app's first chords: D and A on guitar, C and Am on ukulele. get_chord_shapes draws them. Write the count down; next time, beat it. The app's goal is 30 clean changes a minute.
 - A strum, about a fifth: the pattern of their level (list_strum_patterns with level), played on the same chords with get_strum_pattern, starting slow.
-- A song to finish, the rest: a starter song that uses only chords they know (list_songs with chords), played through once.
+- A song to finish, the rest: a song they love, played through once. Pass its name as song and the artist as artist to find_easiest_chords, and play_song opens it with its sections, strum and tempo. With no song in mind, a starter song that uses only chords they know (list_songs with chords).
 
 ## On piano
 
@@ -21,7 +21,7 @@ get_tuning and get_strum_pattern have no piano, so a piano day has no tuning and
 
 - A warm-up: the app's Hanon No. 1, fingers 1 2 3 4 5 4 3 2, a step higher each bar, slow and even, with start_metronome at 60.
 - One-minute chord changes: the app starts with C and G. get_chord_shapes with instrument piano gives the keys and the fingers of each hand.
-- A song: list_songs and get_song with instrument piano.
+- A song: one they love, with find_easiest_chords (instrument piano, the song and the artist) and play_song; or a starter song from list_songs and get_song.
 
 ## Levels
 
@@ -31,5 +31,5 @@ get_tuning and get_strum_pattern have no piano, so a piano day has no tuning and
 ## Keep it honest
 
 - Short and every day beats long and once a week; say so.
-- Ask what they want to play: a song they love is the best reason to practise. Its chords go through find_easiest_chords.
+- Ask what they want to play: a song they love is the best reason to practise. Its chords go through find_easiest_chords with the song and the artist. Chords only, never lyrics.
 - The Basic Music app keeps the counts and the minutes; in the chat, the person keeps them.
