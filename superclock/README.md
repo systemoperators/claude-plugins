@@ -30,7 +30,9 @@ In Claude, add Superclock from the directory. In Claude Code:
 
 ## What it runs and sends
 
-Nothing runs on your computer: no command, hook or script. Claude sends a tool call to https://mcp.superclock.app/mcp only when you ask for something Superclock does, and the call carries only what that tool needs. Data handling is in the privacy policy below.
+Nothing runs on your computer: no command, hook or script. Claude sends a tool call to https://mcp.superclock.app/mcp only when you ask for something Superclock does, and the call carries only what that tool needs.
+
+send_feedback sends the people who make Superclock a sentence or two about what failed or was missing. Claude sends it when you ask, or when a tool could not do what you asked. It never carries the conversation, names, contact details or anything else personal. Data handling is in the privacy policy below.
 
 ## Links
 
