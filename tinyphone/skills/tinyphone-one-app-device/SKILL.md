@@ -20,6 +20,18 @@ The one app is installed first: on the Apps page, an app not on the device yet i
 - switch_mode_for_a_while gives Full Phone for 15 minutes, an hour or 3 hours, then Kiosk comes back by itself
 - get_phone shows the app it keeps and its modes; list_phones when it was last seen
 
+## Apple's settings to offer
+
+Offer these and change them only when the person says so, with change_mode_settings and change_setting_bundle (allowed false). tinyphone-settings lists every other setting.
+
+- AirDrop (allowAirDrop) off: nothing arrives from nearby
+- Screenshots and screen recording (allowScreenShot) off: no screenshots or screen recordings
+- Notification settings (allowNotificationsModification) off: notifications stay as they were set
+- Lock Screen Access turned off (a bundle): Control Center, notifications, widgets, Wallet and Siri while the phone is locked
+- Siri turned off (a bundle): Siri, locked or not
+- Changes on the Phone turned off (a bundle): Passcode, accounts, erasing, computer pairing, eSIM, watch unpairing and app installs
+- Ways Around the Rules turned off (a bundle): VPN apps, iCloud Private Relay, setting the time by hand, apps from websites and other stores, App Clips, hiding and locking apps, another default browser
+
 ## what to tell them
 
 - the way out is the Mac over the cable, or tinyphone.app, the iPhone app and here once the device has Wireless Changes

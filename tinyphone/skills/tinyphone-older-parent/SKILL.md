@@ -26,8 +26,17 @@ Apple keeps these on the phone; no app or Mac can set them, so Tinyphone for Mac
 - list_requests shows when the phone asks for help; respond_to_request yes marks it seen, then call them
 - get_phone shows what the phone keeps now and what changed lately, with who changed it
 
+## Apple's settings to offer
+
+Offer these and change them only when the person says so, with change_mode_settings and change_setting_bundle (allowed false). tinyphone-settings lists every other setting.
+
+- Accounts (allowAccountModification) off: no account removed or changed by mistake
+- Clock set automatically (forceAutomaticDateAndTime) on: the clock stays right
+- Notification settings (allowNotificationsModification) off: notifications stay as they were set
+- Updates Right Away turned off (a bundle): Updates install when Apple releases them, and notification settings can change
+
 ## what to tell them
 
 - setup erases the phone once; photos, contacts and messages in iCloud come back after they sign in, app data such as WhatsApp chats does not
 - a Mac is needed for the setup
-- Tinyphone never reads messages, photos or where someone is.
+- Tinyphone never reads messages or photos, and never where someone is, except a lost phone put in Lost Mode, which says so on its own screen.

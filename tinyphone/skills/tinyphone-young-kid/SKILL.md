@@ -21,8 +21,22 @@ On the Mac, once (tinyphone-setup walks it step by step): sign in to Tinyphone f
 - another app, such as FaceTime or a school app: add_app_to_mode, by its App Store name; remove_app_from_mode takes one away again
 - a website for school: change_web_access with approved_sites, then add_allowed_website for each
 
+## Apple's settings to offer
+
+Offer these and change them only when the person says so, with change_mode_settings and change_setting_bundle (allowed false). tinyphone-settings lists every other setting.
+
+- Highest app age rating (ratingApps) 200 (9+): apps rated 9+ at most, for example
+- Explicit music, podcasts and films (allowExplicitContent) off: nothing marked explicit in music, podcasts or films
+- In-app purchases (allowInAppPurchases) off: nothing bought inside an app
+- AirDrop (allowAirDrop) off: no photos from strangers nearby
+- Adding Game Center friends (allowAddingGameCenterFriends) off: no new friends in games
+- Lock Screen Access turned off (a bundle): Control Center, notifications, widgets, Wallet and Siri while the phone is locked
+- Apple Intelligence turned off (a bundle): Claude, Mail summaries, smart replies and Visual Intelligence summaries
+- Changes on the Phone turned off (a bundle): Passcode, accounts, erasing, computer pairing, eSIM, watch unpairing and app installs
+- Ways Around the Rules turned off (a bundle): VPN apps, iCloud Private Relay, setting the time by hand, apps from websites and other stores, App Clips, hiding and locking apps, another default browser
+
 ## what to tell them
 
 - the child cannot undo it from the phone; the way out is a full erase from a computer, which the parent would notice
 - setup erases the phone once, and needs a Mac; app data and the Home Screen layout do not come back
-- Tinyphone never reads messages, photos or where someone is.
+- Tinyphone never reads messages or photos, and never where someone is, except a lost phone put in Lost Mode, which says so on its own screen.

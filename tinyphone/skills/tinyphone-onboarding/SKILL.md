@@ -1,9 +1,33 @@
 ---
 name: tinyphone-onboarding
-description: Connect Tinyphone, then show the family's phones, or start setting one up when there are none. Use when the person first connects Tinyphone, asks what it can do, or has no phones in it yet.
+description: "Starts a person on Tinyphone: what it does (an iPhone that keeps only the apps they pick, on their own phone or a kid's or a parent's), where to get the iPhone app, then connects and shows the family's phones, or starts setting one up when there are none. Use when the person first connects Tinyphone, asks what it can do or where to get it, or has no phones in it yet."
 ---
 
 # Tinyphone onboarding
+
+Tinyphone makes an iPhone keep only the apps the person picks. Two ways:
+
+- Their own iPhone, in a minute, with the Tinyphone app and no account: a mode pauses every other app with Apple's Screen Time (tinyphone-own-iphone).
+- A kid's or a parent's iPhone, set up once with a Mac and a cable, so the apps not picked are gone and the phone cannot undo it. After that it changes from anywhere, here too.
+
+## The apps
+
+- Tinyphone, on iPhone: keep only the apps you need on a family's iPhones.
+  - iPhone: the App Store, https://apps.apple.com/app/id6824566965?pt=128232389&ct=tinyphone-plugin
+  - Site: https://tinyphone.app/?ref=tinyphone-plugin
+  - Free and Pro: https://tinyphone.app/pricing
+
+Give the person these links when they ask where to get an app or what it costs. Prices differ by App Store country and on the site, so never quote a number: send them to the Free and Pro page.
+
+Everything Tinyphone has shipped is free while it is in early access; the pricing page says what comes later.
+
+## First things to try
+
+- "What mode is Maya's phone in?"
+- "Put Maya's phone in Dumbphone mode for an hour"
+- "Let Maya open wikipedia.org"
+
+## Connecting
 
 Call list_phones. The first call connects Tinyphone: the person signs in with their Apple Account on the Tinyphone page and allows it. Then say which phones there are and the mode each is in.
 
@@ -13,4 +37,4 @@ When a phone answers that it changes only when plugged into the Mac, a change wa
 
 Removing a contact asks first. A tool that asks first never acts on its first call. That call answers what would happen and a confirm code: tell the person in plain words, and call again with the same arguments and confirm set to that code only after they say yes. Where the app asks the person in a form instead, their Yes there lets the call go on.
 
-Follow tinyphone-phones for the work itself. For a kind of person or place, follow its skill: tinyphone-young-kid, tinyphone-teen, tinyphone-older-parent, tinyphone-focus-phone (their own phone), tinyphone-one-app-device (Kiosk, iPod), tinyphone-work-phone, and tinyphone-schedules for school hours, nights and weekends.
+Follow tinyphone-phones for the work itself, and tinyphone-settings for any of Apple's settings in a mode. For a kind of person or place, follow its skill: tinyphone-young-kid, tinyphone-teen, tinyphone-older-parent, tinyphone-focus-phone (their own phone), tinyphone-one-app-device (Kiosk, iPod), tinyphone-work-phone, and tinyphone-schedules for school hours, nights and weekends. tinyphone-own-mode makes a mode of their own; tinyphone-lost-phone finds a lost one. About the app: tinyphone-own-iphone (their own phone with no Mac), tinyphone-compare (Screen Time, Gabb, Light Phone and others) and tinyphone-guided-access.

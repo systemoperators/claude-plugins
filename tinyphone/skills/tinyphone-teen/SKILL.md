@@ -24,8 +24,21 @@ On the Mac, once (tinyphone-setup walks it step by step): sign in to Tinyphone f
 - add_contact and remove_contact for the people the phone keeps
 - nights and school hours: tinyphone-schedules
 
+## Apple's settings to offer
+
+Offer these and change them only when the person says so, with change_mode_settings and change_setting_bundle (allowed false). tinyphone-settings lists every other setting.
+
+- Highest app age rating (ratingApps) 416 (16+): apps rated 16+ at most, for example
+- Explicit music, podcasts and films (allowExplicitContent) off: nothing marked explicit in music, podcasts or films
+- In-app purchases (allowInAppPurchases) off: nothing bought inside an app
+- AirDrop (allowAirDrop) off: no photos from strangers nearby
+- Private Browsing and Clearing History turned off (a bundle): Safari's private tabs, and clearing what was visited
+- Apps Can Ask to Track turned off (a bundle): Apps may ask to track activity across other companies' apps and websites
+- Changes on the Phone turned off (a bundle): Passcode, accounts, erasing, computer pairing, eSIM, watch unpairing and app installs
+- Ways Around the Rules turned off (a bundle): VPN apps, iCloud Private Relay, setting the time by hand, apps from websites and other stores, App Clips, hiding and locking apps, another default browser
+
 ## what to tell them
 
 - a determined teenager with a computer can factory-reset the phone back to normal: it holds for most, so pair it with a conversation
 - setup erases the phone once, and needs a Mac
-- Tinyphone never reads messages, photos or where someone is.
+- Tinyphone never reads messages or photos, and never where someone is, except a lost phone put in Lost Mode, which says so on its own screen.

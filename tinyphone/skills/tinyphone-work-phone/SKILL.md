@@ -20,8 +20,19 @@ On the Mac, once (tinyphone-setup walks it step by step): sign in to Tinyphone f
 - working hours: tinyphone-schedules
 - owners and managers change every phone; a member changes only the phones that are theirs. Each change shows in the phone's History with who made it
 
+## Apple's settings to offer
+
+Offer these and change them only when the person says so, with change_mode_settings and change_setting_bundle (allowed false). tinyphone-settings lists every other setting.
+
+- iCloud Drive and app data (allowCloudDocumentSync) off: documents stay out of personal iCloud Drive
+- Encrypted backups (forceEncryptedBackup) on: backups are encrypted
+- AirDrop as personal (forceAirDropUnmanaged) on: work apps share nothing by AirDrop
+- Company files into personal apps (allowOpenFromManagedToUnmanaged) off: work documents open only in work apps
+- Pairing, Erasing and eSIM Moves turned off (a bundle): Pairing with another computer, erasing from Settings, moving the eSIM, AutoFill without Face ID
+- Updates Right Away turned off (a bundle): Updates install when Apple releases them, and notification settings can change
+
 ## what to tell them
 
 - each device is set up once from a Mac with a cable, and that erases it once; devices are not enrolled through Apple Business Manager at first start yet
 - who may call a phone is set on the phone itself, in Screen Time
-- Tinyphone never reads messages, photos or where someone is.
+- Tinyphone never reads messages or photos, and never where someone is, except a lost phone put in Lost Mode, which says so on its own screen.

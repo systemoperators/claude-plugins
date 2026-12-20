@@ -23,6 +23,18 @@ On the Mac, once (tinyphone-setup walks it step by step): sign in to Tinyphone f
 - a weekend or an evening that turns on by itself: tinyphone-schedules
 - an app needed every day: add it on the phone's Apps page at tinyphone.app
 
+## Apple's settings to offer
+
+Offer these and change them only when the person says so, with change_mode_settings and change_setting_bundle (allowed false). tinyphone-settings lists every other setting.
+
+- Web results in search (allowSpotlightInternetResults) off: search finds what is on the phone, not the web
+- Apple News (allowNews) off: no Apple News
+- Game Center (allowGameCenter) off: no Game Center
+- Lock Screen Access turned off (a bundle): Control Center, notifications, widgets, Wallet and Siri while the phone is locked
+- Apple Intelligence turned off (a bundle): Claude, Mail summaries, smart replies and Visual Intelligence summaries
+- Siri turned off (a bundle): Siri, locked or not
+- Autocorrect and Predictions turned off (a bundle): Predictions, swipe typing, spell check and Look Up
+
 ## what to tell them
 
 - with Wireless Changes on, the person can undo a mode from the chat in seconds. For more distance, Turn Off Wireless Changes in Tinyphone for Mac: then every change waits for the Mac and the cable
