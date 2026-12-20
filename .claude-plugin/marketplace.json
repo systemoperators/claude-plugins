@@ -113,11 +113,6 @@
       "name": "supersql",
       "source": "./supersql",
       "description": "SQL checked, laid out, moved between databases, traced and explained, for any of twenty databases; data files queried, joined and converted; rows drawn as a chart."
-    },
-    {
-      "name": "vintage",
-      "source": "./vintage",
-      "description": "See which Claude Code sessions on your Macs wait for you, what they asked, and answer them; each Claude account's room and each Mac's load."
     }
   ]
 }
