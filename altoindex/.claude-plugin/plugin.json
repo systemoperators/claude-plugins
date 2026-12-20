@@ -1,13 +1,15 @@
 {
   "name": "altoindex",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Read what Alto Index exports from your Mac: Apple Notes, Reminders, Calendar, Messages, Mail, Contacts, Safari, Voice Memos and more, as Markdown files on your Mac.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"
   },
   "homepage": "https://altoindex.com",
+  "repository": "https://github.com/systemoperators/claude-plugins",
   "license": "MIT",
+  "privacyPolicyUrl": "https://altoindex.com/privacy",
   "keywords": [
     "apple",
     "notes",

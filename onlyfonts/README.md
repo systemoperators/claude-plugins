@@ -8,7 +8,7 @@ Ask for an icon, like a settings gear or a red trash can. It searches six open i
 
 Every font is under the SIL Open Font License or the Apache License, and every icon under its set's open license, free for any project, commercial too. No account is needed.
 
-It cannot install fonts on your computer, name the font in a picture, or find paid fonts.
+Installing a font is the OnlyFonts app's job: it installs fonts on Mac, iPhone and iPad. Here it cannot install fonts, name the font in a picture, or find paid fonts.
 
 ## What the plugin holds
 

@@ -7,6 +7,7 @@ Borders.me tells you how long the wait is at a land border crossing or an airpor
 - one MCP server, Borders.me, at https://mcp.borders.me/mcp over streamable HTTP. It needs no account and no sign-in; the plugin carries no key, token or password
 - skills, which tell Claude how to use its tools:
   - borders-crossings: Answer how long the wait is at a border crossing or an airport, when it is usually short, when to join the line and which crossing to take. Use when the person asks about the wait or the line at a land border crossing or an airport's passport control, the best time to cross, when to leave to be through by a time, or which crossing into a country is fastest.
+  - borders-onboarding: What Borders is, its iPhone app, what is free and what Pro adds, and what to ask first. Use when the person asks what Borders or borders.me is, whether it costs anything, what the iPhone app or Apple Watch does, or how to start with border and airport waits.
 
 ## Install
 

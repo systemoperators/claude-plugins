@@ -2,7 +2,7 @@
 
 Skills for the Markdown files [Alto Index](https://altoindex.com) exports on your Mac ([Mac App Store](https://apps.apple.com/us/app/alto-index/id6746674846?mt=12)). They are the same skills the app writes into each export's `.claude/skills`, for a project that does not have them yet. Nothing leaves the Mac.
 
-Skills: `bear`, `books`, `calendar`, `calls`, `chrome`, `contacts`, `kindle`, `mail`, `meetings`, `messages`, `notes`, `people`, `podcasts`, `reminders`, `safari`, `screenshots`, `screentime`, `timeline`, `today`, `voice-memos`, `wallet`.
+Skills: `altoindex-bear`, `altoindex-books`, `altoindex-calendar`, `altoindex-calls`, `altoindex-chrome`, `altoindex-contacts`, `altoindex-kindle`, `altoindex-mail`, `altoindex-meetings`, `altoindex-messages`, `altoindex-notes`, `altoindex-people`, `altoindex-podcasts`, `altoindex-reminders`, `altoindex-safari`, `altoindex-screenshots`, `altoindex-screentime`, `altoindex-timeline`, `altoindex-today`, `altoindex-voice-memos`, `altoindex-wallet`, `altoindex-onboarding`.
 
 Privacy: https://altoindex.com/privacy
 

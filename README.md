@@ -8,22 +8,9 @@ In Claude Code, go to Browse Plugins > Add marketplace from GitHub and enter: `h
 
 ## Plugins
 
-### alto.index
+### Alto Index
 
-Work with your macOS app data synced by [alto.index](https://altoindex.com) ([download from Mac App Store](https://apps.apple.com/us/app/alto-index/id6746674846?mt=12)).
-
-Commands:
-- `/altoindex:today` - daily briefing across all sources
-- `/altoindex:search [query]` - search across all sources
-- `/altoindex:summary [source]` - summarize a data source
-- `/altoindex:notes [query]` - browse or search Apple Notes
-- `/altoindex:reminders [list]` - browse Apple Reminders
-- `/altoindex:calendar [date]` - browse Apple Calendar events
-- `/altoindex:messages [contact]` - browse iMessage conversations
-- `/altoindex:contacts [name]` - look up a contact
-- `/altoindex:safari [query]` - browse Safari bookmarks and history
-- `/altoindex:meetings [query]` - browse Granola meeting notes
-- `/altoindex:voice-memos` - browse Voice Memos recordings
+Read what [Alto Index](https://altoindex.com) ([Mac App Store](https://apps.apple.com/us/app/alto-index/id6746674846?mt=12)) exports from your Mac: Apple Notes, Reminders, Calendar, Messages, Mail, Contacts, Safari, Voice Memos and more, as Markdown files. Skills only, no server: the same skills the app writes into each export, one per source, plus altoindex-onboarding, altoindex-today, altoindex-people and altoindex-timeline across sources. See [altoindex/README.md](altoindex/README.md).
 
 ### tinydot
 

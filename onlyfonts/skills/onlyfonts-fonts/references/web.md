@@ -9,7 +9,7 @@ Loading, fallbacks, variable fonts, subsetting, features, apps and documents. Nu
 - Copy the font-family lines as returned; each already ends with a fallback. (S18)
 - The link loads with font-display set to swap: text shows at once in the fallback, then switches. Pair it with a matched fallback (below) so the switch does not move the layout. (S16, S17)
 - Up to four families fit in one link; a page rarely needs more than two. (S1)
-- The link serves the catalog's files; the tools cannot install fonts on a computer, so for desktop apps send the person to each family's page link. (OnlyFonts' own tools)
+- The link serves the catalog's files, and the tools cannot install fonts. For desktop apps, send the person to the OnlyFonts app, which installs fonts on Mac, iPhone and iPad, or to each family's page link. (OnlyFonts' own tools)
 
 ## Loading
 
