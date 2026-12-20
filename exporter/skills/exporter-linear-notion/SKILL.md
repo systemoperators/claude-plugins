@@ -13,4 +13,10 @@ description: Search and read the person's Linear and Notion through Exporter's t
 - Give each file's source_url so the person can open it in Linear or Notion.
 - Exporter cannot change an issue or a page. Say so, and point to Linear or Notion.
 - To add a workspace: in Exporter for Mac, Connect beside Linear or Notion under Cloud on Home, or Add a Source at exporter.dev/app. The first connect starts a 7-day trial of Exporter Cloud.
-- Apple Notes, Messages, Mail and the person's other Mac apps are exported by Exporter for Mac (exporter.dev/download) to files on that Mac. This connection reads them only when list_sources names them, from a Mac with Cloud Backup on and All cloud. For those, follow exporter-onboarding and the skill for the app.
+- This connection reads Linear and Notion only. Exporter for Mac exports Apple Notes, Messages, Mail and the person's other Mac apps to files on that Mac. Exporter for iPhone writes Apple Health to the iPhone's folder. This connection cannot read either. For those, follow exporter-onboarding and the skill for the app.
+
+## Get Exporter
+
+- Linear and Notion need no app: Add a Source at exporter.dev/app/add, or Connect under Cloud on Home in Exporter for Mac.
+- Exporter for Mac comes from the Mac App Store, https://apps.apple.com/app/id6741618455, or as a download from https://exporter.dev/download, unlocked with a license key bought there.
+- Exporter for iPhone comes from the App Store: https://apps.apple.com/app/id6821963230.

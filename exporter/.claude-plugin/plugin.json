@@ -1,8 +1,8 @@
 {
   "name": "exporter-dev",
   "displayName": "Exporter.dev",
-  "version": "1.3.0",
-  "description": "Search and read your Linear and Notion, and see what changed.",
+  "version": "1.4.0",
+  "description": "Search and read your Linear and Notion. Skills read what Exporter for Mac (Mac App Store or exporter.dev/download) and Exporter for iPhone export.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"

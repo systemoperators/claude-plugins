@@ -9,7 +9,7 @@ This is for Claude Code or a terminal on the Mac that runs Exporter for Mac. Exp
 
 ## First
 
-- `command -v exporter` gives the full path (/usr/local/bin/exporter or /opt/homebrew/bin/exporter). Not found: follow exporter-onboarding.
+- `command -v exporter` gives the full path (/usr/local/bin/exporter or /opt/homebrew/bin/exporter). Not found: see Get Exporter below.
 - `exporter doctor` must exit 0. Exit 2 prints each `FAIL` with a `fix:` line; grants (apps, folders) are given in the app, and the command never prompts.
 - `exporter help cron` prints ready lines with this Mac's full path.
 
@@ -29,3 +29,8 @@ This is for Claude Code or a terminal on the Mac that runs Exporter for Mac. Exp
 - `exporter log --last 5 --json` shows recent runs; `exporter status --json` the last export per app; `exporter changes --since 1d` the files a run wrote.
 
 Only add or remove a Scheduled Export, or change crontab or LaunchAgents, after the person says yes, and show them the line first.
+
+## Get Exporter
+
+- Exporter for Mac comes from the Mac App Store, https://apps.apple.com/app/id6741618455, or as a download from https://exporter.dev/download, unlocked with a license key bought there. Both are the same app; a Mac has one of them at a time.
+- The `exporter` command: in the App Store app, press Copy Install Command on the Command Line card and paste the line in Terminal (it may ask for the password). The downloaded app installs the command itself: press Install on the Command Line card, and it goes in /usr/local/bin.
