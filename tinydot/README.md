@@ -4,7 +4,8 @@ Write, edit, review and customize your tinydot sites with Claude. Every folder i
 
 ## What the plugin holds
 
-- one skill, tinydot-content: how tinydot reads markdown, wikilinks, embeds, frontmatter, settings.json and each template's look
+- the skill tinydot-content: how tinydot reads markdown, wikilinks, embeds, frontmatter, settings.json and each template's look
+- tinydot-onboarding, with the Mac and iPhone apps and their links, and skills on what tinydot does: tinydot-obsidian, tinydot-import, tinydot-not-published, tinydot-domain, tinydot-private, tinydot-compare and tinydot-pro
 - commands that work on the files in the tinydot folder, with no server and no sign-in: nothing leaves your Mac except what Claude itself is sent and the pages tinydot publishes
 - Claude reads the folder on its own; it asks you before it writes or changes a file, and before /tinydot:import fetches a page
 - one MCP server, tinydot, at https://mcp.tinydot.com/mcp, and the skill tinydot-sites that names its tools. Connecting opens tinydot's own sign-in page (OAuth 2.1), and you choose whether it may make changes; the plugin carries no key, token or password. A new page is a draft until you publish it, and publishing, taking a page down and deleting ask you first
