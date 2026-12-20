@@ -1,7 +1,7 @@
 {
   "name": "bloodwork",
   "displayName": "Bloodwork",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Your blood test results in Claude: every value against your lab's own range, how each one moved over time, and the reference for any marker.",
   "author": {
     "name": "system operator",
