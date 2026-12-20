@@ -9,8 +9,9 @@ Folder keeps a person's files in folders they see in Finder, in the Files app on
 
 ## The apps
 
-- Folder, on Mac: your cloudflare r2 buckets as real folders.
-  - Mac: the Mac App Store, https://apps.apple.com/app/id6819667588?mt=12&pt=128232389&ct=folder-plugin
+- Folder, on Mac and iPhone: cloud storage and sync, your files on cloudflare r2.
+  - Mac: the Mac App Store, https://apps.apple.com/app/id6819667588?platform=mac&pt=128232389&ct=folder-plugin
+  - iPhone: the App Store, https://apps.apple.com/app/id6819667588?pt=128232389&ct=folder-plugin
   - Site: https://folder.dev/?ref=folder-plugin
   - Free and Pro: https://folder.dev/pricing
 
