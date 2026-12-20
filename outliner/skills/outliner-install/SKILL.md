@@ -16,6 +16,6 @@ Outliner runs on macOS 27 and later, on Apple silicon. The app and the `outliner
 - In an assistant's app, its website or on iPhone: add Outliner from the assistant's connectors and sign in. Then in Outliner on the Mac, open Settings › AI, sign in with the same account and turn the assistant on. The Mac answers every call, and the notes and mail stay on it.
 - An AI app on the same Mac that runs local tools (a coding assistant, Cursor): in Outliner, Settings › AI › Only on This Mac connects it, with no account. As an MCP server the command is `outliner mcp --stdio`; the app starts it when it needs it, and nothing listens on a port.
 
-Any app can be turned off whenever they like, and Outliner forgets it. Every tool, by app, is listed on https://outliner.app/mcp.
+Any app can be turned off whenever they like, and Outliner forgets it. Every tool, by app, is listed on Outliner's site under MCP (outliner.app, the MCP page).
 
 What is free and what needs Pro: outliner-pro.

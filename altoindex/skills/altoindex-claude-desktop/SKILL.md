@@ -8,7 +8,7 @@ Alto Index has a built-in MCP server that runs on the Mac and reads only the exp
 
 ## The extension (the easy way)
 
-1. In Alto Index, open the Integrations tab and press start on MCP Server. It runs on `http://localhost:8743/mcp`.
+1. In Alto Index, open the Integrations tab and press start on MCP Server. The tab shows the address it runs on, on this Mac.
 2. Download the extension from altoindex.com/extension/altoindex-extension.mcpb.
 3. In Claude Desktop, Settings › Extensions, press Install Extension and pick the file.
 
@@ -16,7 +16,7 @@ Its six tools only read: list, search, read, get_metadata, get_recent and get_st
 
 ## Another MCP client
 
-Any client that speaks streamable HTTP can use the same address: `{ "mcpServers": { "altoindex": { "url": "http://localhost:8743/mcp" } } }`. The app writes this for them: Integrations tab, copy config.
+Any client that speaks streamable HTTP can use the same address. The app writes the client's config for them: Integrations tab, copy config.
 
 ## Without the app's server
 
