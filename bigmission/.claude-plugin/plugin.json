@@ -1,7 +1,7 @@
 {
   "name": "bigmission",
   "displayName": "Bigmission",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Ask your company's books: the cash, the ledger, statements, money by product, taxes and dates, from Bigmission.",
   "author": {
     "name": "system operator",

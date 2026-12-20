@@ -1,9 +1,28 @@
 ---
 name: bigmission-onboarding
-description: "Start with Bigmission: connect it, check the books have something in them, and say what it can do. Use when the person first connects Bigmission, asks what it can do, or has several companies."
+description: "Starts a person on Bigmission: what it does for a one-person US company (books from the bank, Stripe and the App Store, checked against each statement, taxes and dates), where it lives, then connects it, checks the books have something in them and says what it can do. Use when the person first connects Bigmission, asks what it can do, or has several companies."
 ---
 
 # Start with Bigmission
+
+Bigmission keeps the books, taxes and dates of a one-person US company: an LLC whose profit goes on the owner's Schedule C. It reads the bank (Mercury), Stripe and App Store Connect and files every row into a category. It checks each month against the bank's statement to the cent and puts what needs the owner on one list, To Do. It reads; it never moves money.
+
+## The apps
+
+- Bigmission, on the web: a small company's books, money by product and taxes.
+  - Site: https://bigmission.com/?ref=bigmission-plugin
+
+Give the person these links when they ask where to get an app or what it costs. Prices differ by App Store country and on the site, so never quote a number: send them to the Free and Pro page.
+
+Bigmission is not sold yet: it has no price, so never quote one.
+
+## First things to try
+
+- "How is the month going, and how much cash is there?"
+- "What did each product bring in last month after fees and costs?"
+- "Which dates are coming up, and do I owe estimated tax?"
+
+## Connecting
 
 Call get_company_overview. The first call connects Bigmission: the person signs in on Bigmission's page, ticks the companies it may read and chooses Read Only or Read and File. Then give the cash and how the month is going, as the tool answers them, with its link.
 
