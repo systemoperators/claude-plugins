@@ -1,12 +1,13 @@
 # Basic Docs
 
-Basic Docs finds the official form for a task, such as a W-9, a US passport application or a Berlin address registration. It explains every box in the form's own words, with the agency's help quoted from its instructions, and says how to hand the form in, quoted from the agency with its link. It can also fill the form from what you said in the chat: you get a link to the form on basicdocs.app with your answers in place, where you check them, type the numbers that identify you, sign and download the PDF. Your answers travel in the link and are not kept. No account is needed.
+Basic Docs finds the official form for a task, such as a W-9, a US passport application or a Berlin address registration. It explains every box in the form's own words, with the agency's help quoted from its instructions, and says how to hand the form in, quoted from the agency with its link. It can also fill the form from what you said in the chat: you get a link to the form on basicdocs.app with your answers in place, where you check them, type the numbers that identify you, sign and download the PDF. Your answers travel in the link and are not kept. It also knows visas and other government procedures in 50 countries: who may apply, the documents, the fee and the steps with their forms, each in the government's own words with its link, and it puts the digital nomad visas side by side by the income they ask. No account is needed.
 
 ## What the plugin holds
 
 - one MCP server, Basic Docs, at https://mcp.basicdocs.app/mcp over streamable HTTP. It needs no account and no sign-in; the plugin carries no key, token or password
 - skills, which tell Claude how to use its tools:
   - basicdocs-forms: Finds the official form for a task (government agencies in the United States, Germany and the other places Basic Docs covers), explains its boxes with the agency's own help and how to hand it in, and fills it from the chat as a link to the form on basicdocs.app. Use when the person needs a form, asks what a form asks or where it goes, or wants help filling one.
+  - basicdocs-visas: Finds a visa or another government procedure (a residence permit, registering an address, a tax number) in the countries Basic Docs covers, gives who may apply, the documents, the fee and the steps with their official forms in the government's own words, and compares digital nomad visas by the income they ask. Use when the person asks which visa lets them live, work or study in a country, what a visa or permit asks for, or where they could go on a remote income.
 
 ## Install
 
