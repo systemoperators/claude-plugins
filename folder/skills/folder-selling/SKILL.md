@@ -1,6 +1,6 @@
 ---
 name: folder-selling
-description: "Sell or give away files and folders from Folder: connect Stripe, what can be sold, prices, free downloads and emails, previews, changes, and how a product did. Use when the person asks to sell or give away something they made, to set up payments, or how a product sold."
+description: "Selling or giving away files and folders on Folder: connecting Stripe, what can be sold, prices, free downloads and emails, previews, changes, and how a product did. Use when the person asks to sell or give away something they made, to set up payments, or how a product sold."
 ---
 
 # Sell or give away files and folders

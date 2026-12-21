@@ -1,6 +1,6 @@
 ---
 name: folder-sharing
-description: "Share a file or a folder from Folder with a link: anyone with the link, a password, anyone, an end date; stop a link; and where company sharing and invites are set. Use when the person asks for a link someone else can open, or asks to stop one."
+description: "Share links in Folder: a link to a file or a folder for anyone with it, with a password or for everyone, an end date, stopping a link, and where company sharing and invites are set. Use when the person asks for a link someone else can open, or asks to stop one."
 ---
 
 # Share a file or a folder

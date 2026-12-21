@@ -1,6 +1,6 @@
 ---
 name: folder-websites
-description: Put a folder from Folder online as a website, at a free name on folder.dev or at a domain the person owns, and take it down. Use when the person asks to put a site, a portfolio or a folder of pages on the web, or to take one down.
+description: "Websites from Folder: a folder online at a free name on folder.dev or at a domain the person owns, and taking one down. Use when the person asks to put a site, a portfolio or a folder of pages on the web, or to take one down."
 ---
 
 # Put a folder online as a website

@@ -1,6 +1,6 @@
 ---
 name: folder-files
-description: Find, read, save and edit files in Folder, bring in a file from a link or the computer, see a file's history and put a version back. Use when the person asks about one of their files, or asks to save, change or undo a change to one.
+description: "Files in Folder: finding, reading, saving and editing them, bringing one in from a link or the computer, a file's history and putting a version back. Use when the person asks about one of their files, or asks to save, change or undo a change to one."
 ---
 
 # Work with files in Folder

@@ -1,6 +1,6 @@
 ---
 name: folder-artifacts
-description: Publish a page you wrote to Folder as an artifact, share it, read the notes people leave on it, and change it with a new version. Use when the person asks to publish, keep or share a page you made, or asks what people said about one.
+description: "Pages on Folder (artifacts): publishing one you wrote, sharing it, reading the notes people leave on it, and changing it with a new version. Use when the person asks to publish, keep or share a page you made, or asks what people said about one."
 ---
 
 # Publish a page and work from its notes
