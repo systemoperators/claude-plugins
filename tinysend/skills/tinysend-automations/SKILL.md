@@ -1,6 +1,6 @@
 ---
 name: tinysend-automations
-description: "Explains Tinysend automations: the quality check before a newsletter goes out, triage, one-time code capture and data extraction on mailboxes, an engagement digest, and the domain health monitor; where each is turned on, scheduled and where its results show. Use when the person asks to check a newsletter for broken links and typos before sending, get a newsletter stats digest, sort incoming email with AI, or be told when DKIM breaks."
+description: "Tinysend automations: the quality check before a newsletter goes out, triage, one-time codes and data extraction on mailboxes, an engagement digest, and the domain health monitor; where each is turned on and where its results show. Use when the person asks to check a newsletter for broken links and typos before sending, get a newsletter stats digest, sort incoming email with AI, or be told when DKIM breaks."
 ---
 
 # Tinysend automations

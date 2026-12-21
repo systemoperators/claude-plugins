@@ -1,6 +1,6 @@
 ---
 name: tinysend-domain
-description: "Explains sending a Tinysend newsletter from the person's own domain (DKIM, SPF, DMARC and CNAME records, verify) and deliverability: the 30-day warm-up per mail provider, what happens over a day's limit, consent and spam rules, and dedicated IPs. Use when the person asks to use a custom domain, send from their own address, set up DKIM or SPF, why emails land in spam, about email warm-up or deliverability, or a dedicated IP."
+description: "A Tinysend newsletter sent from the person's own domain, and deliverability: the DKIM, SPF, DMARC and CNAME records, the 30-day warm-up per mail provider, what happens over a day's limit, spam rules and dedicated IPs. Use when the person asks to use a custom domain, send from their own address, set up DKIM or SPF, why emails land in spam, about email warm-up or deliverability, or a dedicated IP."
 ---
 
 # Your own domain and deliverability

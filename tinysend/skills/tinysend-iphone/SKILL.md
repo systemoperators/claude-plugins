@@ -1,6 +1,6 @@
 ---
 name: tinysend-iphone
-description: "Explains the Tinysend iPhone app: write and send a newsletter from the phone, approve, edit or reject a draft that arrived by email or from an agent, opens and clicks, subscribers and replies, adding people from Contacts, widgets, Siri, notifications and plans bought in the app. Use when the person asks about the Tinysend iPhone app, approving a newsletter draft on their phone, or getting a notification when someone subscribes or replies."
+description: "The Tinysend iPhone app: writing and sending from the phone, approving drafts that came by email or from an agent, opens and clicks, subscribers and replies, widgets, Siri and notifications. Use when the person asks about the Tinysend iPhone app, approving a newsletter draft on their phone, or getting a notification when someone subscribes or replies."
 ---
 
 # The Tinysend iPhone app
@@ -8,7 +8,7 @@ description: "Explains the Tinysend iPhone app: write and send a newsletter from
 ## Posts
 
 - Write the newsletter on the phone and send it to every subscriber.
-- A draft from an agent, or one that arrived by email, waits for their yes: approve, edit or reject. A draft written through this connection waits there too.
+- A draft from an agent, or one that arrived by email, waits for their yes: approve, edit or reject. A draft written in the chat waits there too.
 - Every sent post shows how many opened and clicked.
 - Share the subscribe page with one tap; share a page or words from any app to start a post.
 - Apple Intelligence suggests three subjects, on the iPhone.

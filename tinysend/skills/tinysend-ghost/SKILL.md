@@ -1,6 +1,6 @@
 ---
 name: tinysend-ghost
-description: "Explains sending a self-hosted Ghost site's newsletter through Tinysend instead of Mailgun: paste a Staff access token, Tinysend changes Ghost's Mailgun setting, add DKIM and bounce records, send a test; the config-file lines for Docker or Ghost-CLI, the errors and going back. Use when the person asks about Ghost newsletters, Ghost email without Mailgun, a Mailgun alternative for Ghost, or Ghost newsletter delivery."
+description: "A self-hosted Ghost site's newsletter sent through Tinysend instead of Mailgun: a Staff access token, the DKIM and bounce records, a test send, the config-file lines for Docker or Ghost-CLI, the errors and going back. Use when the person asks about Ghost newsletters, Ghost email without Mailgun, a Mailgun alternative for Ghost, or Ghost newsletter delivery."
 ---
 
 # Ghost's newsletter through Tinysend

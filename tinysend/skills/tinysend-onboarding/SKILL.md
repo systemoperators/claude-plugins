@@ -1,6 +1,6 @@
 ---
 name: tinysend-onboarding
-description: "Starts a person on Tinysend: what it is (newsletters written in their own mail app and sent from their own address, mailboxes, an iPhone app), where to get it, what to try first, then the newsletters this connection may use and what sending does. Use when the person first connects Tinysend, asks what it can do, wants to start an email newsletter, or has no newsletter yet."
+description: "Tinysend for someone new: newsletters written in their own mail app and sent from their own address, mailboxes and the iPhone app; where to get it, what to try first, which newsletters Tinysend's tools may use, and what sending does. Use when the person first connects Tinysend, asks what it can do, wants to start an email newsletter, or has no newsletter yet."
 ---
 
 # Start using Tinysend
@@ -26,9 +26,9 @@ Give the person these links when they ask where to get an app or what it costs. 
 - The iPhone app, its approvals and widgets (tinysend-iphone).
 - Free and paid plans: tinysend-plans.
 
-## This connection
+## Tinysend's tools
 
-On first use, call list_newsletters to see the newsletters this connection may use. Never assume one that is not listed; the person adds others by connecting Tinysend again.
+On first use, call list_newsletters to see the newsletters Tinysend's tools may use. Never assume one that is not listed; the person adds others by connecting Tinysend again.
 
 If none are listed, offer to start one with create_newsletter: it gets its own address and no subscribers, and sends nothing. Make it once the person agrees and has given it a name.
 

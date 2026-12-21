@@ -1,6 +1,6 @@
 ---
 name: tinysend-groups
-description: "Explains a newsletter for a club, church, school class, lodge or family with Tinysend, and moving off a Gmail BCC list: Gmail's sending limits, an address to write to, approval before anything goes out, members' own copies with an unsubscribe link, and keeping updates out of the public archive. Use when the person asks how to email a group or club newsletter, send a newsletter from Gmail, stop using BCC, replace TinyLetter, or keep members' addresses private."
+description: "A newsletter for a club, church, school class or family with Tinysend, and moving off a Gmail BCC list: Gmail's sending limits, approval before anything goes out, each member's own copy with an unsubscribe link, and updates kept out of the public archive. Use when the person asks how to email a group or club newsletter, send a newsletter from Gmail, stop using BCC, replace TinyLetter, or keep members' addresses private."
 ---
 
 # A newsletter for a group, or out of a Gmail BCC list

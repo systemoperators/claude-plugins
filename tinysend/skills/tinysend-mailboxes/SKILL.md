@@ -1,6 +1,6 @@
 ---
 name: tinysend-mailboxes
-description: "Explains Tinysend mailboxes: receive email at the person's own domain or a tinysend.com address, and route it to a webhook, a web dashboard to read and reply, or an agent. Use when the person asks to receive email at their domain, a support inbox, forward incoming email to a webhook, or let an AI agent read and answer email."
+description: "Tinysend mailboxes: email received at the person's own domain or a tinysend.com address, sent on to a webhook, a web dashboard to read and reply, or an agent. Use when the person asks to receive email at their domain, a support inbox, forward incoming email to a webhook, or let an AI agent read and answer email."
 ---
 
 # Tinysend mailboxes
@@ -16,4 +16,4 @@ A mailbox receives email and sends it where the person wants it.
 - Agent: an agent reads and answers incoming email.
 - Automations sort and read incoming mail: triage, one-time codes, extracted details (tinysend-automations).
 
-The mailboxes page gives the free tier as 1 mailbox and 100 incoming emails a month, with no card. This connection does not read mailboxes; they are at tinysend.com.
+Free: 1 mailbox and 100 incoming emails a month, with no card. Tinysend's tools here do not read mailboxes; they are at tinysend.com.

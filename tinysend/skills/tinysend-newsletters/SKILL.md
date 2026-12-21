@@ -35,7 +35,7 @@ Report success only after a tool succeeds, with the link it returns.
 
 | Read tool | Returns |
 |---|---|
-| list_newsletters | the newsletters this connection may use, each with its id, its subscribers, its address and when it last sent |
+| list_newsletters | the newsletters Tinysend's tools may use, each with its id, its subscribers, its address and when it last sent |
 | list_posts | a newsletter's latest posts, newest first, drafts included: each with its id, its status, when it was sent and how many people opened and clicked |
 | read_post | a post's subject, its markdown, its status, when it was sent and its numbers (recipients, delivered, opened, clicked, bounced) |
 | read_newsletter | a newsletter's subscribers by status (active, waiting to confirm, unsubscribed, bounced), how many joined in the last week and month, and its opens and clicks across every send |

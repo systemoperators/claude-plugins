@@ -1,6 +1,6 @@
 ---
 name: tinysend-move
-description: "Explains moving a newsletter list to Tinysend from Substack, beehiiv, Mailchimp, MailerLite or Buttondown: where each exports its subscribers, which subscribers come in and which stay out, and writing issues from the person's own mail app afterwards. Use when the person asks how to move or migrate from Substack, beehiiv, Mailchimp, MailerLite or Buttondown, export their subscribers, or wants an alternative to one of them."
+description: "Moving a newsletter list to Tinysend from Substack, beehiiv, Mailchimp, MailerLite or Buttondown: where each exports its subscribers, who comes in and who stays out, and writing issues from the person's own mail app afterwards. Use when the person asks how to move or migrate from Substack, beehiiv, Mailchimp, MailerLite or Buttondown, export their subscribers, or wants an alternative to one of them."
 ---
 
 # Move a list to Tinysend
@@ -39,4 +39,4 @@ On sign-up, Tinysend asks where the list is now. It shows who comes in before an
 
 They write each issue in Gmail, Apple Mail or Outlook and send it to the newsletter's address. It becomes a draft they review, and every reader gets their own copy from their address. Billing counts emails sent, never subscribers stored (tinysend-plans).
 
-Through this connection, import_subscribers also brings in an export's text, as tinysend-newsletters says.
+In the chat, import_subscribers also brings in an export's text, as tinysend-newsletters says.
