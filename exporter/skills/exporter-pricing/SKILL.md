@@ -1,6 +1,6 @@
 ---
 name: exporter-pricing
-description: "Explains what Exporter gives free and what needs a purchase or a subscription: every Mac app free up to an allowance with Bear and Logseq free with no limit, one-time unlocks per app or Everything, the license key from exporter.dev, the iPhone app's free days and unlocks, and Exporter Cloud for Linear and Notion with its free week; and what this connection answers when Exporter Cloud is missing. Use when the person asks what Exporter costs, whether it is free, what the free limit is, why new notes stopped exporting, how to unlock, restore a purchase or use a license key."
+description: "Exporter free and paid: every Mac app free up to an allowance (Bear and Logseq with no limit), one-time unlocks per app or Everything, the license key from exporter.dev, the iPhone app's free days and unlocks, and Exporter Cloud for Linear and Notion with its free week. Use when the person asks what Exporter costs, whether it is free, what the free limit is, why new notes stopped exporting, how to unlock, restore a purchase or use a license key."
 ---
 
 # Exporter: free, unlocks and Exporter Cloud
@@ -33,4 +33,4 @@ Free: the last 30 days of Apple Health and of every WhatsApp chat, the last thre
 
 Linear and Notion sync through Exporter's server, so they are a subscription, not an unlock. The first 7 days are free from the first connect. Then it is Linear or Notion on its own, or All Cloud for both, monthly or yearly. When it ends, syncing stops and the files stay.
 
-This connection may answer that it can read nothing yet: no app was ticked, or the account has no Exporter Cloud for it. Say so plainly. They connect Linear or Notion at https://exporter.dev/app/add, which starts the free week, then connect Exporter here again and tick the workspaces.
+Exporter's tools may answer that they can read nothing yet: no app was ticked, or the account has no Exporter Cloud for it. Say so plainly. They connect Linear or Notion at https://exporter.dev/app/add, which starts the free week, then connect Exporter here again and tick the workspaces.

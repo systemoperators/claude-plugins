@@ -1,6 +1,6 @@
 ---
 name: exporter-voice-memos
-description: "Read the person's Voice Memos and their transcripts as the Markdown files Exporter for Mac writes, in Claude Code or Codex on that Mac with the exporter command and the files. Use when asked what a recording said, to find a voice memo by its words, or to export or back up Voice Memos and their transcripts to Markdown."
+description: "Voice Memos and their transcripts as Markdown from Exporter for Mac, read in Claude Code or Codex on that Mac with the exporter command and the files. Use when asked what a recording said, to find a voice memo by its words, or to export or back up Voice Memos and their transcripts to Markdown."
 ---
 
 # Voice Memos with Exporter

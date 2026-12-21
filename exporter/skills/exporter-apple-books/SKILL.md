@@ -1,6 +1,6 @@
 ---
 name: exporter-apple-books
-description: "Read the person's Apple Books library, highlights and notes as the Markdown files Exporter for Mac writes, one file per book, in Claude Code or Codex on that Mac with the exporter command and the files. Use when asked what they highlighted in a book, their notes on a book, which books they finished, or to export or back up Apple Books highlights and notes to Markdown."
+description: "Apple Books highlights and notes as Markdown from Exporter for Mac, one file per book, read in Claude Code or Codex on that Mac with the exporter command and the files. Use when asked what they highlighted in a book, their notes on a book, which books they finished, or to export or back up Apple Books highlights and notes to Markdown."
 ---
 
 # Apple Books with Exporter

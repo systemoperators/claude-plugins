@@ -1,6 +1,6 @@
 ---
 name: exporter-wallet
-description: "Read the person's Apple Wallet as Markdown files from Exporter: card transactions month by month from Exporter for iPhone (with CSV), and passes and orders from Exporter for Mac. Use when asked what they spent in a month or on a category or shop, an Apple Card or Apple Cash transaction, a boarding pass or ticket, an order's tracking, or how to export or back up Wallet to Markdown or CSV."
+description: "Apple Wallet as Markdown from Exporter: card transactions month by month from Exporter for iPhone (with CSV), and passes and orders from Exporter for Mac. Use when asked what they spent in a month or on a category or shop, an Apple Card or Apple Cash transaction, a boarding pass or ticket, an order's tracking, or how to export or back up Wallet to Markdown or CSV."
 ---
 
 # Wallet with Exporter

@@ -1,6 +1,6 @@
 ---
 name: exporter-apple-health
-description: "Read the person's Apple Health data as the Markdown files Exporter for iPhone writes, one file per day plus one per workout, from the folder they picked on the iPhone. Use when asked about their sleep, steps, heart rate, HRV, workouts, runs, weight or medications on a day or over weeks, or how to export or back up Apple Health to Markdown or CSV."
+description: "Apple Health data as Markdown from Exporter for iPhone, one file per day plus one per workout, read from the folder the person picked on the iPhone. Use when asked about their sleep, steps, heart rate, HRV, workouts, runs, weight or medications on a day or over weeks, or how to export or back up Apple Health to Markdown or CSV."
 ---
 
 # Apple Health with Exporter

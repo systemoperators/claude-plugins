@@ -1,6 +1,6 @@
 ---
 name: exporter-kindle
-description: "Read the person's Kindle highlights and notes as the Markdown files Exporter for Mac writes from the Kindle app on that Mac, one file per book, in Claude Code or Codex there. Use when asked what they highlighted in a Kindle book, their notes on it, or to export or back up Kindle highlights and notes to Markdown."
+description: "Kindle highlights and notes as Markdown from Exporter for Mac, one file per book from the Kindle app on that Mac, read in Claude Code or Codex there. Use when asked what they highlighted in a Kindle book, their notes on it, or to export or back up Kindle highlights and notes to Markdown."
 ---
 
 # Kindle with Exporter

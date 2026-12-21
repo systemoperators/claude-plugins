@@ -1,6 +1,6 @@
 ---
 name: exporter-whatsapp
-description: "Read WhatsApp chats the person exported with WhatsApp's Export Chat into Exporter for iPhone, which writes each chat as Markdown with a PDF and its media. Use when asked what someone said in a WhatsApp chat, to summarize or search a WhatsApp group, or how to export or back up WhatsApp chats to Markdown or PDF."
+description: "WhatsApp chats exported with WhatsApp's Export Chat into Exporter for iPhone, each written as Markdown with a PDF and its media. Use when asked what someone said in a WhatsApp chat, to summarize or search a WhatsApp group, or how to export or back up WhatsApp chats to Markdown or PDF."
 ---
 
 # WhatsApp with Exporter

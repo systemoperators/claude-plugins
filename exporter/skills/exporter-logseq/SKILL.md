@@ -1,6 +1,6 @@
 ---
 name: exporter-logseq
-description: "Explains exporting a Logseq graph to Obsidian-ready Markdown with Exporter for Mac, free: journals as daily notes, namespaces as folders, properties as front matter, tasks as checkboxes, kept in step while the person writes in Logseq. Use when the person asks to export Logseq, move from Logseq to Obsidian, or turn a Logseq graph or its journals into Markdown files."
+description: "A Logseq graph as Obsidian-ready Markdown with Exporter for Mac, free: journals as daily notes, namespaces as folders, properties as front matter, tasks as checkboxes, kept in step while the person writes in Logseq. Use when the person asks to export Logseq, move from Logseq to Obsidian, or turn a Logseq graph or its journals into Markdown files."
 ---
 
 # Logseq to Markdown with Exporter

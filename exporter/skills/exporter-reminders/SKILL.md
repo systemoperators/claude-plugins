@@ -1,6 +1,6 @@
 ---
 name: exporter-reminders
-description: "Read the person's Apple Reminders as the Markdown files Exporter writes on the Mac or the iPhone, one checklist file per list, in Claude Code or Codex on a Mac with the exporter command and the files. Use when asked what is due, what is still open or done in a Reminders list, or to export or back up Apple Reminders to Markdown."
+description: "Apple Reminders as Markdown from Exporter on the Mac or the iPhone, one checklist file per list, read in Claude Code or Codex on a Mac with the exporter command and the files. Use when asked what is due, what is still open or done in a Reminders list, or to export or back up Apple Reminders to Markdown."
 ---
 
 # Apple Reminders with Exporter

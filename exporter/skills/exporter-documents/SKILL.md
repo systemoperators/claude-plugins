@@ -1,6 +1,6 @@
 ---
 name: exporter-documents
-description: "Explains converting a folder of Word, PowerPoint, Excel, EPUB and PDF files to Markdown (and plain HTML) with Exporter for Mac, kept current as the documents change: scanned PDFs read by text recognition on the Mac, the front matter each note gets, what is left out and the fixes. Use when the person asks to convert Word, docx, PowerPoint, Excel, xlsx or PDF to Markdown, turn scanned PDFs into text, or bring documents into Obsidian or an assistant."
+description: "Word, PowerPoint, Excel, EPUB and PDF files as Markdown (and plain HTML) with Exporter for Mac, a folder kept current as the documents change: scanned PDFs read by text recognition on the Mac, the front matter each note gets, what is left out and the fixes. Use when the person asks to convert Word, docx, PowerPoint, Excel, xlsx or PDF to Markdown, turn scanned PDFs into text, or bring documents into Obsidian or an assistant."
 ---
 
 # Documents to Markdown with Exporter

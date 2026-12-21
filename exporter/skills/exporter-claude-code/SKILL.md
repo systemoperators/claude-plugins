@@ -1,6 +1,6 @@
 ---
 name: exporter-claude-code
-description: "Explains keeping Claude Code sessions with Exporter for Mac: every session as a Markdown note per project, the original log beside it, updated while a session runs, before Claude Code deletes its logs after thirty days. Use when the person asks to export, save, back up or search Claude Code sessions or chat history, or keep them in Obsidian."
+description: "Claude Code sessions kept with Exporter for Mac: every session as a Markdown note per project, the original log beside it, updated while a session runs, before Claude Code deletes its logs after thirty days. Use when the person asks to export, save, back up or search Claude Code sessions or chat history, or keep them in Obsidian."
 ---
 
 # Claude Code sessions as Markdown with Exporter

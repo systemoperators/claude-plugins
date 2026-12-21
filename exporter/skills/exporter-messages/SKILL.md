@@ -1,6 +1,6 @@
 ---
 name: exporter-messages
-description: "Find and read the person's Messages, their iMessage and text messages (SMS and RCS), as the Markdown files Exporter for Mac writes, one file per conversation, in Claude Code or Codex on that Mac with the exporter command and the files. Use when asked what someone said in iMessage or a text message, to find a text, summarize a conversation, or export or back up iMessages and text messages to Markdown or PDF."
+description: "Messages (iMessage and text messages, SMS and RCS) as Markdown from Exporter for Mac, one file per conversation, found and read in Claude Code or Codex on that Mac with the exporter command and the files. Use when asked what someone said in iMessage or a text message, to find a text, summarize a conversation, or export or back up iMessages and text messages to Markdown or PDF."
 ---
 
 # Messages (iMessage and text messages) with Exporter

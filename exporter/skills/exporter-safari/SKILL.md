@@ -1,6 +1,6 @@
 ---
 name: exporter-safari
-description: "Read the person's Safari history, bookmarks, Reading List and open tabs as the Markdown files Exporter for Mac writes, in Claude Code or Codex on that Mac with the exporter command and the files. Use when asked which page they read about something, what they browsed on a day, a lost bookmark or tab, their Reading List, or to export or back up Safari history or bookmarks to Markdown."
+description: "Safari history, bookmarks, Reading List and open tabs as Markdown from Exporter for Mac, read in Claude Code or Codex on that Mac with the exporter command and the files. Use when asked which page they read about something, what they browsed on a day, a lost bookmark or tab, their Reading List, or to export or back up Safari history or bookmarks to Markdown."
 ---
 
 # Safari with Exporter

@@ -1,6 +1,6 @@
 ---
 name: exporter-calendar
-description: "Read the person's Apple Calendar as the Markdown files Exporter writes on the Mac or the iPhone, one file per month, in Claude Code or Codex on a Mac with the exporter command and the files. Use when asked what is on the calendar, when a meeting was, who was at an event, or to export or back up Apple Calendar to Markdown."
+description: "Apple Calendar as Markdown from Exporter on the Mac or the iPhone, one file per month, read in Claude Code or Codex on a Mac with the exporter command and the files. Use when asked what is on the calendar, when a meeting was, who was at an event, or to export or back up Apple Calendar to Markdown."
 ---
 
 # Apple Calendar with Exporter

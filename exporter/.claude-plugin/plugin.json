@@ -1,7 +1,7 @@
 {
   "name": "exporter-dev",
   "displayName": "Exporter.dev",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "description": "Export Apple Notes, Messages, Mail, Bear, Logseq, Claude Code sessions, documents, Apple Health, WhatsApp and more to Markdown files and Obsidian with Exporter for Mac and iPhone, and search and read your Linear and Notion.",
   "author": {
     "name": "system operator",

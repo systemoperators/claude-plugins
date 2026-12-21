@@ -1,6 +1,6 @@
 ---
 name: exporter-screen-time
-description: "Read the person's Screen Time days as the Markdown files Exporter for Mac writes, time per app and website, notifications and sessions, in Claude Code or Codex on that Mac with the exporter command and the files. Use when asked how much time went to an app or a site, a day's or a week's screen time, or to export or back up Screen Time to Markdown."
+description: "Screen Time as Markdown from Exporter for Mac, time per app and website, notifications and sessions, read in Claude Code or Codex on that Mac with the exporter command and the files. Use when asked how much time went to an app or a site, a day's or a week's screen time, or to export or back up Screen Time to Markdown."
 ---
 
 # Screen Time with Exporter

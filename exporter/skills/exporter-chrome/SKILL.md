@@ -1,6 +1,6 @@
 ---
 name: exporter-chrome
-description: "Read the person's Google Chrome history, bookmarks and open tabs as the Markdown files Exporter for Mac writes, every profile, in Claude Code or Codex on that Mac with the exporter command and the files. Use when asked which page they read in Chrome, what they browsed on a day, a lost Chrome bookmark or tab, or to export or back up Chrome history or bookmarks to Markdown."
+description: "Google Chrome history, bookmarks and open tabs as Markdown from Exporter for Mac, every profile, read in Claude Code or Codex on that Mac with the exporter command and the files. Use when asked which page they read in Chrome, what they browsed on a day, a lost Chrome bookmark or tab, or to export or back up Chrome history or bookmarks to Markdown."
 ---
 
 # Chrome with Exporter

@@ -1,6 +1,6 @@
 ---
 name: exporter-contacts
-description: "Look up people in the person's Apple Contacts as the Markdown files Exporter writes on the Mac or the iPhone, one file per card, in Claude Code or Codex on a Mac with the exporter command and the files. Use when asked for someone's number, email, address, birthday or company, who works where, or to export or back up Contacts to Markdown."
+description: "Apple Contacts as Markdown from Exporter on the Mac or the iPhone, one file per card, for looking people up in Claude Code or Codex on a Mac with the exporter command and the files. Use when asked for someone's number, email, address, birthday or company, who works where, or to export or back up Contacts to Markdown."
 ---
 
 # Contacts with Exporter

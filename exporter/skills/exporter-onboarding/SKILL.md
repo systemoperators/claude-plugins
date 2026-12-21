@@ -1,6 +1,6 @@
 ---
 name: exporter-onboarding
-description: "Starts a person on Exporter: what Exporter for Mac and Exporter for iPhone export to Markdown (Apple Notes, Messages, Mail, Bear, Logseq, documents, Apple Health, WhatsApp and more), where to get them, first things to try, what this connection reads with list_sources, how Claude Code on the Mac reads the files with the exporter command, and the skill for each app. Use when the person first asks about Exporter, what it can export or read, where to get it, how to install the exporter command, or asks about an app and it is not yet known where its files are."
+description: "Exporter for someone new: what Exporter for Mac and Exporter for iPhone export to Markdown (Apple Notes, Messages, Mail, Bear, Apple Health, WhatsApp and more), where to get them, first things to try, what the connector reads with list_sources, how Claude Code on the Mac reads the files with the exporter command, and the skill for each app. Use when the person first asks about Exporter, what it can export or read, where to get it, how to install the exporter command, or asks about an app and it is not yet known where its files are."
 ---
 
 # Start using Exporter
@@ -9,7 +9,7 @@ Exporter writes a person's apps as Markdown files in a folder they choose, and k
 
 - Exporter for Mac exports Apple Notes, Messages (iMessage and texts), Mail, Calendar, Reminders, Contacts, phone calls and voicemail, Voice Memos, Safari, Chrome and Screen Time. Also Wallet, Apple Books, Kindle, Podcasts, Claude Code sessions, Bear, Logseq, and a folder of Word, PowerPoint, Excel and PDF documents. No account, nothing uploaded, no Full Disk Access: each app is one folder the person selects. It has a command, `exporter`, and a local MCP server.
 - Exporter for iPhone exports Apple Health (a file a day, numbers as CSV, workouts with GPX routes), WhatsApp chats as Markdown and PDF, Wallet transactions, Contacts, Calendar and Reminders, to a folder picked in Files.
-- Exporter Cloud keeps Linear and Notion as the same kind of files, with every earlier version. That is what this connection reads.
+- Exporter Cloud keeps Linear and Notion as the same kind of files, with every earlier version. That is what Exporter's tools in the chat read.
 
 ## The apps
 
@@ -31,11 +31,11 @@ Exporter for Mac is also sold on exporter.dev, https://exporter.dev/download: th
 
 ## Here, through the connector
 
-This connection (mcp.exporter.dev) reads Linear and Notion workspaces through Exporter Cloud, and nothing from a Mac or an iPhone: those files stay in their folders. iCloud Drive › Exporter is the folder both apps can share.
+The connector (mcp.exporter.dev) reads Linear and Notion workspaces through Exporter Cloud, and nothing from a Mac or an iPhone: those files stay in their folders. iCloud Drive › Exporter is the folder both apps can share.
 
-Call list_sources first. It names each Linear and Notion workspace this connection may read, how many files it holds and when one last changed.
+Call list_sources first. It names each Linear and Notion workspace Exporter may read, how many files it holds and when one last changed.
 - Names none: nothing is connected, and its answer says what to connect. Linear or Notion: Connect under Cloud on Home in Exporter for Mac, or Add a Source at exporter.dev/app/add (the first connect starts a 7-day trial).
-- Asked about a Mac's app or Apple Health: say this connection cannot read it, and which device exports it (above). It is read in Claude Code or Codex on the Mac, with the `exporter` command and the files, as the skill for that app says.
+- Asked about a Mac's app or Apple Health: say the connector cannot read it, and which device exports it (above). It is read in Claude Code or Codex on the Mac, with the `exporter` command and the files, as the skill for that app says.
 
 ## Two Mac editions
 

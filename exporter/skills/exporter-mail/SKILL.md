@@ -1,6 +1,6 @@
 ---
 name: exporter-mail
-description: "Find and read the person's Apple Mail as the Markdown files Exporter for Mac writes, one file per email, in Claude Code or Codex on that Mac with the exporter command and the files. Use when asked to find an email, what someone wrote, a receipt or order in Mail, mail from a sender or a month, or to export or back up Apple Mail to Markdown."
+description: "Apple Mail as Markdown from Exporter for Mac, one file per email, found and read in Claude Code or Codex on that Mac with the exporter command and the files. Use when asked to find an email, what someone wrote, a receipt or order in Mail, mail from a sender or a month, or to export or back up Apple Mail to Markdown."
 ---
 
 # Apple Mail with Exporter

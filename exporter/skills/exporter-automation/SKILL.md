@@ -1,6 +1,6 @@
 ---
 name: exporter-automation
-description: "Run Exporter for Mac's exporter command on a schedule or from a script: Scheduled Exports (exporter schedule add), cron, a launchd agent, a Carbon Copy Cloner pre-flight, and what each exit code means. Mac only, in Claude Code or a terminal on that Mac. Use when asked to back up Apple Notes or other apps every night, export on a schedule, add Exporter to a backup script, or why a scheduled export failed."
+description: "Exporter for Mac's exporter command on a schedule or in a script: Scheduled Exports (exporter schedule add), cron, a launchd agent, a Carbon Copy Cloner pre-flight, and what each exit code means. Mac only, in Claude Code or a terminal on that Mac. Use when asked to back up Apple Notes or other apps every night, export on a schedule, add Exporter to a backup script, or why a scheduled export failed."
 ---
 
 # Exporter on a schedule

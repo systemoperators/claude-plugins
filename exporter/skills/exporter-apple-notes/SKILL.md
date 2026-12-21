@@ -1,6 +1,6 @@
 ---
 name: exporter-apple-notes
-description: "Find, read and summarize the person's Apple Notes as the Markdown files Exporter for Mac writes, one file per note, in Claude Code or Codex on that Mac with the exporter command and the files. Use when asked about something in Apple Notes, a note's earlier text, notes changed lately, or to export or back up Apple Notes to Markdown or HTML."
+description: "Apple Notes as Markdown from Exporter for Mac, one file per note, found, read and summarized in Claude Code or Codex on that Mac with the exporter command and the files. Use when asked about something in Apple Notes, a note's earlier text, notes changed lately, or to export or back up Apple Notes to Markdown or HTML."
 ---
 
 # Apple Notes with Exporter

@@ -1,6 +1,6 @@
 ---
 name: exporter-bear
-description: "Explains exporting Bear notes to Markdown with Exporter for Mac, free with no limit: one folder per tag, attachments copied beside the notes, kept in sync while the person writes in Bear. Use when the person asks to export or back up Bear notes, move Bear to Obsidian, or get Bear notes out as Markdown or HTML."
+description: "Bear notes as Markdown with Exporter for Mac, free with no limit: one folder per tag, attachments copied beside the notes, kept in sync while the person writes in Bear. Use when the person asks to export or back up Bear notes, move Bear to Obsidian, or get Bear notes out as Markdown or HTML."
 ---
 
 # Bear to Markdown with Exporter

@@ -1,6 +1,6 @@
 ---
 name: exporter-phone-calls
-description: "Read the person's phone call history and voicemail as the Markdown files Exporter for Mac writes from the calls the Mac keeps, with Apple's voicemail transcripts, in Claude Code or Codex on that Mac with the exporter command and the files. Use when asked who called, a missed call, how often or how long they talked to someone, what a voicemail said, or to export or back up call history and voicemail to Markdown."
+description: "Phone call history and voicemail as Markdown from Exporter for Mac, from the calls the Mac keeps, with Apple's voicemail transcripts, read in Claude Code or Codex on that Mac with the exporter command and the files. Use when asked who called, a missed call, how often or how long they talked to someone, what a voicemail said, or to export or back up call history and voicemail to Markdown."
 ---
 
 # Phone calls and voicemail with Exporter

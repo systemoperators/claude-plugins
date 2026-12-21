@@ -1,6 +1,6 @@
 ---
 name: exporter-obsidian
-description: "Explains getting Apple Notes, Bear, Logseq, Notion, Word and PDF documents and other apps into an Obsidian vault as Markdown with Exporter, kept in sync while the person keeps writing in the original app: the steps, what lands in the vault, the Bases views, the companion plugin and the mistakes to avoid. Use when the person asks how to move, export or sync Apple Notes, Bear, Logseq or Notion to Obsidian, turn notes into Markdown for an Obsidian vault, or open the export in Wander."
+description: "Apple Notes, Bear, Logseq, Notion, documents and other apps in an Obsidian vault as Markdown with Exporter, kept in sync while the person keeps writing in the original app: the steps, what lands in the vault, the Bases views, the companion plugin and the mistakes to avoid. Use when the person asks how to move, export or sync Apple Notes, Bear, Logseq or Notion to Obsidian, turn notes into Markdown for an Obsidian vault, or open the export in Wander."
 ---
 
 # Apps into an Obsidian vault with Exporter

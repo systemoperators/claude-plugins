@@ -1,6 +1,6 @@
 ---
 name: exporter-podcasts
-description: "Read the person's Apple Podcasts shows, episodes and transcripts as the Markdown files Exporter for Mac writes, in Claude Code or Codex on that Mac. Use when asked which shows they follow, what they listened to, what a podcast episode said, or to export or back up Apple Podcasts to Markdown."
+description: "Apple Podcasts shows, episodes and transcripts as Markdown from Exporter for Mac, read in Claude Code or Codex on that Mac. Use when asked which shows they follow, what they listened to, what a podcast episode said, or to export or back up Apple Podcasts to Markdown."
 ---
 
 # Apple Podcasts with Exporter
