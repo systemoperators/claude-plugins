@@ -1,6 +1,6 @@
 ---
 name: basicdocs-website
-description: "Explains what basicdocs.app does in the browser with no assistant and no account: search for an official form, fill it in on its page and download the PDF, fill any PDF form online, sign a PDF, make an invoice, résumé or cover letter from a template, compare digital nomad visas, the Moving to Berlin checklist, and forms pages in German, Ukrainian, Polish, Turkish and Spanish. Use when the person asks to fill a PDF form online, sign a PDF without uploading it, find an invoice or résumé template, or wants to do it themselves on the site."
+description: "basicdocs.app in the browser, with no assistant and no account: official forms found, filled on their page and downloaded, any PDF form filled or signed, invoice, résumé and cover letter templates, digital nomad visas compared, and the Moving to Berlin checklist. Use when the person asks to fill a PDF form online, sign a PDF without uploading it, find an invoice or résumé template, or wants to do it themselves on the site."
 ---
 
 # basicdocs.app in the browser
@@ -29,4 +29,4 @@ basicdocs.app/templates: invoices, résumés and cover letters. The person types
 - basicdocs.app/visas/digital-nomad: the digital nomad visas side by side, with the income each asks, how long it lasts, the fee and where to apply, sorted by country or by income.
 - basicdocs.app/move-to/berlin: the first steps after moving to Berlin as one checklist, each with its deadline in the agency's words and its forms to fill. Ticks stay in that browser.
 
-From the chat, this connection does the same work and hands the person a link to the right page.
+From the chat, Basic Docs' tools do the same work and hands the person a link to the right page.

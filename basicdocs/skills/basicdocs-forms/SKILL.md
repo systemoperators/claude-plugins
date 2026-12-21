@@ -1,11 +1,11 @@
 ---
 name: basicdocs-forms
-description: Finds the official form for a task (government agencies in the United States, Germany and the other places Basic Docs covers), explains its boxes with the agency's own help and how to hand it in, and fills it from the chat as a link to the form on basicdocs.app. Use when the person needs a form, asks what a form asks or where it goes, or wants help filling one.
+description: "Official forms with Basic Docs (agencies in the United States, Germany and the other places it covers): the form for a task, its boxes in the agency's own help, how to hand it in, and the form filled from the chat as a link on basicdocs.app. Use when the person needs a form, asks what a form asks or where it goes, or wants help filling one."
 ---
 
 # Official forms with Basic Docs
 
-Use Basic Docs when the person needs an official form: to find the right one for a task, to understand what its boxes ask, to know how to hand it in, or to fill it. General questions and writing do not need Basic Docs.
+Use Basic Docs for an official form. General questions and writing do not need Basic Docs.
 
 ## Find the form
 

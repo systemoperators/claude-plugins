@@ -1,11 +1,11 @@
 ---
 name: basicdocs-signing
-description: "Opens a PDF on Basic Docs' signing page, where the person draws their signature once and it is placed on every line the PDF asks for it. Use when the person wants to sign a PDF: one Basic Docs just filled, or one they have."
+description: "Signing a PDF on Basic Docs' signing page: the person draws their signature once and it is placed on every line the PDF asks for it. Use when the person wants to sign a PDF: one Basic Docs just filled, or one they have."
 ---
 
 # Signing with Basic Docs
 
-Use Basic Docs when the person wants to sign a PDF. A signature is only ever drawn by the person on the signing page: never describe, type or invent one, and never ask for one in the chat.
+A signature is only ever drawn by the person on the signing page: never describe, type or invent one, and never ask for one in the chat.
 
 ## Sign it
 

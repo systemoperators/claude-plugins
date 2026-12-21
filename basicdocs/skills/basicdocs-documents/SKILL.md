@@ -1,6 +1,6 @@
 ---
 name: basicdocs-documents
-description: "Makes an invoice, a résumé or a cover letter from what the person says in the chat, as a PDF made on basicdocs.app that they check and download, and changes it when they ask. Use when the person wants a document of their own made or changed: an invoice for a client, a résumé, a cover letter."
+description: "An invoice, a résumé or a cover letter from what the person says in the chat: a PDF made on basicdocs.app that they check and download, changed when they ask. Use when the person wants a document of their own made or changed: an invoice for a client, a résumé, a cover letter."
 ---
 
 # Documents with Basic Docs

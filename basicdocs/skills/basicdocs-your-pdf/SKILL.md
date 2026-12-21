@@ -1,11 +1,11 @@
 ---
 name: basicdocs-your-pdf
-description: "Fills a PDF of the person's own (a lease, an application, a school or club form) from what they say in the chat. Use when the person wants a PDF they have filled in: one they dropped in the chat, or one on their computer."
+description: "A PDF of the person's own (a lease, an application, a school or club form) filled from what they say in the chat. Use when the person wants a PDF they have filled in: one they dropped in the chat, or one on their computer."
 ---
 
 # A PDF of your own with Basic Docs
 
-Use Basic Docs when the person wants a PDF of their own filled: an application, a lease, a school or club form. For a government form Basic Docs knows by its name or number, the forms skill and fill_form explain every box too.
+For a government form Basic Docs knows by its name or number, the forms skill and fill_form explain every box too.
 
 ## The PDF came with the chat
 

@@ -1,11 +1,11 @@
 ---
 name: basicdocs-visa-application
-description: "Takes the person through any visa or residence permit Basic Docs covers: which one fits, the papers to gather, each official form filled, and how to hand it in, in the government's own words. Use when the person is applying for a visa or permit, or asks how to get one for a country."
+description: "A visa or residence permit application with Basic Docs, start to finish: which one fits, the papers to gather, each official form filled, and how to hand it in, in the government's own words. Use when the person is applying for a visa or permit, or asks how to get one for a country."
 ---
 
 # A visa application, start to finish
 
-Use this when the person is applying for a visa or a residence permit, or wants to know how to. Every fact comes from Basic Docs' answers, each the government's own sentence with its link.
+Every fact comes from Basic Docs' answers, each the government's own sentence with its link.
 
 1. Find it. Call search_procedures with their words and the country; a kind (visa, residence) narrows it. When several fit, show each one's who-may-apply line from get_procedure and let the person pick. Never pick for them on facts Basic Docs did not give.
 2. Explain it. get_procedure gives who may apply, the documents, the fee, the deadline, how long it takes and where to apply. Give the documents as a checklist they can tick, each with its link.

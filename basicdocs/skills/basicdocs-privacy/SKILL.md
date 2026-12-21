@@ -1,6 +1,6 @@
 ---
 name: basicdocs-privacy
-description: "Explains what Basic Docs keeps and what it never sees: forms and PDFs filled in the browser, answers from the chat that travel in the link, a PDF from the chat deleted after 24 hours, identity numbers and signatures never taken from the chat, searches, tool counts, and how to reach support. Use when the person asks whether Basic Docs is safe or private, whether their PDF is uploaded, what happens to their Social Security number, or who makes it."
+description: "What Basic Docs keeps and never sees: forms and PDFs filled in the browser, answers from the chat that travel in the link, a PDF from the chat deleted after 24 hours, identity numbers and signatures never taken from the chat, and how to reach support. Use when the person asks whether Basic Docs is safe or private, whether their PDF is uploaded, what happens to their Social Security number, or who makes it."
 ---
 
 # What Basic Docs keeps
@@ -14,7 +14,7 @@ Basic Docs is made and run by System Operator LLC. There is no account and no si
 - A search goes to the server to look it up in the list of forms; it is not kept with anything about them.
 - The site runs on Cloudflare in Ireland, which keeps request logs for a short time.
 
-## Through this connection
+## Through an assistant
 
 - The person's question is not sent to Basic Docs, only the words the assistant searches with.
 - When a form is filled from the chat, the answers travel in the link, after the # sign. The browser reads them there and does not send them; the server keeps none of them.

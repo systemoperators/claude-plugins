@@ -1,11 +1,11 @@
 ---
 name: basicdocs-moving
-description: "Gives someone moving to a country or a city the first steps there in order: registering an address, the tax number, health insurance, the residence permit and the rest, each from the agency's own page, with every official form filled. Use when the person is moving to or has just moved to a new country or city, such as Berlin."
+description: "The first steps after moving to a country or a city, in order: registering an address, the tax number, health insurance, the residence permit and the rest, each from the agency's own page, with every official form filled. Use when the person is moving to or has just moved to a new country or city, such as Berlin."
 ---
 
 # Moving to a new country or city
 
-Use this when the person is moving to a place or has just arrived. Every fact comes from Basic Docs' answers, each the agency's own sentence with its link.
+Every fact comes from Basic Docs' answers, each the agency's own sentence with its link.
 
 1. Find the place's steps. Call search_procedures with the city and the country, then with the kinds registration, residence and tax, for the steps Basic Docs knows there. Call search_forms with the city for its official forms.
 2. Put them in order. Deadlines come from each procedure's own deadline sentence (in Berlin, the address must be registered within 14 days of moving in). A step whose order the agency does not state is listed after the ordered ones, with no order invented.

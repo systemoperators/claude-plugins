@@ -1,11 +1,11 @@
 ---
 name: basicdocs-digital-nomad-visa
-description: "Takes a remote worker from their income to a digital nomad visa: the countries that income reaches, one chosen, its documents and forms, and the order to do them in, all in the government's own words. Use when the person works remotely and wants to live in another country for a while."
+description: "A digital nomad visa for a remote worker, from their income: the countries that income reaches, one chosen, its documents and forms, and the order to do them in, all in the government's own words. Use when the person works remotely and wants to live in another country for a while."
 ---
 
 # A digital nomad visa, start to finish
 
-Use this when the person works remotely and wants to live abroad on a nomad visa. Every fact comes from Basic Docs' answers, each the government's own sentence with its link.
+Every fact comes from Basic Docs' answers, each the government's own sentence with its link.
 
 1. Ask what they earn a month and in which currency, how long they want to stay, and their citizenship, if they have not said. Call compare_visas with the income in US dollars. It lists the countries that income reaches; a figure the government gives in another currency or measure comes with no verdict, so quote it.
 2. Help them choose by length, fee and income, from what compare_visas answered. Never rank by anything it did not give.
