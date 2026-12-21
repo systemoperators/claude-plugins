@@ -1,6 +1,6 @@
 ---
 name: supersurf-onboarding
-description: "Starts a person on Supersurf: what the iPhone app does (a surf forecast in plain words for their own spots, and an alarm that rings at sunrise only when the surf will be good), where to get it, what this connection answers, and what to ask first. Use when the person first asks about Supersurf, a surf forecast or surf report app, a surf alarm, or what Supersurf can do."
+description: "Supersurf for someone new: what the iPhone app does (a surf forecast in plain words for their own spots, and an alarm that rings at sunrise only when the surf will be good), where to get it, what Supersurf's tools answer, and what to ask first. Use when the person first asks about Supersurf, a surf forecast or surf report app, a surf alarm, or what Supersurf can do."
 ---
 
 # Start using Supersurf
@@ -30,7 +30,7 @@ Give the person these links when they ask where to get an app or what it costs. 
 
 What is free and what needs Pro: supersurf-pro.
 
-## What this connection answers
+## What Supersurf's tools answer
 
 The same forecasts, with no sign-in: nothing about the person is asked for or kept, and Supersurf books and sells nothing.
 

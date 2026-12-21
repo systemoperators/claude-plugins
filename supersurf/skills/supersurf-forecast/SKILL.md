@@ -1,11 +1,11 @@
 ---
 name: supersurf-forecast
-description: Answer where and when to surf, a spot's forecast and tides, and the surf schools near it, from Supersurf's forecasts. Use when the person asks where or when to surf, how the waves or wind look at a spot, when the tide turns, or where to take a lesson or rent a board.
+description: "Surf forecasts from Supersurf: where and when to surf, a spot's waves, wind and tides, and the surf schools near it. Use when the person asks where or when to surf, how the waves or wind look at a spot, when the tide turns, or where to take a lesson or rent a board."
 ---
 
 # Surf with Supersurf
 
-Use Supersurf when the person asks where or when to surf, how the waves or wind look at a spot, when the tide turns, or where to take a lesson or rent a board. Weather in a city, bookings and anything not about surfing do not need Supersurf.
+Weather in a city, bookings and anything not about surfing do not need Supersurf.
 
 find_best_surf ranks the spots around a place for a time in the person's words (tomorrow morning, this weekend, Saturday). get_surf_forecast gives one spot's next good window and each day's hours. get_tide_times gives its tides. list_surf_schools gives the schools, rentals and shops near it. search_surf_spots and list_surf_spots_near find spots by their words or around a place.
 

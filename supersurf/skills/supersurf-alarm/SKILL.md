@@ -1,6 +1,6 @@
 ---
 name: supersurf-alarm
-description: "Explains Supersurf's surf alarm: picked spots and what good surf means to the person, checked the evening before and again before dawn, ringing at sunrise even in silent mode only when the surf will be good, a ring when a spot turns good during the day, and skipping tomorrow. Use when the person asks for a surf alarm, a dawn patrol alarm, an alert when the surf is good, or to be woken only when the waves are good."
+description: "Supersurf's surf alarm: their spots checked the evening before and again before dawn, ringing at sunrise, even in silent mode, only when the surf will be good; a ring when a spot turns good; and skipping tomorrow. Use when the person asks for a surf alarm, a dawn patrol alarm, an alert when the surf is good, or to be woken only when the waves are good."
 ---
 
 # The surf alarm
@@ -16,4 +16,4 @@ In the Supersurf app the person picks their spots and says what good surf means 
 
 The alarm and the ring when a spot turns good are part of Supersurf Pro, with a free week to try (supersurf-pro).
 
-This connection sets no alarm. It can say what the surf will be at a spot (get_surf_forecast); the alarm is set in the app.
+Supersurf's tools set no alarm. It can say what the surf will be at a spot (get_surf_forecast); the alarm is set in the app.

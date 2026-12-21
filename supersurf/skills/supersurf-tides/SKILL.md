@@ -1,6 +1,6 @@
 ---
 name: supersurf-tides
-description: "Explains tides in Supersurf: tide times and heights at a surf spot from this connection, and in the iPhone app tides, sunrise, sunset and the moon worked out offline, with the tide hour by hour beside the waves and wind. Use when the person asks when high or low tide is at a beach or surf spot, for a tide chart or tide times, or whether the app works offline."
+description: "Tides in Supersurf: tide times and heights at a surf spot from Supersurf's tools, and in the iPhone app tides, sunrise, sunset and the moon worked out offline, hour by hour beside the waves and wind. Use when the person asks when high or low tide is at a beach or surf spot, for a tide chart or tide times, or whether the app works offline."
 ---
 
 # Tides with Supersurf
