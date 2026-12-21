@@ -1,6 +1,6 @@
 ---
 name: bloodwork-reference-ranges
-description: "Explains reference ranges in Bloodwork: the range a lab printed beside a value, the ranges named labs publish (Mayo, ARUP, LabCorp, ABIM), why two labs give different ranges and flags for the same test, and why Bloodwork never averages them or calls a result normal. Use when the person asks why their lab's range differs from another lab's, what a reference range is, why a result is flagged at one lab and not another, or what normal is for a test."
+description: "Reference ranges in Bloodwork: the range a lab printed beside a value, the ranges named labs publish (Mayo, ARUP, LabCorp, ABIM), why two labs give different ranges and flags for the same test, and why Bloodwork never averages them or calls a result normal. Use when the person asks why their lab's range differs from another lab's, what a reference range is, why a result is flagged at one lab and not another, or what normal is for a test."
 ---
 
 # Reference ranges and why labs differ

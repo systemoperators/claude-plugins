@@ -1,6 +1,6 @@
 ---
 name: bloodwork-apple-health
-description: "Explains Bloodwork with Apple Health on the iPhone: read only, chosen per kind (off, on this iPhone, or also in the account), date of birth and sex, and weight, resting heart rate, VO2 max, sleep and steps drawn next to a blood marker; nothing written back. Use when the person asks whether Bloodwork works with Apple Health, how to see lab results beside Health data, or what Bloodwork reads from Health."
+description: "Bloodwork with Apple Health on the iPhone: read only, chosen per kind (off, on this iPhone, or also in the account), date of birth and sex, and weight, resting heart rate, VO2 max, sleep and steps drawn next to a blood marker. Use when the person asks whether Bloodwork works with Apple Health, how to see lab results beside Health data, or what Bloodwork reads from Health."
 ---
 
 # Bloodwork and Apple Health
@@ -13,4 +13,4 @@ On the iPhone, Bloodwork can read Apple Health. It only reads and never writes a
 - Turning a kind off deletes its copy from their account at once; stopping sync deletes all of it.
 - Apple Health data is never used for advertising, never sold and not used to train any model.
 
-Apple Health lives on the iPhone, so this connection does not read it.
+Apple Health lives on the iPhone, so Bloodwork's tools do not read it.

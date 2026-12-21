@@ -1,6 +1,6 @@
 ---
 name: bloodwork-biological-age
-description: "Explains biological age in Bloodwork: Levine PhenoAge, worked out from nine blood markers and the person's age, shown as a line across their draws once a report holds the full panel. Use when the person asks how to calculate their biological age or PhenoAge from a blood test, which markers it needs, or why Bloodwork shows no biological age for a report."
+description: "Biological age in Bloodwork: Levine PhenoAge, worked out from nine blood markers and the person's age, shown as a line across their draws once a report holds the full panel. Use when the person asks how to calculate their biological age or PhenoAge from a blood test, which markers it needs, or why Bloodwork shows no biological age for a report."
 ---
 
 # Biological age in Bloodwork
@@ -21,6 +21,6 @@ Bloodwork converts each value to the unit the formula takes, whatever unit the l
 
 A report without all nine markers gives no biological age for that draw. bloodwork-reference says what each marker measures.
 
-## Through this connection
+## Through Bloodwork's tools
 
-This connection reads the values themselves (bloodwork-own-results); the biological age is shown in the app and on bloodwork.md. It is a number from a published study, not a diagnosis.
+Bloodwork's tools read the values themselves (bloodwork-own-results); the biological age is shown in the app and on bloodwork.md. It is a number from a published study, not a diagnosis.

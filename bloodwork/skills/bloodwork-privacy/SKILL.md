@@ -1,6 +1,6 @@
 ---
 name: bloodwork-privacy
-description: "Explains what Bloodwork keeps and who sees it: reports and values kept in the EU, the PDF read by Anthropic and deleted after, test names matched without the person's name, no ads, no trackers, nothing sold, no model trained on it, and how to download or delete everything. Use when the person asks whether Bloodwork is private or safe for their health data, who reads their lab report, where it is stored, or how to delete their data."
+description: "Bloodwork's privacy: reports and values kept in the EU, the PDF read by Anthropic and deleted after, test names matched without the person's name, no ads or trackers, nothing sold or trained on, and how to download or delete everything. Use when the person asks whether Bloodwork is private or safe for their health data, who reads their lab report, where it is stored, or how to delete their data."
 ---
 
 # Bloodwork and privacy

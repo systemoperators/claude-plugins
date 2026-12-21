@@ -1,6 +1,6 @@
 ---
 name: bloodwork-onboarding
-description: "Starts a person on Bloodwork: what the iPhone app and bloodwork.md do with a lab report (every value against its reference range, trends, biological age, Apple Health), where to get them, what this connection can read, and the first things to ask. Use when the person first asks about Bloodwork, wants an app to read or track their blood test results, or asks where to get it."
+description: "Bloodwork for someone new: what the iPhone app and bloodwork.md do with a lab report (every value against its reference range, trends, biological age, Apple Health), where to get them, what Bloodwork's tools can read, and the first things to ask. Use when the person first asks about Bloodwork, wants an app to read or track their blood test results, or asks where to get it."
 ---
 
 # Start with Bloodwork
@@ -16,7 +16,7 @@ Bloodwork reads a blood test PDF from any lab, in any language, or a paper repor
 
 Give the person these links when they ask where to get an app or what it costs. Prices differ by App Store country and on the site, so never quote a number: send them to the Free and Pro page.
 
-## What this connection does
+## What Bloodwork's tools do
 
 The person signed in to Bloodwork when they connected it and allowed this assistant to read their reports. Every tool reads; none adds, changes or deletes anything. A report is added in the app or on bloodwork.md, never here.
 

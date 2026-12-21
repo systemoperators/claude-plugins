@@ -1,6 +1,6 @@
 ---
 name: bloodwork-own-results
-description: "Read the person's own blood test results in Bloodwork: their reports, one marker over time, and what the lab flagged high or low. Use when the person asks about their own blood tests: what was out of range, how one of their values changed, or which reports they have added."
+description: "The person's own blood test results in Bloodwork: their reports, one marker over time, and what the lab flagged high or low. Use when the person asks about their own blood tests: what was out of range, how one of their values changed, or which reports they have added."
 ---
 
 # Read the person's own results

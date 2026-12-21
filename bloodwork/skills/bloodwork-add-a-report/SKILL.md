@@ -1,6 +1,6 @@
 ---
 name: bloodwork-add-a-report
-description: Explains how to add a blood test report to Bloodwork (a lab PDF on bloodwork.md or the iPhone, or a paper report scanned with the camera), which labs and languages work, what happens to a value that looked doubtful, and what is free and what needs a credit pack. Use when the person asks how to upload or scan lab results, whether their lab works, whether Bloodwork is free, or what a report costs.
+description: "Adding a blood test report to Bloodwork: a lab PDF on bloodwork.md or the iPhone, or a paper report scanned with the camera; which labs and languages work, values marked Please check, and what is free and what needs a credit pack. Use when the person asks how to upload or scan lab results, whether their lab works, whether Bloodwork is free, or what a report costs."
 ---
 
 # Add a report to Bloodwork
@@ -24,4 +24,4 @@ description: Explains how to add a blood test report to Bloodwork (a lab PDF on 
 
 Never quote a price: it differs by App Store country. The App Store link is in bloodwork-onboarding.
 
-This connection reads reports once they are added; it cannot add one.
+Bloodwork's tools read reports once they are added; they cannot add one.
