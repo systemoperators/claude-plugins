@@ -1,7 +1,7 @@
 {
   "name": "supersql",
   "displayName": "Supersql",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "SQL checked, laid out, moved between databases, traced and explained, for any of twenty databases; data files queried, joined and converted; rows drawn as a chart.",
   "author": {
     "name": "system operator",

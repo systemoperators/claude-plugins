@@ -1,6 +1,6 @@
 ---
 name: supersql-pro
-description: "Explains what in Supersql is free and what Pro adds: the free app keeps one database connection with any number of files and their joins, schedules, alerts and agents; Pro, one purchase with no subscription for Mac, iPhone and iPad, adds more connections, joins across databases and Materialize into a database; and this connection needs no Pro. Use when the person asks what Supersql costs, whether it is free, what Pro gives, or why a second connection or a join across databases asks for Pro."
+description: "Supersql free and Supersql Pro: the free app keeps one database connection with any number of files, schedules, alerts and agents; Pro, one purchase for Mac, iPhone and iPad, adds more connections, joins across databases and Materialize into a database. Supersql's tools in the chat need no Pro. Use when the person asks what Supersql costs, whether it is free, what Pro gives, or why a second connection or a join across databases asks for Pro."
 ---
 
 # Supersql: free and Pro
@@ -28,7 +28,7 @@ Pro is one purchase, no subscription, for the Mac, iPhone and iPad together.
 - Opening a connection past the first, for example after Pro was refunded: "The free app opens one database connection, the first one added. Pro opens all of them."
 - A query reading two database connections: "Pro joins across connections; files join free with one."
 
-## In this connection
+## In the chat
 
 Nothing here needs Pro. The SQL tools and the Sample Shop need no account. Files added without an account are kept 24 hours, up to 25 MB each; signed in, up to 1 GB each, kept until removed.
 

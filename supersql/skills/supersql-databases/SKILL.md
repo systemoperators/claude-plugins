@@ -43,9 +43,9 @@ These tools never reach the person's own databases, and Supersql never takes a d
 | explain_query_plan | the plan's steps in order, each with its depth, rows expected and read, loops, time and share of the run. It names the slowest step and what is worth fixing, each in a sentence. It finds a table read whole to filter it, estimates far off, a filter that throws most rows away, a loop run many times, a sort that spilled to disk, and reads from disk |
 | draw_chart | the chart as an SVG picture (also as text in svg), its title, its kind, the columns drawn, the rows read, how many labels it drew, and a note when it drew only the first ones |
 | convert_file | a download link to the new file, kept for 24 hours, with its name, format, size and rows |
-| list_tables | a page of the connection's tables and views with their schema, kind and estimated rows, and the cursor for the next page |
+| list_tables | a page of that connection's tables and views with their schema, kind and estimated rows, and the cursor for the next page |
 | describe_table | the table's columns with their types, nullability and defaults, its primary key, foreign keys and indexes |
-| run_query | the rows, at most max_rows, with the columns and their types, whether there were more, and how long it took; the statement runs read only whatever the connection's setting |
+| run_query | the rows, at most max_rows, with the columns and their types, whether there were more, and how long it took; the statement runs read only whatever that connection's setting |
 
 | Write tool | What it does | Asks first |
 |---|---|---|

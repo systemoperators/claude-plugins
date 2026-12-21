@@ -1,6 +1,6 @@
 ---
 name: supersql-app
-description: "Explains the Supersql app on Mac, iPhone and iPad: a folder opens as a project with its data files as tables and its .sql files as saved queries, completion from the person's own tables, results as rows, a chart or a query plan, formula columns and totals like a spreadsheet, ask in words, and safe writes. Use when the person asks for a SQL client or database GUI for Mac or iPhone, how to query a CSV, Parquet, Excel or SQLite file, how to join a file to a Postgres table, or how to open a folder of data in Supersql."
+description: "The Supersql app on Mac, iPhone and iPad: a folder opens as a project with its data files as tables and its .sql files as saved queries; answers as rows, a chart or a query plan; formula columns and totals; and writes that wait for approval. Use when the person asks for a SQL client or database GUI for Mac or iPhone, how to query a CSV, Parquet, Excel or SQLite file, how to join a file to a Postgres table, or how to open a folder of data in Supersql."
 ---
 
 # The Supersql app
@@ -33,4 +33,4 @@ Supersql opens databases and data files on the Mac, iPhone and iPad, and answers
 - A change runs first as a dry run that counts its rows and copies the ones it touches, then waits for Touch ID or Face ID. Put Back restores the copy.
 - Passwords stay in the device's Keychain, or in iCloud Keychain when chosen for a connection.
 
-This connection works on SQL text, the Sample Shop and files added in the chat (supersql-databases); the person's own databases are reached through the app (supersql-agents).
+Supersql's tools here work on SQL text, the Sample Shop and files added in the chat (supersql-databases); the person's own databases are reached through the app (supersql-agents).

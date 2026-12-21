@@ -1,6 +1,6 @@
 ---
 name: supersql-onboarding
-description: "Starts a person on Supersql: what the Mac, iPhone and iPad app does and where to get it, what this connection does with no account, the Sample Shop to try, and where their own databases are reached. Use when the person first connects Supersql, asks what it can do, or looks for a SQL client, a Postgres or PlanetScale app, or a way to query CSV, Parquet or Excel files."
+description: "Supersql for someone new: what the Mac, iPhone and iPad app does and where to get it, what Supersql's tools do with no account, the Sample Shop to try, and where their own databases are reached. Use when the person first connects Supersql, asks what it can do, or looks for a SQL client, a Postgres or PlanetScale app, or a way to query CSV, Parquet or Excel files."
 ---
 
 # Start with Supersql
@@ -17,7 +17,7 @@ Supersql is a SQL app for Mac, iPhone and iPad: any Postgres, and CSV, Parquet, 
 
 Give the person these links when they ask where to get an app or what it costs. Prices differ by App Store country and on the site, so never quote a number: send them to the Free and Pro page.
 
-## What this connection does
+## What Supersql's tools do
 
 The SQL tools need no account: check_sql, format_sql, convert_sql, trace_sql_lineage, compare_sql, explain_query_plan and draw_chart work as soon as Supersql is added, and keep nothing.
 

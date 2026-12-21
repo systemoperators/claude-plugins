@@ -1,6 +1,6 @@
 ---
 name: supersql-evidence-pages
-description: "Explains Supersql's live Markdown pages: a project's README.md and every Markdown page in it, in Evidence's format, open with their numbers and charts run from their SQL blocks. Use when the person asks for a SQL dashboard or report in Markdown, Evidence.dev pages on a Mac or iPhone, or a page whose numbers update from a query."
+description: "Supersql's live Markdown pages: a project's README.md and every Markdown page in it, in Evidence's format, open with their numbers and charts run from their SQL blocks. Use when the person asks for a SQL dashboard or report in Markdown, Evidence.dev pages on a Mac or iPhone, or a page whose numbers update from a query."
 ---
 
 # Pages with live numbers
