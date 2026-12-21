@@ -1,6 +1,6 @@
 ---
 name: convertfile-scan-to-pdf
-description: "Explains scanning paper into a searchable PDF with Convertfile: the document camera on iPhone and iPad, or the iPhone from a Mac, with the words read on the device (OCR) so they can be searched, selected and copied, and nothing uploaded. Use when the person asks how to scan a document to PDF, make a scan searchable, OCR a page, or scan with an iPhone to a Mac."
+description: "Scanning paper into a searchable PDF with Convertfile: the document camera on iPhone and iPad, or the iPhone from a Mac, with the words read on the device (OCR) so they can be searched and copied, and nothing uploaded. Use when the person asks how to scan a document to PDF, make a scan searchable, OCR a page, or scan with an iPhone to a Mac."
 ---
 
 # Scan to PDF with Convertfile
@@ -12,4 +12,4 @@ Scan to PDF turns paper into a PDF whose words can be searched, selected and cop
 
 A page with no words, like a drawing, stays a picture. Scans are free, with no counter.
 
-To make a scan smaller or put several scans in one file: convertfile-pdf. To turn a scanned book into an ebook: convertfile-ebook. This connection cannot scan; the scan happens in the app.
+To make a scan smaller or put several scans in one file: convertfile-pdf. To turn a scanned book into an ebook: convertfile-ebook. Convertfile's tools in the chat cannot scan; the scan happens in the app.

@@ -1,11 +1,11 @@
 ---
 name: convertfile-conversions
-description: "Convert a picture, a sound or a text file with Convertfile, and answer what a file format is and how a conversion goes: what it keeps and loses, the settings and whether it is free. Use when the person wants a file converted, asks what a file format is, whether a file can be opened or converted, or how to turn one format into another."
+description: "Files and formats with Convertfile: a picture, a sound or a text file converted on its server, what a file format is, and how a conversion goes (what it keeps and loses, the settings, whether it is free). Use when the person wants a file converted, asks what a file format is, whether a file can be opened or converted, or how to turn one format into another."
 ---
 
 # File formats and conversions with Convertfile
 
-Use Convertfile when the person wants a file converted, asks what a file format is, or whether a file can be opened or converted. Use it too for how to convert one format into another, what a conversion keeps or loses, and whether it is free in Convertfile. General questions and writing do not need Convertfile.
+Use Convertfile when the person wants a file converted or asks about a file format. General questions and writing do not need Convertfile.
 
 start_conversion converts one file on Convertfile's server with no account. It takes pictures such as HEIC, PNG and WebP, sound such as MP3, WAV and FLAC, and web pages or Markdown into text. Give the file as `url` when it is on the web. A file the person attached in the chat goes as `file` where the chat can pass it. Where it cannot, give `file_name` alone. The answer is then a link where the person drops the file, and the curl line a terminal sends it with. get_conversion then says when it is ready and gives its download link. Up to 50 MB a file; both files are deleted after a day. Give the person the download link and say the file is deleted after a day.
 

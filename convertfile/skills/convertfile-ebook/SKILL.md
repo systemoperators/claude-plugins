@@ -1,6 +1,6 @@
 ---
 name: convertfile-ebook
-description: Explains making an EPUB ebook from a PDF, a scanned book, a Word file or a web page with Convertfile on iPhone, iPad or Mac, and reading it in Apple Books, on a Kindle or a Kobo. Use when the person asks how to convert a PDF to EPUB, make an ebook, read a PDF on a Kindle or Kobo, or turn Word into EPUB.
+description: EPUB ebooks made with Convertfile on iPhone, iPad or Mac from a PDF, a scanned book, a Word file or a web page, and read in Apple Books, on a Kindle or a Kobo. Use when the person asks how to convert a PDF to EPUB, make an ebook, read a PDF on a Kindle or Kobo, or turn Word into EPUB.
 ---
 
 # Make an ebook with Convertfile
@@ -26,4 +26,4 @@ Make an Ebook turns a PDF, a scanned book, a Word file or a web page into an EPU
 - Kindle: send the EPUB with Amazon's Send to Kindle, by email to the Kindle's address or from the Send to Kindle app.
 - Kobo: reads EPUB as it is; copy it over a cable or add it to Kobo's app.
 
-An ebook counts as a document: the first 10 are free, then Convertfile Pro (convertfile-pro). This connection does not make ebooks; get_conversion_guide from PDF to EPUB gives the steps.
+An ebook counts as a document: the first 10 are free, then Convertfile Pro (convertfile-pro). Convertfile's tools in the chat do not make ebooks; get_conversion_guide from PDF to EPUB gives the steps.

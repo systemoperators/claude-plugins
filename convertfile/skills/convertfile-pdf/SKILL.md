@@ -1,11 +1,11 @@
 ---
 name: convertfile-pdf
-description: Explains compressing a PDF and combining (merging) PDFs and pictures into one PDF with Convertfile on a Mac, iPhone or iPad, with nothing uploaded, plus PDF to Word and PDF pages to images. Use when the person asks how to make a PDF smaller, reduce PDF size for email, merge or combine PDFs, join pictures into one PDF, or convert a PDF to Word.
+description: "Compressing and merging PDFs with Convertfile on a Mac, iPhone or iPad, with nothing uploaded: a smaller PDF, PDFs and pictures combined into one, PDF to Word, and PDF pages to images. Use when the person asks how to make a PDF smaller, reduce PDF size for email, merge or combine PDFs, join pictures into one PDF, or convert a PDF to Word."
 ---
 
 # Compress and combine PDFs in Convertfile
 
-These run in the Convertfile app on the person's own device. The PDF is never uploaded, and this connection does not do them.
+These run in the Convertfile app on the person's own device. The PDF is never uploaded, and Convertfile's tools in the chat do not do them.
 
 ## Compress PDF
 

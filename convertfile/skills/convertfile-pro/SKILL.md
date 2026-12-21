@@ -1,6 +1,6 @@
 ---
 name: convertfile-pro
-description: "Explains what in Convertfile is free and what Convertfile Pro adds: images, audio, fonts, recipes and scans free, 10 videos and 10 documents free for life, then Pro, one purchase for Mac, iPhone and iPad; and the limits of this connection's server conversions. Use when the person asks what Convertfile costs, whether it is free, what Pro gives, or why a video, a document or a big file was refused."
+description: "Convertfile free and Convertfile Pro: images, audio, fonts, recipes and scans free, 10 videos and 10 documents free for life, then Pro, one purchase for Mac, iPhone and iPad; and the limits of conversions on Convertfile's server. Use when the person asks what Convertfile costs, whether it is free, what Pro gives, or why a video, a document or a big file was refused."
 ---
 
 # Convertfile: free and Pro
@@ -19,7 +19,7 @@ description: "Explains what in Convertfile is free and what Convertfile Pro adds
 
 Pro is one purchase for the Mac, the iPhone and the iPad, never a subscription. get_conversion_guide says whether one conversion is free or counts.
 
-## On Convertfile's server, through this connection
+## On Convertfile's server, from the chat
 
 - With no account, the server converts pictures, sound and text, up to 50 MB a file.
 - From an upload link, five files in any 24 hours from one address; past that, come back the next day or use the app.

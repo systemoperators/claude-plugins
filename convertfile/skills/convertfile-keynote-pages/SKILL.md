@@ -1,6 +1,6 @@
 ---
 name: convertfile-keynote-pages
-description: "Explains converting Apple Keynote presentations and Pages documents: Keynote and Pages export to PDF, PowerPoint, Word, EPUB or HTML themselves, and Convertfile then turns the export into Markdown, text or images. Use when the person asks how to convert a Keynote or Pages file to PDF, PowerPoint, Word or HTML, or whether Convertfile opens .key or .pages files."
+description: "Apple Keynote presentations and Pages documents converted: Keynote and Pages export to PDF, PowerPoint, Word, EPUB or HTML themselves, and Convertfile then turns the export into Markdown, text or images. Use when the person asks how to convert a Keynote or Pages file to PDF, PowerPoint, Word or HTML, or whether Convertfile opens .key or .pages files."
 ---
 
 # Keynote and Pages files

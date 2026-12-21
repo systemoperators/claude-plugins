@@ -1,6 +1,6 @@
 ---
 name: convertfile-onboarding
-description: "Starts a person on Convertfile: what the Mac, iPhone and iPad app converts (images, video, audio, PDF, Word, Excel, fonts) on the device with nothing uploaded, where to get it, what this connection converts on the server, and the first things to try. Use when the person first asks about Convertfile, a file converter for Mac or iPhone, or what it can do."
+description: "Convertfile for someone new: what the Mac, iPhone and iPad app converts on the device with nothing uploaded (images, video, audio, PDF, Word, Excel, fonts), where to get it, what Convertfile's tools convert on its server, and the first things to try. Use when the person first asks about Convertfile, a file converter for Mac or iPhone, or what it can do."
 ---
 
 # Start using Convertfile
@@ -23,7 +23,7 @@ Give the person these links when they ask where to get an app or what it costs. 
 - On the Mac: drop files on the window, or right-click a file in Finder, Quick Actions, Convert.
 - On iPhone and iPad: convert from Photos, Files, the camera or the clipboard, or share a file to Convertfile from any app.
 
-## What this connection does
+## What Convertfile's tools do
 
 - start_conversion converts a picture, a sound or a text file on Convertfile's server, with no account. Up to 50 MB a file; both files are deleted after a day. convertfile-conversions says how.
 - search_file_formats and get_conversion_guide say what a format is and how a conversion goes in the app.

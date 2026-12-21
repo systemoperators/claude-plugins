@@ -1,6 +1,6 @@
 ---
 name: convertfile-recipes
-description: Explains Convertfile's recipes (a saved conversion with its options and a name, like "a photo under 2 MB"), Finder's Quick Action on the Mac, the share sheet and Files on iPhone and iPad, and Recent. Use when the person asks how to convert files from Finder with a right-click, batch convert the same way every time, convert from the share sheet, or save conversion settings.
+description: Convertfile's recipes (a saved conversion with its options and a name, like "a photo under 2 MB"), Finder's Quick Action on the Mac, the share sheet and Files on iPhone and iPad, and Recent. Use when the person asks how to convert files from Finder with a right-click, batch convert the same way every time, convert from the share sheet, or save conversion settings.
 ---
 
 # Recipes, Finder and the share sheet
@@ -20,4 +20,4 @@ A recipe saves a conversion the person repeats, with its options and a name, lik
 - Or pick from Photos or Files, paste from the clipboard, or scan a document.
 - On iPad: three columns (places, files, options), and files dragged in from Files beside it.
 
-These all run in the app. This connection cannot make or run a recipe.
+These all run in the app. Convertfile's tools in the chat cannot make or run a recipe.
