@@ -5,7 +5,7 @@ description: "Explains the Tinyphone iPhone app on the person's own iPhone, with
 
 # Tinyphone on your own iPhone
 
-The Tinyphone app is free on the App Store (the link is in tinyphone-onboarding). On the person's own iPhone it needs no Mac and no account.
+The Tinyphone app will be free on the App Store; it is not out yet, and tinyphone.app gets it the day it is (tinyphone-onboarding). On the person's own iPhone it needs no Mac and no account.
 
 ## What it does
 

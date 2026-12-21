@@ -12,14 +12,10 @@ Tinyphone makes an iPhone keep only the apps the person picks. Two ways:
 
 ## The apps
 
-- Tinyphone, on iPhone: keep only the apps you need on a family's iPhones.
-  - iPhone: the App Store, https://apps.apple.com/app/id6824566965?pt=128232389&ct=tinyphone-plugin
-  - Site: https://tinyphone.app/?ref=tinyphone-plugin
-  - Free and Pro: https://tinyphone.app/pricing
+- Tinyphone for iPhone and Tinyphone for Mac are not out yet: https://tinyphone.app/?ref=tinyphone-plugin gets the downloads the day they are. Never link a store page; there is none yet.
+- Free and Plus: https://tinyphone.app/pricing. Give the person that page when they ask what it costs, never a number: prices differ by country.
 
-Give the person these links when they ask where to get an app or what it costs. Prices differ by App Store country and on the site, so never quote a number: send them to the Free and Pro page.
-
-Everything Tinyphone has shipped is free while it is in early access; the pricing page says what comes later.
+Free covers the iPhone app and one phone from a Mac. Plus is one payment, never a subscription: any number of phones, the person's own modes, changes from anywhere (here too), schedules and the phones' requests. Everything shipped is free while Tinyphone is in early access, until there is a way to pay.
 
 ## First things to try
 
@@ -29,7 +25,7 @@ Everything Tinyphone has shipped is free while it is in early access; the pricin
 
 ## Connecting
 
-Call list_phones. The first call connects Tinyphone: the person signs in with their Apple Account on the Tinyphone page and allows it. Then say which phones there are and the mode each is in.
+Call list_phones. The first call connects Tinyphone: the person signs in on the Tinyphone page, with the same account as their Tinyphone apps, and allows it. Then say which phones there are and the mode each is in.
 
 When there are no phones yet, the family has not set one up from a Mac. Offer to walk them through it (the tinyphone-setup skill), one step at a time.
 
