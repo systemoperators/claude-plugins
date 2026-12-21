@@ -11,7 +11,7 @@ Tinyphone gives each iPhone in a family only the apps chosen for it. A phone is 
 
 - list_phones shows every phone with its mode, how it takes a change and what waits on it; give words to find one by name ("Maya's phone")
 - get_phone shows one phone: which apps stay, the browser, the App Store, who can call, its contacts, schedules and its last changes
-- list_requests shows what a phone asked for (an app, more time); answer only as the person says with respond_to_request
+- list_requests shows what a phone asked for (an app, more time); answer only as the person says with respond_to_request (tinyphone-requests)
 
 ## changing a phone
 
@@ -48,7 +48,7 @@ Tinyphone gives each iPhone in a family only the apps chosen for it. A phone is 
 - change_three_day_restart with on false stops the restart iPhones do after 3 days unused, for a phone that stays home; check_phone_contents asks the phone again what it holds
 - erase_phone erases everything, then the phone comes back managed or is left empty; it asks first
 - only the people who manage the phones may restart, turn off, update, use Lost Mode, clear a passcode or erase
-- list_family_members shows who is in the family; invite_family_member asks first, then gives a join link the person sends themselves
+- list_family_members shows who is in the family; invite_family_member asks first, then gives a join link the person sends themselves (tinyphone-family-members)
 
 ## saying it back
 

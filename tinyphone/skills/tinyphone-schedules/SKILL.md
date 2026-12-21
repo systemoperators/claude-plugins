@@ -22,3 +22,11 @@ A schedule puts one of the phone's modes on, on set days from one time to anothe
 - list_phones and get_phone say why a mode is on: "by Bedtime" means that schedule holds it now
 - change_mode while a schedule holds the phone: the chosen mode goes on when the schedule ends. Say so
 - switch_mode_for_a_while is the exception for tonight: it goes before a schedule for 15 minutes, an hour or 3 hours, then the phone goes back by itself
+- a request for more time answered yes goes before a schedule too, for the time asked (tinyphone-requests)
+
+## school, nights and holidays
+
+- school: a School mode of their own (tinyphone-own-mode) with notifications muted (change_notifications) and AirDrop and the camera off (change_mode_settings), then a schedule on weekdays for school hours
+- a night: Dumbphone or a mode of their own from 21:00 to 07:00. lock_phone locks the screen now; shut_down_phone turns the phone off for the night, asks first, and it comes back on with the side button
+- holidays: update_schedule with on false pauses the school schedule; on true brings it back
+- the hours are the phone's own clock, in its own time zone (tinyphone-travel)

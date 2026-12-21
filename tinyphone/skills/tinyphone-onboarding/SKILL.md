@@ -33,4 +33,12 @@ When a phone answers that it changes only when plugged into the Mac, a change wa
 
 Removing a contact asks first. A tool that asks first never acts on its first call. That call answers what would happen and a confirm code: tell the person in plain words, and call again with the same arguments and confirm set to that code only after they say yes. Where the app asks the person in a form instead, their Yes there lets the call go on.
 
-Follow tinyphone-phones for the work itself, and tinyphone-settings for any of Apple's settings in a mode. For a kind of person or place, follow its skill: tinyphone-young-kid, tinyphone-teen, tinyphone-older-parent, tinyphone-focus-phone (their own phone), tinyphone-one-app-device (Kiosk, iPod), tinyphone-work-phone, and tinyphone-schedules for school hours, nights and weekends. tinyphone-own-mode makes a mode of their own; tinyphone-lost-phone finds a lost one. About the app: tinyphone-own-iphone (their own phone with no Mac), tinyphone-compare (Screen Time, Gabb, Light Phone and others) and tinyphone-guided-access.
+Follow tinyphone-phones for the work itself, and tinyphone-settings for any of Apple's settings in a mode. Then the skill for the case:
+
+- a kind of person or place: tinyphone-young-kid, tinyphone-teen, tinyphone-older-parent, tinyphone-focus-phone (their own phone), tinyphone-one-app-device (Kiosk, iPod), tinyphone-work-phone
+- school hours, nights and weekends: tinyphone-schedules; a mode of their own: tinyphone-own-mode
+- what a phone asked for: tinyphone-requests
+- a second parent or a grandparent managing the phones: tinyphone-family-members
+- a new or replacement phone: tinyphone-new-phone; a phone away from home: tinyphone-travel
+- a change that has not reached a phone: tinyphone-phone-not-changing; a lost phone: tinyphone-lost-phone
+- the app itself: tinyphone-own-iphone (their own phone with no Mac), tinyphone-compare (Screen Time, Gabb, Light Phone and others), tinyphone-guided-access
