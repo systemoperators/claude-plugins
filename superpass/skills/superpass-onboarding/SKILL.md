@@ -1,6 +1,6 @@
 ---
 name: superpass-onboarding
-description: "Starts a person on Superpass: what the iPhone app does (reads the NFC chip in a passport, ID card or residence card, checks it is genuine, keeps the family's documents and their expiry dates), where to get it, what this connection answers, and what to ask first. Use when the person first asks about Superpass, an NFC passport reader, an e-passport or ID card scanner app, or what Superpass can do."
+description: "Superpass for someone new: the iPhone app that reads the NFC chip in a passport, ID card or residence card, checks it is genuine and keeps the family's documents; where to get it and what to ask first. Use when the person first asks about Superpass, an NFC passport reader, an e-passport or ID card scanner app, or what Superpass can do."
 ---
 
 # Start using Superpass
@@ -28,9 +28,9 @@ Superpass is a personal app made by System Operator LLC. It is not an official a
 
 Documents stay on the iPhone. What is free and what needs Pro: superpass-pro.
 
-## What this connection answers
+## What Superpass's tools answer
 
-This connection never reads or checks a document: only the app reads a chip, on the person's own iPhone. It answers from Superpass's public research, with no sign-in, and nothing about the person is asked for or kept.
+Superpass's tools never read or check a document: only the app reads a chip, on the person's own iPhone. It answers from Superpass's public research, with no sign-in, and nothing about the person is asked for or kept.
 
 - get_chip_location says where the chip is in a country's passport and how to hold the iPhone, an older design if one is still valid, and whether its ID card has a chip an iPhone reads. Give its source and how sure it is.
 - list_countries lists the 120 countries, or finds one by the words of its name.

@@ -1,6 +1,6 @@
 ---
 name: superpass-family
-description: Explains keeping the family's passports and ID cards in Superpass on one iPhone, with a reminder months before each expires and a Home Screen widget, and how long a passport must be valid to travel (six months for many countries, three months after leaving for Schengen). Use when the person asks for a passport expiry reminder, how to track the family's passports and when they expire, when to renew a passport, or how long a passport must be valid to travel.
+description: "The family's passports and ID cards in Superpass on one iPhone: a reminder months before each expires, a Home Screen widget, and how long a passport must be valid to travel (six months for many countries, three months after leaving for Schengen). Use when the person asks for a passport expiry reminder, how to track the family's passports and when they expire, when to renew a passport, or how long a passport must be valid to travel."
 ---
 
 # The family's documents and when they expire

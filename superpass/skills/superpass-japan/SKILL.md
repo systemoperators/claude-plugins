@@ -1,6 +1,6 @@
 ---
 name: superpass-japan
-description: "Explains reading Japan's cards with Superpass on an iPhone: the residence card (zairyu card) with the Immigration Services Agency's signature checked, the IC driver's license with its two PINs including the registered domicile, and how many tries each My Number card PIN has left. Use when the person asks how to read or verify a Japanese residence card, an IC driver's license, or check My Number card PIN tries on an iPhone."
+description: "Japan's cards in Superpass on an iPhone: the residence card (zairyu card) with the Immigration Services Agency's signature checked, the IC driver's license with its two PINs, and how many tries each My Number card PIN has left. Use when the person asks how to read or verify a Japanese residence card, an IC driver's license, or check My Number card PIN tries on an iPhone."
 ---
 
 # Japan's cards in Superpass

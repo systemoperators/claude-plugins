@@ -1,6 +1,6 @@
 ---
 name: superpass-copies
-description: "Explains Superpass's checked copies: a link or a PDF of a person's own passport that says it was read from the chip, with who it is for written across it, the date of birth or number hidden, and a link that opens once. Use when the person asks how to send a copy of their passport to a landlord, hotel or bank safely, share a passport copy, watermark a passport scan, or hide their passport number on a copy."
+description: "Superpass's checked copies of a person's own passport: a link or a PDF that says it was read from the chip, with who it is for written across it, the date of birth or number hidden, and a link that opens once. Use when the person asks how to send a copy of their passport to a landlord, hotel or bank safely, share a passport copy, watermark a passport scan, or hide their passport number on a copy."
 ---
 
 # Share a checked copy of a passport

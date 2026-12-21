@@ -1,11 +1,11 @@
 ---
 name: superpass-passport
-description: Answer where the chip is in a passport or ID card, and how to hold an iPhone to read it, from Superpass's research. Use when the person asks where the chip is in their passport or ID card, why their iPhone will not read it, or which countries Superpass covers.
+description: Where the chip is in a passport or ID card and how to hold an iPhone to read it, from Superpass's research. Use when the person asks where the chip is in their passport or ID card, why their iPhone will not read it, or which countries Superpass covers.
 ---
 
 # Where the chip is, with Superpass
 
-Use Superpass when the person asks where the chip is in their passport or ID card, why their iPhone will not read it, or which countries Superpass covers. Weather, general writing and anything not about reading their own document's chip do not need Superpass.
+Weather, general writing and anything not about reading their own document's chip do not need Superpass.
 
 Call get_chip_location with the country as a two-letter code (de) or its English name (Germany). It answers where the chip is and how to hold the iPhone, an older design if one is still valid, and whether the ID card has a chip an iPhone reads. Each answer has its source and how sure it is. list_countries lists the countries, or finds one by the words of its name.
 

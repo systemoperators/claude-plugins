@@ -1,6 +1,6 @@
 ---
 name: superpass-scans
-description: "Explains keeping paper documents in Superpass next to the family's passports: scan with the camera or add pictures or a PDF, copy their text, and read the barcode on a US or Canadian driver's license. Use when the person asks how to scan and keep a birth certificate, diploma or licence on their iPhone, copy text from a scanned document, or read a driver's license barcode."
+description: "Paper documents in Superpass next to the family's passports: scans from the camera, pictures or a PDF, their text to copy, and the barcode on a US or Canadian driver's license. Use when the person asks how to scan and keep a birth certificate, diploma or licence on their iPhone, copy text from a scanned document, or read a driver's license barcode."
 ---
 
 # Paper documents in Superpass

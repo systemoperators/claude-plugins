@@ -1,6 +1,6 @@
 ---
 name: superpass-e-gates
-description: Explains what an airport e-gate needs from a passport (a chip that reads and a passport that has not expired) and checking it at home with Superpass, which says Ready for e-gates. Use when the person asks whether their passport will work at e-gates or automated border control, or how to check their passport chip before a trip.
+description: "Airport e-gates and a passport: what a gate needs (a chip that reads and a passport that has not expired), and checking it at home with Superpass, which says Ready for e-gates. Use when the person asks whether their passport will work at e-gates or automated border control, or how to check their passport chip before a trip."
 ---
 
 # Will a passport work at e-gates?

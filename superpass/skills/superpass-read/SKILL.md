@@ -1,6 +1,6 @@
 ---
 name: superpass-read
-description: "Explains reading the chip in a passport or ID card with an iPhone in the Superpass app: the camera reads the two code lines, then the top of the iPhone held on the chip; what the chip holds; where NFC is on an iPhone; whether a passport has a chip; and what to try when the chip will not read. Use when the person asks how to read a passport chip with an iPhone, scan an NFC e-passport or biometric passport, where NFC is on an iPhone, or why their passport chip is not reading."
+description: "Reading a passport or ID card chip with an iPhone in Superpass: the camera reads the two code lines, then the top of the iPhone goes on the chip; what the chip holds, and what to try when it will not read. Use when the person asks how to read a passport chip with an iPhone, scan an NFC e-passport or biometric passport, where NFC is on an iPhone, or why their passport chip is not reading."
 ---
 
 # Read a passport's chip with Superpass

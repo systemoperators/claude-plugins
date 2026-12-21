@@ -1,6 +1,6 @@
 ---
 name: superpass-genuine
-description: "Explains how Superpass tells whether a passport or ID card is genuine from its chip: the issuing country's signature, the chip's record of its data and a challenge only the original chip answers; and checking a document someone hands you on an iPhone. Use when the person asks whether a passport is real or fake, how to verify an ID or passport, check a guest's or tenant's document, or what a chip proves that a photo or scan cannot."
+description: "Whether a passport or ID card is genuine, from its chip in Superpass: the issuing country's signature, the chip's record of its data and a challenge only the original chip answers, and checking a document someone hands you. Use when the person asks whether a passport is real or fake, how to verify an ID or passport, check a guest's or tenant's document, or what a chip proves that a photo or scan cannot."
 ---
 
 # Is this passport genuine?
@@ -20,4 +20,4 @@ They hand over their passport or ID card and the person holds their own iPhone o
 
 Checking your own documents is free; checking a document someone hands you is part of Superpass Pro (superpass-pro).
 
-This connection cannot check a document; only the app on an iPhone reads the chip.
+Superpass's tools cannot check a document; only the app on an iPhone reads the chip.

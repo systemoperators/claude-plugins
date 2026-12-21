@@ -1,6 +1,6 @@
 ---
 name: superpass-pro
-description: "Explains what in Superpass is free and what Superpass Pro adds: reading and checking your own passports, ID cards and residence cards free; Pro, one purchase with no subscription, for the family, checked copies and checking a document someone hands you. Use when the person asks what Superpass costs, whether it is free, whether there is a subscription, or what Pro gives."
+description: "Superpass's free plan and Superpass Pro: reading and checking your own passports, ID cards and residence cards free; Pro, one purchase with no subscription, adds the family, checked copies and checking a document someone hands you. Use when the person asks what Superpass costs, whether it is free, whether there is a subscription, or what Pro gives."
 ---
 
 # Superpass: free and Pro
@@ -9,7 +9,7 @@ description: "Explains what in Superpass is free and what Superpass Pro adds: re
 
 - Reading the person's own passports, ID cards and residence cards, with every check.
 - Everything the chip holds, with copy buttons.
-- Where the chip is, for every country (also free here, through this connection).
+- Where the chip is, for every country (also free through Superpass's tools).
 - Scans of their own paper documents.
 
 ## Superpass Pro
@@ -20,4 +20,4 @@ One purchase in the app, never a subscription. It adds:
 - checked copies: a link or a PDF that says it was read from the chip (superpass-copies)
 - checking a document someone hands you, on the iPhone (superpass-genuine)
 
-Everything this connection answers is free and needs no account. Never quote a price: it differs by App Store country. The Free and Pro page is in superpass-onboarding's links.
+Everything Superpass's tools answer is free and needs no account. Never quote a price: it differs by App Store country. The Free and Pro page is in superpass-onboarding's links.
