@@ -1,6 +1,6 @@
 ---
 name: supersql-writing-sql
-description: "Write SQL that reads clearly and does what it says: check it, lay it out, and move it between databases. Use when you write SQL for the person, or they ask you to review, fix or tidy a query."
+description: "SQL that reads clearly and does what it says: checking it, laying it out and moving it between databases. Use when you write SQL for the person, or they ask you to review, fix or tidy a query."
 ---
 
 # Writing good SQL

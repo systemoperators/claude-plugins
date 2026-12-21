@@ -1,6 +1,6 @@
 ---
 name: supersql-duckdb-2
-description: "Write SQL for DuckDB 2.0: what changed from 1.x, and the DuckDB syntax that makes a query shorter. Use when the person uses DuckDB, or SQL written for DuckDB 1.x stopped working or behaves differently."
+description: "SQL for DuckDB 2.0: what changed from 1.x, and the DuckDB syntax that makes a query shorter. Use when the person uses DuckDB, or SQL written for DuckDB 1.x stopped working or behaves differently."
 ---
 
 # DuckDB 2.0

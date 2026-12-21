@@ -1,6 +1,6 @@
 ---
 name: tinysend-newsletters
-description: Read how tinysend newsletters and issues did, start a newsletter, write and edit drafts, send an issue, and add, import or remove subscribers. Use when the person asks about their newsletters, their issues or their subscribers, or asks to start a newsletter, write, change or send an issue, or bring in a list of subscribers.
+description: "Tinysend newsletters from the chat: how newsletters and issues did, starting one, writing and sending an issue, and adding, importing or removing subscribers. Use when the person asks about their newsletters, their issues or their subscribers, or asks to start a newsletter, write, change or send an issue, or bring in a list of subscribers."
 ---
 
 # Work with tinysend newsletters

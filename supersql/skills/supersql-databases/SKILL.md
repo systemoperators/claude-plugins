@@ -1,6 +1,6 @@
 ---
 name: supersql-databases
-description: Check, lay out and convert SQL between databases, trace where a column comes from, compare two versions of a query, read a query plan, query the Sample Shop or the person's data files, and draw rows as a chart. Use when the person gives SQL, a query plan or a data file and wants it checked, moved to another database, explained, queried or drawn as a chart.
+description: "SQL with Supersql's tools: checking it, converting it between databases, explaining a query or its plan, querying the Sample Shop or the person's data files, and drawing rows as a chart. Use when the person gives SQL, a query plan or a data file and wants it checked, moved to another database, explained, queried or drawn as a chart."
 ---
 
 # SQL with Supersql
