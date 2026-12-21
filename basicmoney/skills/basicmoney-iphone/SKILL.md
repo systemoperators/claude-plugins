@@ -1,6 +1,6 @@
 ---
 name: basicmoney-iphone
-description: "Explains the Basic Money iPhone app: add statement PDFs, every account on one page with the balance over the year, card payments with due date and minimum and a reminder before, subscriptions it finds and the ones that went up, Excel and CSV export, sample money, no account and no bank password. Use when the person asks about the Basic Money app, tracking subscriptions or credit card due dates from statements, seeing net worth or all accounts in one place, or an app that does not connect to their bank."
+description: "The Basic Money iPhone app: every account from statement PDFs on one page with the balance over the year, card payments with a reminder before they are due, subscriptions and the ones that went up, and Excel and CSV export, with no account and no bank password. Use when the person asks about the Basic Money app, tracking subscriptions or credit card due dates from statements, seeing net worth or all accounts in one place, or an app that does not connect to their bank."
 ---
 
 # The Basic Money iPhone app
@@ -22,4 +22,4 @@ The app reads the PDFs the bank already sent and shows them plainly. It needs no
 - Try sample money first: a made-up year of banks and cards.
 - The app has step-by-step instructions for downloading statements from banks (basicmoney-bank-downloads).
 
-The App Store link is in basicmoney-onboarding. This connection does not reach statements kept only on the iPhone.
+The App Store link is in basicmoney-onboarding. Basic Money's tools in the chat do not reach statements kept only on the iPhone.

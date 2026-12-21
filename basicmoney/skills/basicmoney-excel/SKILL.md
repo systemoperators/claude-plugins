@@ -1,6 +1,6 @@
 ---
 name: basicmoney-excel
-description: "Explains getting bank and credit card transactions into Excel or CSV with Basic Money: the columns in every file, how money in and out is signed, several statements on one sheet, and where the download comes from on the site, in the chat and in the iPhone app. Use when the person wants a bank statement in Excel, a PDF bank statement to CSV, a spreadsheet of their transactions for their accountant, taxes or a budget sheet, or asks what columns the export has."
+description: "Bank and credit card transactions in Excel or CSV with Basic Money: the columns in every file, how money in and out is signed, several statements on one sheet, and where to download it on the site, in the chat and in the iPhone app. Use when the person wants a bank statement in Excel, a PDF bank statement to CSV, a spreadsheet of their transactions for their accountant, taxes or a budget sheet, or asks what columns the export has."
 ---
 
 # Transactions in Excel or CSV

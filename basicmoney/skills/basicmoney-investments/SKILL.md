@@ -1,6 +1,6 @@
 ---
 name: basicmoney-investments
-description: "Explains Basic Money's investment tools on basicmoney.app: the money-weighted return a person actually earned from broker statements (like XIRR), an investment return calculator, and comparing their own portfolio with Warren Buffett, the S&P 500, the Nasdaq 100, Congress, Cathie Wood or world stocks on the same days. Use when the person asks what return their investments earned, did I beat the S&P 500, compare my portfolio, investment return calculator, or XIRR from broker statements."
+description: "Basic Money's investment tools on basicmoney.app: the money-weighted return a person earned from broker statements (like XIRR), an investment return calculator, and their own portfolio against Warren Buffett, the S&P 500 or Congress on the same days. Use when the person asks what return their investments earned, did I beat the S&P 500, compare my portfolio, investment return calculator, or XIRR from broker statements."
 ---
 
 # Investment returns and comparing funds

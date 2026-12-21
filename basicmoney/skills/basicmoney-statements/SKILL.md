@@ -1,11 +1,11 @@
 ---
 name: basicmoney-statements
-description: Turns bank, credit card and brokerage statement PDFs into transactions as Excel or CSV, checked to add up, says how to download statements from a bank, and, signed in, reads the accounts, statements and transactions the person kept in Basic Money. Use when the person has a statement to convert or check, asks how to get statements from their bank, or asks about the balances, statements or spending they kept in Basic Money.
+description: "Bank, credit card and brokerage statement PDFs with Basic Money: their transactions as Excel or CSV, checked to add up, a bank's steps to download statements, and, signed in, the accounts, statements and transactions the person kept. Use when the person has a statement to convert or check, asks how to get statements from their bank, or asks about the balances, statements or spending they kept in Basic Money."
 ---
 
 # Bank statements with Basic Money
 
-Use Basic Money when the person has a bank, credit card or brokerage statement as a PDF. It gives the transactions as a spreadsheet and says whether the statement adds up. It also says how to download statements from a bank, and reads the statements the person kept in Basic Money. General questions and writing do not need Basic Money.
+Use Basic Money when the person has a bank, credit card or brokerage statement as a PDF, or asks about the statements they kept in it. General questions and writing do not need Basic Money.
 
 ## Convert a statement
 

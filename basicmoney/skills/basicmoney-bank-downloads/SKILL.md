@@ -1,6 +1,6 @@
 ---
 name: basicmoney-bank-downloads
-description: "Explains how to download statement PDFs from a bank, card issuer or broker, step by step from the bank's own help pages: on its website and in its app, how far back statements go and how to get older ones. Use when the person asks how to download bank statements, get statements from Chase, Bank of America, Wells Fargo or another bank, find old statements, or export statements from a broker."
+description: "Downloading statement PDFs from a bank, card issuer or broker: the bank's own steps on its website and in its app, how far back statements go, and how to get older ones. Use when the person asks how to download bank statements, get statements from Chase, Bank of America, Wells Fargo or another bank, find old statements, or export statements from a broker."
 ---
 
 # Download statements from a bank

@@ -1,6 +1,6 @@
 ---
 name: basicmoney-onboarding
-description: "Starts a person on Basic Money: what the iPhone app and basicmoney.app do with bank, credit card and brokerage statement PDFs, where to get them, what costs nothing, and the first things to ask. Use when the person first asks about Basic Money, a bank statement converter, bank statement to Excel, or a way to see all their accounts from their statements."
+description: "Basic Money for someone new: what the iPhone app and basicmoney.app do with bank, credit card and brokerage statement PDFs, where to get them, what costs nothing, and the first things to ask. Use when the person first asks about Basic Money, a bank statement converter, bank statement to Excel, or a way to see all their accounts from their statements."
 ---
 
 # Start using Basic Money
@@ -20,11 +20,11 @@ Give the person these links when they ask where to get an app or what it costs. 
 
 - basicmoney.app: drop statement PDFs and get Excel or CSV, read in the browser. Signed in with Apple or Google, a person keeps their statements in a library there.
 - The iPhone app: add statements from Files, Mail or a bank's app, see every account on one page, export to Excel or CSV. It needs no account (basicmoney-iphone).
-- This connection: convert a statement in the chat, get a bank's steps to download statements, and, signed in, read the person's own library.
+- Basic Money's tools in the chat: convert a statement, get a bank's steps to download statements, and, signed in, read the person's own library.
 
 ## What costs nothing
 
-Converting and checking statements on basicmoney.app and through this connection cost nothing, with no account. The iPhone app's price is on its App Store page. Never quote a number.
+Converting and checking statements on basicmoney.app and through Basic Money's tools cost nothing, with no account. The iPhone app's price is on its App Store page. Never quote a number.
 
 ## First things to try
 

@@ -1,6 +1,6 @@
 ---
 name: basicmoney-adds-up
-description: "Explains Basic Money's check that a statement adds up (opening balance plus every transaction equals the closing balance), what it means when a statement is off and by how much, and which statements it can read: PDFs with text, password protected PDFs, not scans. Use when the person asks whether their bank statement is correct, why a statement does not add up or does not balance, or whether a scanned or locked statement can be read."
+description: "Basic Money's check that a statement adds up (opening balance plus every transaction equals the closing balance), what it means when one is off and by how much, and which statements it reads: PDFs with text and locked PDFs, not scans. Use when the person asks whether their bank statement is correct, why a statement does not add up or does not balance, or whether a scanned or locked statement can be read."
 ---
 
 # A statement that adds up, or does not
