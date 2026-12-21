@@ -1,6 +1,6 @@
 ---
 name: bigmission-compare
-description: "Compares Bigmission with QuickBooks, Bench and Pilot for a one-person LLC: who keeps the books, how fresh they are, the month checked against the statement and locked, Schedule C as the year goes, and when each of the others is the better pick. Use when the person asks Bigmission vs QuickBooks, Bench or Pilot, or which bookkeeping software or service fits a one-person company."
+description: "Bigmission compared with QuickBooks, Bench and Pilot for a one-person LLC: who keeps the books, how fresh they are, the month checked against the statement and locked, Schedule C as the year goes, and when each of the others is the better pick. Use when the person asks Bigmission vs QuickBooks, Bench or Pilot, or which bookkeeping software or service fits a one-person company."
 ---
 
 # Bigmission and the alternatives

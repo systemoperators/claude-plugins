@@ -1,6 +1,6 @@
 ---
 name: bigmission-onboarding
-description: "Starts a person on Bigmission: what it does for a one-person US company (books from the bank, Stripe and the App Store, checked against each statement, taxes and dates), where it lives, then connects it, checks the books have something in them and says what it can do. Use when the person first connects Bigmission, asks what it can do, or has several companies."
+description: "Bigmission for someone new: what it does for a one-person US company (books from the bank, Stripe and the App Store, checked against each statement, taxes and dates), where it lives, connecting it, and a first look at the books. Use when the person first connects Bigmission, asks what it can do, or has several companies."
 ---
 
 # Start with Bigmission
@@ -38,7 +38,7 @@ Read Only reads the books. Read and File also files rows, keeps receipts, answer
 
 | Read tool | Returns |
 |---|---|
-| list_companies | each company this connection reads: its name and handle, its cash, this month so far and how much waits on To Do |
+| list_companies | each company the person let Bigmission read: its name and handle, its cash, this month so far and how much waits on To Do |
 | get_company_profile | the company record as Company › Profile shows it: its type and how it is taxed, where and when it was formed, its owner, what else is known with why, and the questions still open with what each answer changes |
 | get_company_overview | what Company, Home and To Do show: the cash in the bank and when it was read, the burn a month over the last full months and the runway it gives with the day the cash reaches zero, the year so far in and out, where most money went, MRR and paying customers, this month so far and the last three months as Months counts them, what needs the person and the next date |
 | list_todo | To Do as the page lists it: the rows to file, what waits on the person and the questions about the company, each with its amount, its date, Bigmission's pick and why, the tool that answers it and its ids, and what is stopped or overdue |

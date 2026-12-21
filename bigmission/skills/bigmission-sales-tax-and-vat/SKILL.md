@@ -1,6 +1,6 @@
 ---
 name: bigmission-sales-tax-and-vat
-description: "Explains sales tax and VAT for a small US software company, as Bigmission tracks them: US economic nexus thresholds by state counted from Stripe sales, when to register and Stripe Tax, EU OSS and UK VAT from the first sale, and who pays VAT on Stripe and App Store sales. Use when the person asks about sales tax nexus, whether they must collect sales tax in a state, VAT on SaaS or app sales to Europe, OSS, reverse charge, or whether Apple handles VAT."
+description: "Sales tax and VAT for a small US software company, as Bigmission tracks them: US economic nexus thresholds by state counted from Stripe sales, when to register and Stripe Tax, EU OSS and UK VAT from the first sale, and who pays VAT on Stripe and App Store sales. Use when the person asks about sales tax nexus, whether they must collect sales tax in a state, VAT on SaaS or app sales to Europe, OSS, reverse charge, or whether Apple handles VAT."
 ---
 
 # Sales tax and VAT

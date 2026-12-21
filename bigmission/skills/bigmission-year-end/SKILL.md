@@ -1,6 +1,6 @@
 ---
 name: bigmission-year-end
-description: "Get the year ready for taxes with Bigmission: the tax owed so far, the dates coming up, the year's statements and what the accountant gets. Use when the person asks about taxes, estimated payments, the year's profit, or what to send their accountant."
+description: "The year made ready for taxes in Bigmission: the tax owed so far, the dates coming up, the year's statements and what the accountant gets. Use when the person asks about taxes, estimated payments, the year's profit, or what to send their accountant."
 ---
 
 # Year end

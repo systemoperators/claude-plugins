@@ -1,6 +1,6 @@
 ---
 name: bigmission-products
-description: "Explains money by product in Bigmission: what each app or SaaS brought in, its costs, processor fees and ads, the margin it kept and its MRR, how a payee's costs and shared bills are split by usage, and Cloud Costs, which product each Cloudflare resource is for and what looks unused. Use when the person asks which product makes money, profit per app, unit economics, how to split the Cloudflare or AI bill across products, or what cloud resources they could turn off."
+description: "Money by product in Bigmission: what each app or SaaS brought in, what it cost and the margin it kept, shared bills split by usage, and Cloud Costs, which product each Cloudflare resource is for and what looks unused. Use when the person asks which product makes money, profit per app, unit economics, how to split the Cloudflare or AI bill across products, or what cloud resources they could turn off."
 ---
 
 # Money by product

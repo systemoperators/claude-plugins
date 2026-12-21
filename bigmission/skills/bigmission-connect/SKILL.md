@@ -1,6 +1,6 @@
 ---
 name: bigmission-connect
-description: "Explains connecting a company's accounts to Bigmission on bigmission.com: Mercury with a Read Only token, Stripe, App Store Connect, and Cloudflare, PlanetScale, Anthropic, GitHub, Modal and Vercel to split the bills by product. Use when the person asks how to connect their bank, Mercury, Stripe or App Store Connect to Bigmission, why a token is refused, or which accounts Bigmission reads."
+description: "A company's accounts connected to Bigmission on bigmission.com: Mercury with a Read Only token, Stripe, App Store Connect, and the bills it splits by product, such as Cloudflare and Anthropic. Use when the person asks how to connect their bank, Mercury, Stripe or App Store Connect to Bigmission, why a token is refused, or which accounts Bigmission reads."
 ---
 
 # Connect accounts to Bigmission

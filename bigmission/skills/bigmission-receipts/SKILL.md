@@ -1,6 +1,6 @@
 ---
 name: bigmission-receipts
-description: Keep a pile of receipts and invoices with Bigmission, each matched to its bank row. Use when the person drops receipts or invoices in the chat, forwards a batch, or asks which charges still have no receipt.
+description: A pile of receipts and invoices kept in Bigmission, each matched to its bank row. Use when the person drops receipts or invoices in the chat, forwards a batch, or asks which charges still have no receipt.
 ---
 
 # Receipts

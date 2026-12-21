@@ -1,6 +1,6 @@
 ---
 name: bigmission-close-month
-description: "Close a month of the books with Bigmission: file what is left, attach receipts, answer what waits, say yes to Mercury updates, then lock the month. Use when the person asks to close a month, clear To Do, or get the books ready for their accountant."
+description: "A month's close in Bigmission: filing what is left, attaching receipts, answering what waits, saying yes to Mercury updates, then locking the month. Use when the person asks to close a month, clear To Do, or get the books ready for their accountant."
 ---
 
 # Close the month
