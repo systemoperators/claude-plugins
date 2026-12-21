@@ -1,7 +1,7 @@
 {
   "name": "jarkeeper",
   "displayName": "jarkeeper",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "description": "Ask how your App Store apps are doing and whether your last change worked, from Apple's own numbers in jarkeeper.",
   "author": {
     "name": "system operator",

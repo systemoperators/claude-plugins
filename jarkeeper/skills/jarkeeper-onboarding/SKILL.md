@@ -18,7 +18,13 @@ Give the person these links when they ask where to find it. It has no price list
 
 Call list_apps. The first call connects jarkeeper: the person signs in with Apple on jarkeeper's page and chooses Read Only or Read and Draft. Then name their apps, with the App Store account each is in.
 
-When it answers that there are no apps yet, their App Store account is not connected. Tell them to open jarkeeper.com/connect and connect it there with an App Store Connect API key. A key never goes in the chat.
+When it answers that there are no apps yet, their App Store account is not connected yet. Do not stop there: what the App Store shows anyone answers right away.
+
+1. Ask for their developer name as the App Store shows it, or one app's name, and call find_store_apps (developer true for a developer's name). Name their apps.
+2. get_store_listing for the app they care most about: say the two or three checks that stand out, as figures against the App Store's limits.
+3. search_store for the word that app should be found by, with the app: where it stands today and who comes first.
+
+Then say what connecting adds: downloads, sales, every past change and whether it worked. They connect at the link those answers carry, jarkeeper.com/connect, with an App Store Connect API key, in about two minutes. A key never goes in the chat.
 
 Read Only reads every app's numbers, changes, reviews, keywords and To Do, and changes nothing. Read and Draft also lets you:
 
@@ -33,5 +39,6 @@ To switch, they connect jarkeeper again and choose the other. No tool asks first
 - "How did my apps do this week?"
 - "Did my last keyword change work?"
 - "Which reviews are waiting for a reply?"
+- Before connecting: "Check my App Store listing", "Where do I rank for markdown editor in Germany?"
 
 Follow jarkeeper-apps for the work itself and jarkeeper-weekly-review for a weekly review. jarkeeper-change-result, jarkeeper-keywords, jarkeeper-release and jarkeeper-localization walk the usual App Store jobs.
