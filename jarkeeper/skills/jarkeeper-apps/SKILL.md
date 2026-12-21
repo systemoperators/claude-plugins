@@ -1,11 +1,11 @@
 ---
 name: jarkeeper-apps
-description: "Answer questions about the person's App Store apps from jarkeeper: downloads, sales, countries, sources, versions, subscriptions, reviews, keywords, competitors, ads, Google search, what changed and whether it worked, and what needs them. Use when the person asks how their apps are doing, what moved and why, whether a change worked, or about their reviews, ranks, competitors or ads."
+description: "The person's App Store apps in jarkeeper: downloads, sales, countries, sources, versions, subscriptions, reviews, keywords, competitors, ads, Google search, what changed and whether it worked, and what needs them. Use when the person asks how their apps are doing, what moved and why, whether a change worked, or about their reviews, ranks, competitors or ads."
 ---
 
 # Use jarkeeper
 
-The connection reads every App Store account in the person's jarkeeper; no tool takes an account. An app is named the way people say it ("Superblur", "exporter", a typo is fine); list_apps finds one, and a name that matches several apps is said with their full names. Anything outside their own apps does not need jarkeeper.
+jarkeeper's tools read every App Store account in the person's jarkeeper; no tool takes an account. An app is named the way people say it ("Superblur", "exporter", a typo is fine); list_apps finds one, and a name that matches several apps is said with their full names. Anything outside their own apps does not need jarkeeper.
 
 - How one app is doing: get_app_summary. Several apps, other days, or a split by country, source, device, version, in-app purchase or week: get_app_numbers.
 - What needs them: list_todo. Each item says why and links where to act.

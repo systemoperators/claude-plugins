@@ -1,6 +1,6 @@
 ---
 name: jarkeeper-release
-description: "Plans an App Store release so its effect can be measured with jarkeeper: one platform at a time, the clock starting when the version goes live, what jarkeeper records by itself, what to log by hand, and when the result is due. Use when the person is about to ship an app update, submit a new version, change their listing, or asks how to measure an App Store release."
+description: "An App Store release planned so jarkeeper can measure its effect: one platform at a time, the clock starting when the version goes live, what jarkeeper records by itself, what to log by hand, and when the result is due. Use when the person is about to ship an app update, submit a new version, change their listing, or asks how to measure an App Store release."
 ---
 
 # Ship a release that can be read

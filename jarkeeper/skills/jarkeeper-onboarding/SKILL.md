@@ -1,6 +1,6 @@
 ---
 name: jarkeeper-onboarding
-description: "Starts a person on jarkeeper: what it does (every App Store change as a dated experiment, read a week later against a country it did not touch, from Apple's own numbers), where it lives, then connects it, checks it has their apps, and says what Read Only and Read and Draft allow. Use when the person first connects jarkeeper, asks what it can do, or wants App Store analytics or ASO measured for their apps."
+description: "jarkeeper for someone new: every App Store change as a dated experiment, read a week later against a country it did not touch, from Apple's own numbers; where it lives, connecting it, and what Read Only and Read and Draft allow. Use when the person first connects jarkeeper, asks what it can do, or wants App Store analytics or ASO measured for their apps."
 ---
 
 # Start with jarkeeper

@@ -1,6 +1,6 @@
 ---
 name: jarkeeper-change-result
-description: "Reads whether an App Store change worked with jarkeeper: a release, keywords, a subtitle, screenshots, a price or a new language, the week after against the week before and a country it did not touch, whether it held at two and three weeks, and when to refuse a verdict. Use when the person asks \"did my keyword change work\", whether a release, new screenshots or a price change helped downloads, or about A/B results for their App Store listing."
+description: "Whether an App Store change worked, read with jarkeeper: a release, keywords, a subtitle, screenshots, a price or a new language, the week after against the week before and a country it did not touch, whether it held at two and three weeks, and when to refuse a verdict. Use when the person asks \"did my keyword change work\", whether a release, new screenshots or a price change helped downloads, or about A/B results for their App Store listing."
 ---
 
 # Did the change work?

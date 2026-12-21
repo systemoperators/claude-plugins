@@ -1,6 +1,6 @@
 ---
 name: jarkeeper-weekly-review
-description: "Run the person's weekly review of their apps with jarkeeper: what moved this week and why, which changes worked, what reviews and To Do ask of them, and the few things to do next. Use when the person asks for their weekly review, a summary of the week, or how their apps did this week."
+description: "A weekly review of the person's apps from jarkeeper: what moved this week and why, which changes worked, what reviews and To Do ask of them, and the few things to do next. Use when the person asks for their weekly review, a summary of the week, or how their apps did this week."
 ---
 
 # Weekly review of my apps
@@ -21,4 +21,4 @@ Then write the review, short, in this order:
 - Waiting on them: the To Do items and the unanswered low reviews, each with its link.
 - Next: at most three things to do, each tied to one of the above.
 
-Every number is jarkeeper's, with its change against the week before. Apple's newest one to three days may still be filling in: say so when the last days look low. Offer to draft replies to the low reviews (propose_review_reply), only after the person says yes, and only when the connection allows Read and Draft.
+Every number is jarkeeper's, with its change against the week before. Apple's newest one to three days may still be filling in: say so when the last days look low. Offer to draft replies to the low reviews (propose_review_reply), only after the person says yes, and only when they connected jarkeeper with Read and Draft.

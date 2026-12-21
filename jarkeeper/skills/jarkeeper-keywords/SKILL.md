@@ -1,6 +1,6 @@
 ---
 name: jarkeeper-keywords
-description: "Helps choose App Store keywords, the name and subtitle with jarkeeper: where the app ranks and what moved in search, competitors above it, the 100-character keyword field rules, what counts as evidence for a swap, and new words left on To Do for approval. Use when the person asks for ASO help, to improve App Store keywords, rewrite a subtitle for search, why their app does not rank, or what to drop from a full keyword field."
+description: "App Store keywords, the name and the subtitle with jarkeeper: where the app ranks and what moved in search, competitors above it, the 100-character keyword field rules, what counts as evidence for a swap, and new words left on To Do for approval. Use when the person asks for ASO help, to improve App Store keywords, rewrite a subtitle for search, why their app does not rank, or what to drop from a full keyword field."
 ---
 
 # Keywords, name and subtitle
