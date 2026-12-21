@@ -1,6 +1,6 @@
 ---
 name: basicmusic-ipad-and-duo
-description: "Explains Basic Music on iPad and iPhone Duo as a music stand: a song's chords and words with the tuner beside them, the tuner and metronome readable from across the room, and on iPhone Duo each screen across the fold or standing half open on a table. Use when the person asks about a chord chart app for iPad, reading chords on a music stand, a tuner on iPad, or Basic Music on iPhone Duo."
+description: "Basic Music on iPad and iPhone Duo as a music stand: a song's chords and words with the tuner beside them, the tuner and metronome readable from across the room, and on iPhone Duo each screen across the fold or standing half open. Use when the person asks about a chord chart app for iPad, reading chords on a music stand, a tuner on iPad, or Basic Music on iPhone Duo."
 ---
 
 # Basic Music on iPad and iPhone Duo

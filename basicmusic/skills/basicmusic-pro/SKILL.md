@@ -1,6 +1,6 @@
 ---
 name: basicmusic-pro
-description: "Explains what in Basic Music is free and what Basic Music Pro adds: the tuner, every instrument and tuning, the metronome, chords, songs, strums, Listen to Me and three beat styles free; Pro, one purchase with no subscription, for the practice path with its levels and one-minute chord changes, finger exercises, a song from a photo of a chord sheet, and the whole band in Beats. Everything in the chat is free. Use when the person asks what Basic Music costs, whether it is free, what Pro gives, how the practice path works, or how to restore a purchase."
+description: "Basic Music free and Basic Music Pro: the tuner, every instrument and tuning, the metronome, chords, songs, strums, Listen to Me and three beat styles free; Pro, one purchase with no subscription, adds the practice path, finger exercises, a song from a photo of a chord sheet, and the whole band in Beats. Everything in the chat is free. Use when the person asks what Basic Music costs, whether it is free, what Pro gives, how the practice path works, or how to restore a purchase."
 ---
 
 # Basic Music: free and Pro

@@ -1,6 +1,6 @@
 ---
 name: basicmusic-what-chord-is-this
-description: "Name a chord from a shape with the Basic Music tools: frets or tab (\"x32010\"), fingers described in words, or notes, on guitar, ukulele, bass, mandolin or banjo, with find_chord_name. Use when someone asks \"what chord is x32010\", \"what chord am I playing\", \"name this chord\", \"what is 0003 on ukulele\", \"chord finder\", or \"what chord is C E G\"."
+description: "A chord named from its shape with the Basic Music tools and find_chord_name: frets or tab (\"x32010\"), fingers described in words, or notes, on guitar, ukulele, bass, mandolin or banjo. Use when someone asks \"what chord is x32010\", \"what chord am I playing\", \"name this chord\", \"what is 0003 on ukulele\", \"chord finder\", or \"what chord is C E G\"."
 ---
 
 # What chord is this, with Basic Music

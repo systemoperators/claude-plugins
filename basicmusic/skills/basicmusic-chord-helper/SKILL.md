@@ -1,6 +1,6 @@
 ---
 name: basicmusic-chord-helper
-description: "Answer chord questions in plain words: how to play a chord (jazz, maj7, 9, aug and dim too), why F is hard, capo or transpose, what a chord name means, with the Basic Music tools. Use when someone asks \"how do I play F\", \"chord chart for\", \"easy version of Bm\", \"capo or transpose\", what a chord name means, or what notes a tuning has."
+description: "Chord questions in plain words with the Basic Music tools: how to play a chord (jazz, maj7, 9, aug and dim too), why F is hard, capo or transpose, what a chord name means. Use when someone asks \"how do I play F\", \"chord chart for\", \"easy version of Bm\", \"capo or transpose\", what a chord name means, or what notes a tuning has."
 ---
 
 # Chord questions with Basic Music

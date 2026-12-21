@@ -1,6 +1,6 @@
 ---
 name: basicmusic-practice-routine
-description: "Plan a daily practice routine from the minutes someone has, with the Basic Music tools: on guitar or ukulele, tuning, a warm-up, one-minute chord changes, a strum and a song; on piano, a warm-up, chord changes and a song. Use when someone asks what to practise, how to get better at their instrument, or wants a routine for the minutes they have."
+description: "A daily practice routine from the minutes someone has, with the Basic Music tools: on guitar or ukulele, tuning, a warm-up, one-minute chord changes, a strum and a song; on piano, a warm-up, chord changes and a song. Use when someone asks what to practise, how to get better at their instrument, or wants a routine for the minutes they have."
 ---
 
 # A practice routine with Basic Music

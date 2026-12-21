@@ -1,6 +1,6 @@
 ---
 name: basicmusic-songwriting
-description: "Write chord progressions for a mood or style with the Basic Music tools: pop, sad, jazz ii V I, 12 bar blues, dreamy maj7, with why each works, the shapes on their instrument, a strum and a tempo. Use when someone asks for \"a chord progression for a sad song\", \"happy chord progression\", \"jazz progression\", \"chords like Let It Be\", \"12 bar blues\", \"lo-fi chords\", or \"what chord comes next\" in a song they are writing."
+description: "Chord progressions for a mood or style with the Basic Music tools: pop, sad, jazz ii V I, 12 bar blues, dreamy maj7, with why each works, the shapes on their instrument, a strum and a tempo. Use when someone asks for \"a chord progression for a sad song\", \"happy chord progression\", \"jazz progression\", \"chords like Let It Be\", \"12 bar blues\", \"lo-fi chords\", or \"what chord comes next\" in a song they are writing."
 ---
 
 # Writing a song with Basic Music

@@ -1,6 +1,6 @@
 ---
 name: basicmusic-onboarding
-description: "Starts a person on Basic Music: what the Mac, iPhone and iPad app does (a tuner, a metronome, chords, songs, practice and beats), where to get it, then which instrument they play and the first things to ask for in the chat. Use when the person first uses Basic Music, asks what it can do or where to get the app, or names an instrument without a question yet."
+description: "Basic Music for someone new: what the Mac, iPhone and iPad app does (a tuner, a metronome, chords, songs, practice and beats), where to get it, which instrument they play, and the first things to ask for in the chat. Use when the person first uses Basic Music, asks what it can do or where to get the app, or names an instrument without a question yet."
 ---
 
 # Start with Basic Music

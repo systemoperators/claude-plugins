@@ -1,6 +1,6 @@
 ---
 name: basicmusic-beats
-description: "Explains Beats in the Basic Music app: a band of drums, bass and piano that plays your chords at your tempo, fourteen styles from pop and rock to bossa nova, lo-fi and trap, chords changed bar by bar, drum pads, a beat under your own songs, and what is free and what needs Pro. Use when the person wants a backing track, a drum beat to practise with, a band to play along with, a lo-fi or boom bap beat for their chords, or asks about Beats in Basic Music."
+description: "Beats in the Basic Music app: a band of drums, bass and piano that plays your chords at your tempo, fourteen styles from pop and rock to bossa nova, lo-fi and trap, drum pads, a beat under your own songs, and what is free and what needs Pro. Use when the person wants a backing track, a drum beat to practise with, a band to play along with, a lo-fi or boom bap beat for their chords, or asks about Beats in Basic Music."
 ---
 
 # Beats: a band that plays your chords

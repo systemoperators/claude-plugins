@@ -1,6 +1,6 @@
 ---
 name: basicmusic-listen-to-me
-description: "Explains Listen to Me in the Basic Music app: strum a chord and it is named and drawn for your instrument, play along with a song and each chord is marked on time, late or missed, and Your Takes times every stroke against the beat with three things to practise next. Free, heard on the device. Use when the person asks what chord they are playing by ear, for an app that hears their guitar or ukulele, how to check their timing, or about Listen to Me or Your Takes."
+description: "Listen to Me in the Basic Music app: a strummed chord named and drawn for your instrument, each chord of a song marked on time, late or missed as you play along, and Your Takes timing every stroke with three things to practise next. Free, heard on the device. Use when the person asks what chord they are playing by ear, for an app that hears their guitar or ukulele, how to check their timing, or about Listen to Me or Your Takes."
 ---
 
 # Listen to Me and Your Takes

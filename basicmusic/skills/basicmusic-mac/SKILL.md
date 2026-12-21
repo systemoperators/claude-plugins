@@ -1,6 +1,6 @@
 ---
 name: basicmusic-mac
-description: "Explains Basic Music for Mac: the tuner, metronome, chords, songs, practice and beats in one window, listening through the Mac's microphone or an instrument plugged into an audio interface, the tuner and metronome from the menu bar while another app plays, and Pro bought on iPhone or iPad working on the Mac. Use when the person asks for a tuner or metronome on a Mac, tuning through an audio interface or a guitar plugged in, or whether Basic Music runs on macOS."
+description: "Basic Music for Mac: the tuner, metronome, chords, songs, practice and beats in one window, through the Mac's microphone or an audio interface, the tuner and metronome in the menu bar while another app plays, and Pro bought on iPhone or iPad working there too. Use when the person asks for a tuner or metronome on a Mac, tuning through an audio interface or a guitar plugged in, or whether Basic Music runs on macOS."
 ---
 
 # Basic Music on the Mac

@@ -1,6 +1,6 @@
 ---
 name: basicmusic-learn-a-song
-description: "Learn or play a song on guitar, ukulele, bass, mandolin, banjo or piano the way a teacher would: the song's chords in order by section (never its lyrics), the easiest chords (with a capo on a fretted instrument), the hardest change first, a strum and a tempo that climbs, with the Basic Music tools and play_song. Use when someone asks \"how to play Wonderwall\", \"chords for Let It Be by the Beatles\", \"teach me this song\", gives a song's chords, or asks for a song to play."
+description: "A song on guitar, ukulele, bass, mandolin, banjo or piano, taught the way a teacher would with the Basic Music tools and play_song: its chords in order by section (never its lyrics), the easiest chords (with a capo on a fretted instrument), the hardest change first, a strum and a tempo that climbs. Use when someone asks \"how to play Wonderwall\", \"chords for Let It Be by the Beatles\", \"teach me this song\", gives a song's chords, or asks for a song to play."
 ---
 
 # Learning a song with Basic Music
