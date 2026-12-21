@@ -5,7 +5,7 @@ description: Publish a page you wrote to Folder as an artifact, share it, read t
 
 # Publish a page and work from its notes
 
-Use these when the person asks to publish, keep or share a page you made (a report, a chart, a small app), or asks what people said about one. A page needs their folder on Folder, connected with Read and Change. A Claude artifact's body works as it is.
+A page (a report, a chart, a small app) needs their folder on Folder, connected with Read and Change. A Claude artifact's body works as it is.
 
 ## Publish
 

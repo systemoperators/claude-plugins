@@ -1,6 +1,6 @@
 ---
 name: folder-pro
-description: "Explains what in Folder is free and what Folder Pro adds: the apps and 5 GB on Folder free, Pro with 200 GB, their own domains and sharing with anyone at their company, folders in their own Cloudflare billed by Cloudflare, and what this connection answers when Pro is needed. Use when the person asks what Folder costs, whether it is free, what Pro gives, how much space they have, or why their own domain was refused."
+description: "Folder's free plan and Folder Pro: the apps and 5 GB free; Pro adds 200 GB, their own domains and sharing with anyone at their company; folders in their own Cloudflare need no Pro and are billed by Cloudflare. Use when the person asks what Folder costs, whether it is free, what Pro gives, how much space they have, or why their own domain was refused."
 ---
 
 # Folder: free and Pro
@@ -26,7 +26,7 @@ Plans may change; someone who already pays keeps their price and space.
 
 No plan and no Pro: the storage is theirs, billed by Cloudflare at R2's price, with no limit (folder-cloudflare). For more than 200 GB, that is the way.
 
-## When this connection needs Pro
+## When Folder's tools need Pro
 
 - add_domain refuses their own domain without Pro. Say so plainly and offer a free name on folder.dev, which needs no Pro. Folder Pro is in Settings on folder.dev.
 - list_domains says whether they have Pro, how many own domains they have, and how many free names are left.

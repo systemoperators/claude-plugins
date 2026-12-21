@@ -5,7 +5,7 @@ description: "Share a file or a folder from Folder with a link: anyone with the 
 
 # Share a file or a folder
 
-Use these when the person asks for a link someone else can open, or asks to stop one. Never share what they did not ask to share.
+Never share what they did not ask to share.
 
 ## Make a link
 

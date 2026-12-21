@@ -5,7 +5,7 @@ description: Find, read, save and edit files in Folder, bring in a file from a l
 
 # Work with files in Folder
 
-Use Folder when the person asks about their own files or asks to save or change one. Weather, general knowledge and writing that is not to be saved need no Folder tools.
+Weather, general knowledge and writing that is not to be saved need no Folder tools.
 
 ## Find and read
 
@@ -33,7 +33,7 @@ Deleting, moving and renaming files are not available. Say so and point to Finde
 
 | Read tool | Returns |
 |---|---|
-| list_folders | the folders the person picked for this connection, where each lives (on Folder or in their Cloudflare), and whether files may be changed |
+| list_folders | the folders the person picked when they connected Folder, where each lives (on Folder or in their Cloudflare), and whether files may be changed |
 | list_files | a folder's files and folders, folders first: name, path, kind, size, when changed; a cursor when there are more |
 | search_files | files and folders whose name contains the words, with their folder and path; a note when a large folder was only partly looked through |
 | read_file | a text file's content (up to 256 KB) and its version; for anything bigger or not text, its size, type and the link where the person opens it |

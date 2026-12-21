@@ -1,6 +1,6 @@
 ---
 name: folder-cloudflare
-description: "Explains keeping Folder folders in the person's own Cloudflare R2 buckets: what R2 is, connecting buckets so each shows as a folder in Finder, the Files app and folder.dev, the small folder-* workers Folder adds, who bills the storage, and removing Folder from the account. Use when the person asks about Cloudflare R2, using their own R2 or S3-compatible bucket as a folder on a Mac, where their files are stored, or what their own storage costs."
+description: "Folders in the person's own Cloudflare R2: what R2 is, buckets that show as folders in Finder, the Files app and folder.dev, the small folder-* workers Folder adds, who bills the storage, and removing Folder from the account. Use when the person asks about Cloudflare R2, using their own R2 or S3-compatible bucket as a folder on a Mac, where their files are stored, or what their own storage costs."
 ---
 
 # Folders in their own Cloudflare
@@ -32,4 +32,4 @@ A few small workers named `folder-*` and tagged, so they can see them in the Clo
 
 Cloudflare bills them directly at R2's price; we never see the bill. A folder in their own Cloudflare needs no Folder Pro and has no space limit. Never quote Cloudflare's prices: Cloudflare's own R2 pricing page has them.
 
-This connection reads and writes a folder in their Cloudflare like any other, once they tick it when they connect. list_folders says where each folder lives.
+Folder's tools read and write a folder in their Cloudflare like any other, once they tick it when they connect. list_folders says where each folder lives.

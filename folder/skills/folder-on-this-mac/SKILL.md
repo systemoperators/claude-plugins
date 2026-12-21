@@ -1,13 +1,13 @@
 ---
 name: folder-on-this-mac
-description: "Explains Folder for Mac's folders On This Mac: a folder that stays on the Mac with no account, Ignore that keeps node_modules, DerivedData and other build folders out of Dropbox, iCloud Drive and Time Machine, a copy before each agent session, and Back Up This Folder on a schedule. Use when the person asks how to stop node_modules syncing to Dropbox or iCloud Drive, keep build folders out of Time Machine, or back up a project folder from their Mac."
+description: "Folders On This Mac in Folder for Mac: a folder that stays on the Mac with no account, Ignore to keep node_modules and other build folders out of Dropbox, iCloud Drive and Time Machine, a copy before each agent session, and backups on a schedule. Use when the person asks how to stop node_modules syncing to Dropbox or iCloud Drive, keep build folders out of Time Machine, or back up a project folder from their Mac."
 ---
 
 # Folders on This Mac
 
 Folder for Mac can add a folder that stays where it is: no account, nothing uploaded. On the first screen, or File › Add a Folder… (⌘N), they choose On This Mac and pick any folder. A folder inside Dropbox or iCloud Drive is fine, and is the usual case. Its window lists the files like Finder's list view, and History lists each agent session and each backup.
 
-It stays on that Mac: it is not in the Files app or on folder.dev, and this connection cannot reach it.
+It stays on that Mac: it is not in the Files app or on folder.dev, and Folder's tools here cannot reach it.
 
 ## Ignore build folders
 

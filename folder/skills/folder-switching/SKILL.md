@@ -1,6 +1,6 @@
 ---
 name: folder-switching
-description: "Helps someone move files to Folder from Dropbox or iCloud Drive: how Folder compares on a Mac with Dropbox, Google Drive, iCloud Drive, Proton Drive and OneDrive, what fills iCloud storage and Apple's own ways to free it, and the steps to move folders across. Use when the person asks for a Dropbox alternative, says their iCloud storage is full, or wants to move files out of Dropbox or iCloud Drive."
+description: "Moving files to Folder from Dropbox or iCloud Drive: how Folder compares on a Mac with Dropbox, Google Drive, iCloud Drive and the others, what fills iCloud storage and Apple's ways to free it, and the steps to move folders across. Use when the person asks for a Dropbox alternative, says their iCloud storage is full, or wants to move files out of Dropbox or iCloud Drive."
 ---
 
 # Moving to Folder from Dropbox or iCloud Drive
@@ -35,4 +35,4 @@ Folder sits beside iCloud Drive with space of its own. It holds files, so it fre
 2. Click Folder in the sidebar, open the folder there, and drag in the folders to move. They upload and show up at folder.dev.
 3. From iCloud Drive: once they are on Folder, delete them from iCloud Drive to free that space. From Dropbox: keep Dropbox for what they share with a Dropbox team.
 
-Once moved, this connection can find and read them (folder-files), in the folders they ticked when they connected.
+Once moved, Folder's tools can find and read them (folder-files), in the folders they ticked when they connected.

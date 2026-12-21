@@ -1,6 +1,6 @@
 ---
 name: folder-claude-code
-description: "Explains undoing what Claude Code did to a project: Folder for Mac copies a folder before each Claude Code session and lists every file the session changed, added or deleted, to put back; what Claude Code's own checkpoints and /rewind bring back and what they miss; and the two hook lines Folder adds to .claude/settings.json. Use when the person asks how to undo an agent's changes, restore files Claude Code deleted, how /rewind or checkpoints work, or what Folder's hooks do."
+description: "Undoing what Claude Code did to a project, with Folder for Mac: a copy of the folder before each session, every file the session changed, added or deleted ready to put back, what Claude Code's own checkpoints and /rewind miss, and the two hook lines Folder adds to .claude/settings.json. Use when the person asks how to undo an agent's changes, restore files Claude Code deleted, how /rewind or checkpoints work, or what Folder's hooks do."
 ---
 
 # Undo what Claude Code changed

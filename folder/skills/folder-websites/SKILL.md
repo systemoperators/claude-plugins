@@ -5,8 +5,6 @@ description: Put a folder from Folder online as a website, at a free name on fol
 
 # Put a folder online as a website
 
-Use these when the person asks to put a site, a portfolio or a folder of pages on the web, at a folder.dev name or at a domain they own.
-
 A website is a folder in their folder on Folder that anyone can open at an address. Its index.html is the home page, a folder's own index.html is that folder's page, and 404.html shows for a page that is not there. For one page with notes that starts private, use folder-artifacts instead.
 
 Write the pages into one folder, like Sites/blog: text with create_file, pictures with save_file or create_upload_link. A guest's folder and a folder in their own Cloudflare cannot be a website.
