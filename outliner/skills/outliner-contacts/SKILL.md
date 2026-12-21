@@ -1,6 +1,6 @@
 ---
 name: outliner-contacts
-description: "Read and change the person's Apple Contacts through Outliner: find someone, add or change a card, put people in groups, delete cards and groups, and see what a card said before. Use when they ask how to reach someone, to save a person, or to sort their contacts."
+description: "The person's Apple Contacts through Outliner: finding someone, adding or changing a card, groups, deletes, and what a card said before. Use when they ask how to reach someone, to save a person, or to sort their contacts."
 ---
 
 # Apple Contacts through Outliner

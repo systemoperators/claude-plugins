@@ -1,6 +1,6 @@
 ---
 name: outliner-notes
-description: "Read, write and file the person's Apple Notes through Outliner: find a note, add to it, change it, move it between folders, rename tags, and see or put back what a note said before. Use when they ask about their notes, today's note, folders or tags."
+description: "The person's Apple Notes through Outliner: finding a note, adding to it, changing it, moving it between folders, renaming tags, and what a note said before. Use when they ask about their notes, today's note, folders or tags."
 ---
 
 # Apple Notes through Outliner

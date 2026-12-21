@@ -1,6 +1,6 @@
 ---
 name: outliner-onboarding
-description: "Start with Outliner: what the free Mac app does and where to get it, which Apple apps it reaches on the person's Mac, what to set up when it is not there yet, and how changes and sends work. Use when the person first adds Outliner, asks what it can do, asks about their Apple Notes, Reminders or Calendar while Outliner's tools are missing, or a tool says Outliner is not set up or their Mac is offline."
+description: "Outliner for someone new: what the free Mac app does and where to get it, which Apple apps it reaches on the person's Mac, what to set up when it is not there yet, and how changes and sends work. Use when the person first adds Outliner, asks what it can do, asks about their Apple Notes, Reminders or Calendar while Outliner's tools are missing, or a tool says Outliner is not set up or their Mac is offline."
 ---
 
 # Start using Outliner
@@ -22,9 +22,9 @@ Give the person these links when they ask where to get an app or what it costs. 
 - "What is on my calendar this week, and what is due today?" reads Calendar and Reminders.
 - "Add sunscreen to my Packing list note" writes through Apple Notes (changes need Outliner Pro).
 
-## This connection
+## Outliner's tools
 
-Outliner, a free app on the person's Mac, keeps an index of their Apple Notes, Reminders, Calendar, Contacts, Messages and Mail, and this connection reaches that Mac. Call list_connected_apple_apps first: it says which apps Outliner sees and how fresh each one is.
+Outliner, a free app on the person's Mac, keeps an index of their Apple Notes, Reminders, Calendar, Contacts, Messages and Mail, and Outliner's tools reach that Mac. Call list_connected_apple_apps first: it says which apps Outliner sees and how fresh each one is.
 
 When a tool says Outliner is not set up for this account, give the steps it names. They need the free Outliner app on a Mac with macOS 27 (outliner.app/download), signed in with this same account, and Claude turned on in Settings › AI. Then they ask again. Where buy_outliner_pro is offered, it gives the price and a link to pay; offer it only when they want Outliner. When Outliner's tools are not there at all, the connector is added but not connected: tell them to press Connect on Outliner in Claude's connectors and sign in, then get the free Mac app. Reading and searching are free; changing things is Outliner Pro, one payment and never a subscription, priced on outliner.app/pricing. When the Mac is offline, say when it was last seen: reads need it awake and online.
 

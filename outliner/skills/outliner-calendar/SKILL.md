@@ -1,6 +1,6 @@
 ---
 name: outliner-calendar
-description: "Read and change the person's Apple Calendar through Outliner: their day or week, new events, changes, deletes, their calendars, and what an event was before. Use when they ask what is on, to book or move something, or which calendars they have."
+description: "The person's Apple Calendar through Outliner: their day or week, new events, changes and deletes, their calendars, and what an event was before. Use when they ask what is on, to book or move something, or which calendars they have."
 ---
 
 # Apple Calendar through Outliner

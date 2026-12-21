@@ -1,6 +1,6 @@
 ---
 name: outliner-meeting-prep
-description: "Prepare the person for a meeting from their Apple apps through Outliner: the event, who comes, the last messages and mail with each of them, and the notes and reminders that name them or the meeting. Use when they ask to prepare for a meeting or a call, what to know before seeing someone, or for a brief on their next meeting."
+description: "Meeting prep from the person's Apple apps through Outliner: the event, who comes, the last messages and mail with each of them, and the notes and reminders that name them or the meeting. Use when they ask to prepare for a meeting or a call, what to know before seeing someone, or for a brief on their next meeting."
 ---
 
 # Prepare for a meeting

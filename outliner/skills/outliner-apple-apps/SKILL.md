@@ -1,6 +1,6 @@
 ---
 name: outliner-apple-apps
-description: Answer from the person's own Apple Notes, Reminders, Calendar, Contacts, Messages and Mail through the Outliner connector, and save notes, reminders and events through the Apple apps on their Mac. Use when they ask what they wrote, planned, were sent or have due, who is waiting on their reply, or ask to save, change or file a note, a reminder or an event.
+description: "The person's own Apple Notes, Reminders, Calendar, Contacts, Messages and Mail through the Outliner connector: answers from them, and notes, reminders and events saved through the Apple apps on their Mac. Use when they ask what they wrote, planned, were sent or have due, who is waiting on their reply, or ask to save, change or file a note, a reminder or an event."
 ---
 
 # Your Apple apps through Outliner

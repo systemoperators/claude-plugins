@@ -1,6 +1,6 @@
 ---
 name: outliner-messages-mail
-description: "Read the person's Apple Messages and Mail through Outliner and send a message: who is waiting on a reply, what someone said, a mail's text. Use when they ask about their messages or mail, or to text someone."
+description: "The person's Apple Messages and Mail through Outliner: who is waiting on a reply, what someone said, a mail's text, and sending a message. Use when they ask about their messages or mail, or to text someone."
 ---
 
 # Apple Messages and Mail through Outliner

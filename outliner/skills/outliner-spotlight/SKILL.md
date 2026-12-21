@@ -1,6 +1,6 @@
 ---
 name: outliner-spotlight
-description: "Explains Outliner's actions in Spotlight, Siri and Shortcuts on the Mac: search, open a view, a person or an item, create a reminder linked to the email, message or note it is about, add a line to today's note, and people as Spotlight results. Use when the person asks to search their Apple apps from Spotlight, add a reminder or a line to today's note with Siri, or use Outliner in a shortcut."
+description: "Outliner's actions in Spotlight, Siri and Shortcuts on the Mac: search, open a view, a person or an item, a reminder linked to the email, message or note it is about, a line in today's note, and people as Spotlight results. Use when the person asks to search their Apple apps from Spotlight, add a reminder or a line to today's note with Siri, or use Outliner in a shortcut."
 ---
 
 # Outliner in Spotlight, Siri and Shortcuts

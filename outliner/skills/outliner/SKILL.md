@@ -1,6 +1,6 @@
 ---
 name: outliner
-description: Answer from the person's own Apple notes, reminders, calendar, contacts, messages and mail with Outliner on their Mac, and save notes, reminders and events through the Apple apps. Use when they ask what they wrote, planned, were sent or have due, who is waiting on their reply, or ask to save a note, a reminder or an event.
+description: "The person's own Apple notes, reminders, calendar, contacts, messages and mail with Outliner on their Mac: answers from them, and notes, reminders and events saved through the Apple apps. Use when they ask what they wrote, planned, were sent or have due, who is waiting on their reply, or ask to save a note, a reminder or an event."
 ---
 
 Outliner keeps an index of the person's Apple data on their Mac. The `outliner` command, which the free Outliner app installs, reads that index and writes back through the Apple apps.

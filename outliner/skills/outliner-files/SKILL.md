@@ -1,6 +1,6 @@
 ---
 name: outliner-files
-description: "Find the person's files on their Mac through Outliner and share or stop sharing an iCloud Drive file. Use when they ask for a file, a document's place, or to share one."
+description: "The person's files on their Mac through Outliner: finding one, and sharing or stop sharing an iCloud Drive file. Use when they ask for a file, a document's place, or to share one."
 ---
 
 # Finder and iCloud Drive through Outliner

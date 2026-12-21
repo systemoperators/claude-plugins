@@ -13,7 +13,7 @@ The person can ask:
 ## Read both sides, all at once
 
 1. list_apple_messages with state unreplied: people waiting on their reply.
-2. list_apple_messages with from the date two weeks ago (2026-12-06; the tools take a date, not "14 days ago"): recent messages. A conversation whose newest message has from_me true is one where they wait on the other person.
+2. list_apple_messages with from the date two weeks ago, written as a date such as 2026-12-06 (the tools take a date, not "14 days ago"): recent messages. A conversation whose newest message has from_me true is one where they wait on the other person.
 3. list_apple_mail with mailbox Sent (or the name Mail shows for it, such as Sent Messages) and limit 30: mail they sent. For each person in it, list_apple_mail with person and limit 5 shows whether a reply came after it.
 4. list_apple_mail with state flagged: mail they marked to answer.
 

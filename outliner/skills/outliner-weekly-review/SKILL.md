@@ -14,7 +14,7 @@ The person can ask:
 
 1. list_apple_reminders with state done: keep the ones whose completed_at falls in the last seven days.
 2. list_apple_reminders with due overdue and due week: what slipped and what is due next.
-3. list_apple_calendar_events from the day a week ago until today, and from tomorrow until a week ahead. Give each day as a date (2026-12-13): the tools take today, tomorrow, now or a date, not "7 days ago".
+3. list_apple_calendar_events from the day a week ago until today, and from tomorrow until a week ahead. Give each day as a date, such as 2026-12-13: the tools take today, tomorrow, now or a date, not "7 days ago".
 4. list_apple_notes with sort modified: keep the notes changed in the last seven days.
 5. list_apple_messages with state unreplied: conversations still waiting on them.
 

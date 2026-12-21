@@ -1,6 +1,6 @@
 ---
 name: outliner-rex
-description: "Explains Outliner in the Rex terminal: one line in Rex's config puts Outliner's search and a quick reminder in Rex's command palette and in rex do, with a key of their own, and Outliner's status on Rex's tabs. Use when the person uses Rex, asks how to search their Apple apps or add a reminder from the terminal, or sees Outliner's status on a Rex tab."
+description: "Outliner in the Rex terminal: one line in Rex's config puts Outliner's search and a quick reminder in Rex's command palette and in rex do, and Outliner's status on Rex's tabs. Use when the person uses Rex, asks how to search their Apple apps or add a reminder from the terminal, or sees Outliner's status on a Rex tab."
 ---
 
 # Outliner in Rex

@@ -1,6 +1,6 @@
 ---
 name: outliner-window
-description: "Explains Outliner on the Mac screen: the cards at the edge of the screen or a window with a sidebar and panels side by side, Control Option Command O from any app, Float on Top, text size, collapsing, floating and hiding cards, and the Dock and menu bar icons. Use when the person asks how to open Outliner, show it as a window, split panels, keep it above other apps, make the text bigger, or hide, float or reorder its widgets."
+description: "Outliner on the Mac screen: cards at the edge of the screen or a window with a sidebar and panels side by side, Control Option Command O from any app, Float on Top, text size, and hiding cards or the Dock and menu bar icons. Use when the person asks how to open Outliner, show it as a window, split panels, keep it above other apps, make the text bigger, or hide, float or reorder its widgets."
 ---
 
 # Outliner's window and cards
@@ -22,4 +22,4 @@ At the edge, Outliner shows a stack of cards. Right-click a card's header for Co
 - Text size: View › Make Text Bigger (⌘+), Make Text Smaller (⌘−) and Actual Size (⌘0), or Text Size in Settings › General: Normal or Large. It holds in the window, at the edge and in floating cards.
 - Show in Dock and Show in Menu Bar, in Settings › General, hide either icon. One always stays on, so Outliner has a way back. Settings is ⌘,.
 
-This connection cannot change the window; these steps are the person's, in the app.
+Outliner's tools cannot change the window; these steps are the person's, in the app.

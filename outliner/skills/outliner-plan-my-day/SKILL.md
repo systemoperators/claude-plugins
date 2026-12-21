@@ -1,6 +1,6 @@
 ---
 name: outliner-plan-my-day
-description: "Plan the person's day from their own Apple apps through Outliner: today's events, what is due or overdue in Reminders, today's note, and who is waiting on a reply, then a short plan with the free time. Use when they ask to plan their day, what their day looks like, what to do today, or for a morning briefing."
+description: "A plan for the person's day from their own Apple apps through Outliner: today's events, what is due or overdue in Reminders, today's note, and who is waiting on a reply, then a short plan with the free time. Use when they ask to plan their day, what their day looks like, what to do today, or for a morning briefing."
 ---
 
 # Plan my day

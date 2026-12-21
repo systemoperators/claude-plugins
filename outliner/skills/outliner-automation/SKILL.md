@@ -1,6 +1,6 @@
 ---
 name: outliner-automation
-description: Automate Apple Notes, Reminders, Calendar, Mail and Messages on a Mac with the outliner command, in scripts, scheduled jobs and Shortcuts. Use when the person asks to automate their Mac or their Apple apps, run something every morning or week, script Apple Notes, turn mail or messages into reminders, or wire Outliner into a shell script, launchd, cron, Shortcuts, Raycast or a Claude Code hook.
+description: "Automating Apple Notes, Reminders, Calendar, Mail and Messages on a Mac with the outliner command: scripts, scheduled jobs and Shortcuts. Use when the person asks to automate their Mac or their Apple apps, run something every morning or week, script Apple Notes, turn mail or messages into reminders, or wire Outliner into a shell script, launchd, cron, Shortcuts, Raycast or a Claude Code hook."
 ---
 
 Every Outliner action is one `outliner` command, so anything the person does in Notes, Reminders, Calendar, Contacts, Mail or Messages can run from a script. The command reads Outliner's index on their Mac and writes back through the Apple apps themselves. Reading is free; writing needs Outliner Pro. Outliner must be open, or Settings › This App › Sync in the Background on, for a job that runs while nobody is at the Mac.

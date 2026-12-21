@@ -1,6 +1,6 @@
 ---
 name: outliner-history
-description: "Explains how Outliner keeps every change to Apple Notes, Reminders, Calendar and Contacts: History in the app shows what changed and who changed it, a note's versions line by line, undo, trying a change first, what asks first, and what can never be taken back. Use when the person asks to see an older version of a note, undo a change Outliner or an assistant made, restore a deleted note, or whether Outliner can break their notes."
+description: "Outliner's history and undo for Apple Notes, Reminders, Calendar and Contacts: History in the app shows what changed and who changed it, a note's versions line by line, trying a change first, what asks first, and what can never be taken back. Use when the person asks to see an older version of a note, undo a change Outliner or an assistant made, restore a deleted note, or whether Outliner can break their notes."
 ---
 
 # Every change in Outliner, and undo
@@ -17,7 +17,7 @@ description: "Explains how Outliner keeps every change to Apple Notes, Reminders
 - Pictures, tables and drawings stay as Apple Notes keeps them. A change that would drop one is refused, and nothing is written.
 - It changes things only when asked, or when an assistant asks in the ways allowed in Settings › AI.
 
-## Through this connection
+## Through Outliner's tools
 
 - Every change can show what it would do first with dry_run.
 - list_outliner_history lists what Outliner changed, newest first, with who changed it and which can be undone; undo_outliner_change takes one back.

@@ -1,6 +1,6 @@
 ---
 name: outliner-install
-description: "Explains how to install Outliner on a Mac and connect it to an assistant: the free download or one line in Terminal, letting it read Apple Notes first, Sync in the Background, then Settings › AI on the Mac, or the local connection for AI apps on the same Mac. Use when the person asks how to install or set up Outliner, which Macs it runs on, how to connect Apple Notes, Reminders or Calendar to an AI assistant, or how to add Outliner as an MCP server."
+description: "Installing Outliner on a Mac and connecting an assistant: the free download, letting it read Apple Notes first, Sync in the Background, then Settings › AI on the Mac. Use when the person asks how to install or set up Outliner, which Macs it runs on, how to connect Apple Notes, Reminders or Calendar to an AI assistant, or how to add Outliner as an MCP server."
 ---
 
 # Install Outliner and connect it

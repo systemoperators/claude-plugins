@@ -1,6 +1,6 @@
 ---
 name: outliner-reminders
-description: "Read and change the person's Apple Reminders through Outliner: what is due, new reminders, ticks, moves, lists, groups, smart lists and templates, and what a reminder was before. Use when they ask what is due, to remind them of something, or to sort their lists."
+description: "The person's Apple Reminders through Outliner: what is due, new reminders, ticks, moves, lists, groups, smart lists and templates, and what a reminder was before. Use when they ask what is due, to remind them of something, or to sort their lists."
 ---
 
 # Apple Reminders through Outliner

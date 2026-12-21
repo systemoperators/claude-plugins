@@ -1,6 +1,6 @@
 ---
 name: outliner-reminders-cleanup
-description: "Clean up the person's Apple Reminders through Outliner: overdue reminders to reschedule, finish or drop, the same reminder twice, old reminders with no date, and reminders in the wrong list, every change shown first and undoable. Use when they ask to clean up, tidy or sort their reminders, or say their lists are a mess."
+description: "A cleanup of the person's Apple Reminders through Outliner: overdue reminders to reschedule, finish or drop, the same reminder twice, old reminders with no date, and reminders in the wrong list, every change shown first and undoable. Use when they ask to clean up, tidy or sort their reminders, or say their lists are a mess."
 ---
 
 # Clean up my reminders
