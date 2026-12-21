@@ -1,6 +1,6 @@
 ---
 name: onlyfonts-google-fonts
-description: Moves a website from Google Fonts to the OnlyFonts CDN by changing one hostname (the same css2 URL format), explains why people move (the GDPR ruling on Google Fonts, no cookies, no tracking, storage in the EU), and how to self-host instead. Use when the person asks for a Google Fonts alternative, GDPR-safe or privacy-friendly web fonts, how to replace fonts.googleapis.com, or how to self-host web fonts.
+description: "Moving a website from Google Fonts to the OnlyFonts CDN: one hostname changed (the same css2 URL format), why people move (the GDPR ruling on Google Fonts, no cookies or tracking, storage in the EU), and self-hosting instead. Use when the person asks for a Google Fonts alternative, GDPR-safe or privacy-friendly web fonts, how to replace fonts.googleapis.com, or how to self-host web fonts."
 ---
 
 # Move a site from Google Fonts to OnlyFonts

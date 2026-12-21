@@ -1,6 +1,6 @@
 ---
 name: onlyfonts-fonts
-description: Choose, pair and set free fonts and icons for a project the way a good designer would, with sources, and give the code to use them, with the OnlyFonts tools. Use when someone wants a font or an icon for something they make (a site, an app, a document, slides, a menu, a logo), asks what pairs with a font or how to set text, or wants the code that loads fonts.
+description: "Free fonts and icons for a project with the OnlyFonts tools: chosen, paired and set the way a good designer would, with sources, and the code to use them. Use when someone wants a font or an icon for something they make (a site, an app, a document, slides, a menu, a logo), asks what pairs with a font or how to set text, or wants the code that loads fonts."
 ---
 
 # Choosing, pairing and setting fonts with OnlyFonts

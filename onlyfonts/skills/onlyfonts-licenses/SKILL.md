@@ -1,6 +1,6 @@
 ---
 name: onlyfonts-licenses
-description: "Explains what the free fonts and icons in OnlyFonts may be used for: the SIL Open Font License and Apache License in plain words (commercial use, websites, apps, logos, print, changing a font), the two things they forbid, icon licenses, and fonts bought elsewhere. Use when the person asks whether a font is free for commercial use, can be used in a logo or an app, needs attribution, or what the OFL allows."
+description: "Font and icon licenses in OnlyFonts: what the SIL Open Font License and the Apache License allow in plain words (commercial use, logos, apps, changing a font), the two things they forbid, icon licenses, and fonts bought elsewhere. Use when the person asks whether a font is free for commercial use, can be used in a logo or an app, needs attribution, or what the OFL allows."
 ---
 
 # Font and icon licenses in OnlyFonts

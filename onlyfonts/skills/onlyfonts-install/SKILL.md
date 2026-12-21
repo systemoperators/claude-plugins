@@ -1,11 +1,11 @@
 ---
 name: onlyfonts-install
-description: "Explains installing fonts with the OnlyFonts app: one click on a Mac for every app, one tap on iPhone and iPad, and the person's own TTF, OTF, WOFF or WOFF2 files or a zip from Files, AirDrop or the share sheet, free; and where installed fonts show (Pages, Keynote, Word, Cricut, Canva, Procreate). Use when the person asks how to install a font on iPhone, iPad or Mac, add a font downloaded from DaFont or bought on Etsy, or use a font in Cricut Design Space, Pages, Word, Canva or Procreate."
+description: "Installing fonts with the OnlyFonts app: one click on a Mac for every app, one tap on iPhone and iPad, the person's own TTF, OTF, WOFF or WOFF2 files or a zip, free, and where installed fonts show. Use when the person asks how to install a font on iPhone, iPad or Mac, add a font downloaded from DaFont or bought on Etsy, or use a font in Cricut Design Space, Pages, Word, Canva or Procreate."
 ---
 
 # Install fonts with OnlyFonts
 
-This connection cannot install a font; the OnlyFonts app does, on Mac, iPhone and iPad (the links are in onlyfonts-onboarding). Installing is free. Help the person pick here (onlyfonts-fonts), then they install it in the app by its name.
+OnlyFonts' tools cannot install a font; the OnlyFonts app does, on Mac, iPhone and iPad (the links are in onlyfonts-onboarding). Installing is free. Help the person pick here (onlyfonts-fonts), then they install it in the app by its name.
 
 ## On a Mac
 

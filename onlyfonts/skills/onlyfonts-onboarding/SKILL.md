@@ -1,11 +1,11 @@
 ---
 name: onlyfonts-onboarding
-description: "Starts a person on OnlyFonts: what the Mac, iPhone and iPad app does and where to get it, what this connection does with no account (free fonts, their CSS, icons), the first things to try, and what it cannot do. Use when the person first connects OnlyFonts, asks what it can do, or asks for a free font app or a font installer."
+description: "OnlyFonts for someone new: what the Mac, iPhone and iPad app does and where to get it, what OnlyFonts' tools do with no account (free fonts, their CSS, icons), the first things to try, and what they cannot do. Use when the person first connects OnlyFonts, asks what it can do, or asks for a free font app or a font installer."
 ---
 
 # Start with OnlyFonts
 
-OnlyFonts is a catalog of thousands of free fonts, and an app that installs them. The app on Mac, iPhone and iPad finds, previews and installs fonts, and on iPhone and iPad it installs the person's own font files too. This connection searches the same catalog, gives the code that loads a font on a website, and finds icons.
+OnlyFonts is a catalog of thousands of free fonts, and an app that installs them. The app on Mac, iPhone and iPad finds, previews and installs fonts, and on iPhone and iPad it installs the person's own font files too. OnlyFonts' tools search the same catalog, give the code that loads a font on a website, and find icons.
 
 ## The apps
 
@@ -17,9 +17,9 @@ OnlyFonts is a catalog of thousands of free fonts, and an app that installs them
 
 Give the person these links when they ask where to get an app or what it costs. Prices differ by App Store country and on the site, so never quote a number: send them to the Free and Pro page.
 
-## What this connection does
+## What OnlyFonts' tools do
 
-It needs no account, no sign-in and nothing installed. Every tool only reads, so none asks first.
+They need no account, no sign-in and nothing installed. Every tool only reads, so none asks first.
 
 Start from what the person is making. For a font, call search_fonts with their words, like "a warm serif for a bakery menu", plus category or language when they name one. For an icon, call search_icons with what it shows, like "a settings gear". limit is 1 to 20 on both; leave it out for the default.
 
