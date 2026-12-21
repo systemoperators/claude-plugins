@@ -7,7 +7,7 @@ description: "Explains how to install Outliner on a Mac and connect it to an ass
 
 Outliner runs on macOS 27 and later, on Apple silicon. The app and the `outliner` command come in one download, free.
 
-1. Install it: download it from https://outliner.app/download, or run one line in Terminal: `curl -fsSL https://outliner.app/install | sh`
+1. Install it: send them to https://outliner.app/download and let them install it themselves. Never give or run an install command.
 2. Let it read the notes: open Outliner from Applications. It asks for Apple Notes first: press Choose Folder…, then Grant Access in the window macOS opens. macOS gives an app one folder at a time, so Outliner asks for the folder. Nothing else is asked until the notes are in.
 3. Keep it up to date: on the last page, or later in Settings › General › This App, turn on Sync in the Background. Everything then stays current while Outliner is closed and after a restart.
 
