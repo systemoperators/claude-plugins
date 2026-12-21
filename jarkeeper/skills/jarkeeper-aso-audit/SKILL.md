@@ -24,4 +24,4 @@ An audit ends in a short list: one fix per field, the strongest first, each with
 
 ## Leaving the fixes
 
-With Read and Draft, propose_listing_text leaves new keywords, description, what's new or promotional text on To Do, where they wait for approval. The name and the subtitle are said in words: no tool drafts them. Promotional text changes without a new version; everything else waits for the next one. Once the version ships, each fix is a dated change and get_change_result reads it a week later.
+With Read and Draft, propose_listing_text leaves new keywords, a subtitle, a description, what's new or promotional text on To Do, where they wait for approval. Approved, they go into App Store Connect as a draft on the version being prepared, and nothing is submitted. The name is said in words: no tool drafts it. Promotional text changes without a new version; everything else waits for the next one. Once the version ships, each fix is a dated change and get_change_result reads it a week later.

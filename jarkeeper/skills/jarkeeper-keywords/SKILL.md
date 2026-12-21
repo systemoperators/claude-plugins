@@ -30,4 +30,4 @@ The name carries the most weight in App Store search, then the subtitle, then th
 
 ## Writing it
 
-With Read and Draft, propose_listing_text leaves the new keywords, with why, on To Do for one language, where they wait for the person's approval. No tool changes the listing.
+With Read and Draft, propose_listing_text leaves the new keywords or subtitle, with why, on To Do for one language, where they wait for the person's approval. Approved, they go into App Store Connect as a draft on the version being prepared. Nothing is submitted for review, and no tool changes the live listing.

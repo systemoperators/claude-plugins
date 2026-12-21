@@ -21,4 +21,4 @@ A language has two halves: the store listing and the app itself. Translating onl
 
 ## Writing it
 
-With Read and Draft, propose_listing_text leaves the translated keywords, description, release notes or promotional text for one language on To Do, where they wait for approval. Once the version ships, jarkeeper records the new language as a change, and get_change_result reads it a week later.
+With Read and Draft, propose_listing_text leaves the translated keywords, description, release notes or promotional text for one language on To Do, where they wait for approval. Approved, they go into App Store Connect as a draft on the version being prepared. Once the version ships, jarkeeper records the new language as a change, and get_change_result reads it a week later.
