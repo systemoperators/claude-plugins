@@ -1,6 +1,6 @@
 ---
 name: wander-markdown
-description: Explains the markdown Wander reads and writes (formatting, wikilinks, embeds, images, video, code, Mermaid diagrams, math, tables, citations from a BibTeX file), turning markdown into a PDF on a Mac, and writing Typst with a live preview. Use when the person asks what markdown Wander supports, how to export markdown to PDF, cite with BibTeX, draw a diagram, or write Typst.
+description: "Markdown, PDF and Typst in Wander: the markdown it reads and writes (wikilinks, embeds, Mermaid diagrams, math, BibTeX citations and more), markdown to PDF on a Mac, and Typst with a live preview. Use when the person asks what markdown Wander supports, how to export markdown to PDF, cite with BibTeX, draw a diagram, or write Typst."
 ---
 
 # Markdown, PDF and Typst in Wander
@@ -14,7 +14,7 @@ Wander reads and writes standard markdown with the common Obsidian extensions. I
 - Code blocks, Mermaid diagrams, `$math$` and `$$` blocks, and Typst blocks.
 - Citations: a refs.bib at the top of the vault, then `[@key]` in the text, shown as (Knuth, 1984). Opening refs.bib lists the references; pasting a DOI, an arXiv link or an ISBN fills one in. Entries managed by Zotero or Overleaf keep their exact text.
 
-When writing a note through this connection, use this syntax and keep what the note already has as it is.
+When writing a note with Wander's tools, use this syntax and keep what the note already has as it is.
 
 ## Markdown to PDF on a Mac
 

@@ -1,6 +1,6 @@
 ---
 name: wander-pro
-description: "Explains what in Wander is free and what Wander Cloud Pro adds: the app free, public vaults free, one private vault free with a month of history, Pro for every vault private, all versions, sharing by username and agent tokens; and what this connection answers when Pro is needed. Use when the person asks what Wander costs, whether it is free, what Pro gives, or why a private vault or an old version is refused."
+description: "Wander's free plan and Wander Cloud Pro: the app, public vaults and one private vault with a month of history free; Pro adds every vault private, every version, sharing by username and agent tokens. Use when the person asks what Wander costs, whether it is free, what Pro gives, or why a private vault or an old version is refused."
 ---
 
 # Wander: free and Pro
@@ -22,7 +22,7 @@ A subscription in the app, monthly or yearly, with the first week free. It adds:
 
 If Pro ends, private vaults keep syncing for 30 days, then become read-only. Nothing is deleted. Subscribing again, or making a vault public, lifts it. It is managed or cancelled in Apple ID settings; Settings ▸ Cloud ▸ Account shows the plan.
 
-## When this connection needs Pro
+## When Wander's tools need Pro
 
 - A new private vault when the free one is in use is refused. Ask whether a public vault is right (its notes on the web for anyone with the link); only if they say yes, create it public. Otherwise Pro in the Wander app makes more private vaults.
 - A version older than the last month is kept on the server; Pro in the app restores it.

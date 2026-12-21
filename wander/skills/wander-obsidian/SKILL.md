@@ -1,6 +1,6 @@
 ---
 name: wander-obsidian
-description: "Explains using an Obsidian vault in Wander: it opens as it is, edits change only the lines touched, Obsidian markdown (wikilinks, embeds, callouts, tags, math) is kept as written, the vault on iPhone through iCloud Drive, and publishing Obsidian notes as a website. Use when the person mentions Obsidian, an Obsidian vault, Obsidian sync on iPhone, or publishing Obsidian notes."
+description: "An Obsidian vault in Wander: it opens as it is, edits change only the lines touched, Obsidian markdown is kept as written, the vault on iPhone through iCloud Drive, and Obsidian notes published as a website. Use when the person mentions Obsidian, an Obsidian vault, Obsidian sync on iPhone, or publishing Obsidian notes."
 ---
 
 # Wander with an Obsidian vault
@@ -21,6 +21,6 @@ Keep the vault folder in iCloud Drive (or Dropbox) and open it in Wander on the 
 
 Open the vault in Wander, turn on Wander Cloud for it, and make the vault or a note public: each note gets its own page at wander.md/username, with no separate publish step. Making it private again takes it down. Public vaults are free.
 
-## In this connection
+## Through Wander's tools
 
-Once the vault is on Wander Cloud, this connection reads and edits its notes like any other (wander-notes). Keep Obsidian's syntax as written: edit the smallest section, never rewrite a note to change one line.
+Once the vault is on Wander Cloud, Wander's tools read and edit its notes like any other (wander-notes). Keep Obsidian's syntax as written: edit the smallest section, never rewrite a note to change one line.

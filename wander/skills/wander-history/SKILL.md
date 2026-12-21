@@ -1,6 +1,6 @@
 ---
 name: wander-history
-description: "Explains Wander's version history: every save of a note is kept, compared and restored, named versions, history across devices, and vaults that are git repos. Use when the person asks how to see an older version of a note, undo a change, restore a deleted note, or how Wander works with git."
+description: "Wander's version history: every save of a note kept, compared and restored, named versions, history across devices, and vaults that are git repos. Use when the person asks how to see an older version of a note, undo a change, restore a deleted note, or how Wander works with git."
 ---
 
 # Version history in Wander
@@ -23,6 +23,6 @@ History stays on the device that wrote it. To share it, the person picks a way i
 
 A vault that is already a git repo keeps its branches, refs and index untouched. Their commits join Wander's timeline with their real authors; rolling back branches stays git's job.
 
-## Through this connection
+## Through Wander's tools
 
 For a Wander Cloud vault, list_versions lists the changes and restore_version puts one back, a deleted note too. A free account shows the last month; older versions are kept on the server and Pro shows them (wander-pro).

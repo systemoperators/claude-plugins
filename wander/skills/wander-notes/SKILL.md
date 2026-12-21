@@ -1,11 +1,11 @@
 ---
 name: wander-notes
-description: Searches, reads, creates, edits and organizes Wander notes, keeps images and files in a vault, shows history, undoes changes, and publishes or deletes a note when asked. Use when the person asks what they wrote, or asks to save, change, move, restore, publish or delete notes in Wander.
+description: "Wander notes: searching, reading, creating, editing and organizing them, images and files in a vault, history and undo, and publishing or deleting a note when asked. Use when the person asks what they wrote, or asks to save, change, move, restore, publish or delete notes in Wander."
 ---
 
 # Work with Wander notes
 
-Use Wander when the person asks about their stored notes or asks to save, change, organize or publish them. General knowledge, weather and creative writing without a request to use notes do not need Wander tools.
+General knowledge, weather and creative writing without a request to use notes do not need Wander tools.
 
 ## Read before changing
 

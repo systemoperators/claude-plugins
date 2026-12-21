@@ -1,6 +1,6 @@
 ---
 name: wander-import
-description: Explains moving notes from Apple Notes or Bear into Wander as markdown files, pictures and files included, and how Apple Notes differs from markdown in a folder. Use when the person asks to export Apple Notes to markdown, move from Apple Notes or Bear, or compares Apple Notes with Obsidian.
+description: "Apple Notes and Bear into Wander: every note as a markdown file, pictures and files included, and how Apple Notes differs from markdown in a folder. Use when the person asks to export Apple Notes to markdown, move from Apple Notes or Bear, or compares Apple Notes with Obsidian."
 ---
 
 # Apple Notes and Bear into Wander
@@ -24,4 +24,4 @@ Good to know: an import is a copy made once; it does not keep the two apps in st
 
 Apple Notes keeps notes inside the app; Obsidian and Wander keep them as .md files in a folder the person owns, so any app can open them and any sync can move them. Wander is a native Mac and iPhone app on those files, opens Obsidian vaults and imports Apple Notes.
 
-This connection cannot reach Apple Notes; the import runs in the app.
+Wander's tools cannot reach Apple Notes; the import runs in the app.
