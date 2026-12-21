@@ -11,7 +11,6 @@ Exporter for Mac exports Messages from the Mac's own Messages app: iMessage, SMS
 
 Exporter's connector, the Exporter tools in Claude or ChatGPT, reads Linear and Notion only. It cannot read Messages: its exported files stay in a folder on the Mac. Say so, and read them on that Mac:
 - in Claude Code, Codex or a terminal, with the `exporter` command and the files (below)
-- in Claude Desktop on that Mac, through Exporter's own local server: the person turns it on in the app's MCP Server card, which shows how to add it (`exporter mcp`). Its list_sources names each export folder it serves; then search_files, list_files and read_file.
 
 ## In Claude Code, Codex or a terminal on the Mac
 
