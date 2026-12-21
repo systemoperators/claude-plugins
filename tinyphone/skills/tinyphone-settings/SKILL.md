@@ -1,6 +1,6 @@
 ---
 name: tinyphone-settings
-description: "Find and change any of Apple's settings in a Tinyphone mode: AirDrop, the camera, age ratings for apps, films and books, Siri, Apple Intelligence, iCloud, accounts, the passcode, Bluetooth and Wi-Fi, updates, and the bundles of them. Use when the person asks to turn a phone feature off or on beyond its apps and websites, asks what a mode does to a setting, or asks whether Tinyphone can set something."
+description: "Apple's settings in a Tinyphone mode, beyond its apps and websites: AirDrop, the camera, age ratings, Siri and Apple Intelligence, iCloud and accounts, updates, and the bundles of them. Use when the person asks to turn a phone feature off or on beyond its apps and websites, asks what a mode does to a setting, or asks whether Tinyphone can set something."
 ---
 
 # Apple's settings in a Tinyphone mode

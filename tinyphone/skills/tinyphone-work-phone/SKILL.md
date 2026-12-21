@@ -1,6 +1,6 @@
 ---
 name: tinyphone-work-phone
-description: "Set up work iPhones and iPads with Tinyphone: staff phones with only the apps the job needs, the office in every phone's contacts, a work mode in working hours, changed from anywhere. Use when someone asks about phones for staff, a company phone, or running several work devices on one account."
+description: "Work iPhones and iPads with Tinyphone: staff phones with only the apps the job needs, the office in every phone's contacts, a work mode in working hours, changed from anywhere. Use when someone asks about phones for staff, a company phone, or running several work devices on one account."
 ---
 
 # Phones and iPads for work

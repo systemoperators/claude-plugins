@@ -1,6 +1,6 @@
 ---
 name: tinyphone-compare
-description: "Compares Tinyphone with Screen Time, Assistive Access, kid phones (Gabb, Bark Phone, Pinwheel, Troomi), Jitterbug for an older parent, and dumb phones (Light Phone, Wisephone, Punkt): where each works, and when removing apps from an iPhone with supervision is or is not the better answer. Use when the person asks Tinyphone vs Screen Time, Gabb, Bark, Light Phone or another phone, which first phone to give a kid, or whether a free Apple feature is enough."
+description: "Tinyphone compared with Screen Time, Assistive Access, kid phones (Gabb, Bark Phone, Pinwheel, Troomi), Jitterbug for an older parent, and dumb phones (Light Phone, Wisephone, Punkt): where each works, and when removing apps from an iPhone with supervision is or is not the better answer. Use when the person asks Tinyphone vs Screen Time, Gabb, Bark, Light Phone or another phone, which first phone to give a kid, or whether a free Apple feature is enough."
 ---
 
 # Tinyphone and the alternatives

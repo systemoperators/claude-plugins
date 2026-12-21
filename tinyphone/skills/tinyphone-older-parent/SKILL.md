@@ -1,6 +1,6 @@
 ---
 name: tinyphone-older-parent
-description: "Set up an iPhone for a parent or grandparent who finds the iPhone hard, with Tinyphone: a few apps laid out plainly, no browser for scam links, nothing to install by accident, changed from far away. Use when someone asks about a simpler iPhone for an older parent, big tiles or larger text, or adding someone to a grandparent's phone."
+description: "An iPhone for a parent or grandparent who finds the iPhone hard, with Tinyphone: a few apps laid out plainly, no browser for scam links, nothing to install by accident, changed from far away. Use when someone asks about a simpler iPhone for an older parent, big tiles or larger text, or adding someone to a grandparent's phone."
 ---
 
 # An iPhone for a parent or grandparent

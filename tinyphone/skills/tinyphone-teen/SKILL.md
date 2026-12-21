@@ -1,6 +1,6 @@
 ---
 name: tinyphone-teen
-description: "Set up a teenager's iPhone with Tinyphone: more apps than a young child, the browser on approved websites, quiet nights, and a way to ask for an app or more time. Use when a parent asks about a teen's phone, giving a teen more apps as trust grows, or answering what the teen asked for."
+description: "A teenager's iPhone with Tinyphone: more apps than a young child, the browser on approved websites, quiet nights, and a way to ask for an app or more time. Use when a parent asks about a teen's phone, giving a teen more apps as trust grows, or answering what the teen asked for."
 ---
 
 # A teenager's iPhone

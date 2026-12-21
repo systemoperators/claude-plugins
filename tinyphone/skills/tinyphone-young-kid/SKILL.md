@@ -1,6 +1,6 @@
 ---
 name: tinyphone-young-kid
-description: "Set up and run a young child's first iPhone with Tinyphone: calls and texts to family, the camera, maps and school apps, with no browser and no App Store. Use when a parent asks how to give a young child an iPhone, which mode suits a child, how to add family the child can call, or what to do when the child asks for more time."
+description: "A young child's first iPhone with Tinyphone: calls and texts to family, the camera, maps and school apps, with no browser and no App Store. Use when a parent asks how to give a young child an iPhone, which mode suits a child, how to add family the child can call, or what to do when the child asks for more time."
 ---
 
 # A young child's first iPhone

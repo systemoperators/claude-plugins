@@ -1,6 +1,6 @@
 ---
 name: tinyphone-lost-phone
-description: "Find a lost or stolen iPhone that Tinyphone manages: lock it with a message, make it ring, see where it is, unlock it when found, or erase it. Use when a phone is lost, left somewhere, stolen, or needs to ring to be found in the house."
+description: "A lost or stolen iPhone that Tinyphone manages: locking it with a message, making it ring, seeing where it is, unlocking it when found, or erasing it. Use when a phone is lost, left somewhere, stolen, or needs to ring to be found in the house."
 ---
 
 # A lost phone

@@ -1,6 +1,6 @@
 ---
 name: tinyphone-onboarding
-description: "Starts a person on Tinyphone: what it does (an iPhone that keeps only the apps they pick, on their own phone or a kid's or a parent's), where to get the iPhone app, then connects and shows the family's phones, or starts setting one up when there are none. Use when the person first connects Tinyphone, asks what it can do or where to get it, or has no phones in it yet."
+description: "Tinyphone for someone new: an iPhone that keeps only the apps they pick, on their own phone or a kid's or a parent's; where to get the iPhone app, the family's phones, and setting one up when there are none. Use when the person first connects Tinyphone, asks what it can do or where to get it, or has no phones in it yet."
 ---
 
 # Tinyphone onboarding

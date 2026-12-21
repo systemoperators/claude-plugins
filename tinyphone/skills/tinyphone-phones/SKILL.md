@@ -1,6 +1,6 @@
 ---
 name: tinyphone-phones
-description: "See and change a family's iPhones with Tinyphone: their modes, modes of their own, what each mode allows (apps, websites, the App Store, notifications, links, and any of Apple's settings), schedules, requests, contacts, changes, the phone itself and the family. Use when the person asks what a phone has or what changed on it, wants a mode on for good or for a while, a mode of their own, an app or website allowed or taken away, a schedule made or changed, a request answered, a phone locked, restarted, turned off, updated or erased, a change undone, or someone invited to manage the phones."
+description: "A family's iPhones in Tinyphone: their modes and what each allows, schedules, requests, contacts, what changed, the phone itself and who manages it. Use when the person asks what a phone has or what changed on it, wants a mode on for good or for a while, an app or website allowed or taken away, a schedule or a request handled, a phone locked, restarted, updated or erased, a change undone, or someone invited to manage the phones."
 ---
 
 # Tinyphone phones

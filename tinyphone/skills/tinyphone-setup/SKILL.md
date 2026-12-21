@@ -1,11 +1,11 @@
 ---
 name: tinyphone-setup
-description: Walk a person through setting up an iPhone or iPad with Tinyphone for Mac, step by step, then changing it from anywhere. Use when someone wants to set up a phone or an iPad with Tinyphone, asks how setup works, or the family has no phones yet.
+description: Setting up an iPhone or iPad with Tinyphone for Mac, step by step, then changing it from anywhere. Use when someone wants to set up a phone or an iPad with Tinyphone, asks how setup works, or the family has no phones yet.
 ---
 
 # Setting up an iPhone or iPad with Tinyphone
 
-Use this when someone wants to set up a phone or an iPad with Tinyphone, asks how it works, or a tool answers that a family has no phones yet. Go one step at a time and wait for them to say it is done.
+Go one step at a time and wait for them to say it is done.
 
 ## what they need
 

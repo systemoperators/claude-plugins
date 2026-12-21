@@ -1,6 +1,6 @@
 ---
 name: tinyphone-own-mode
-description: "Make a mode of your own on a phone with Tinyphone, with its own name and just the apps, websites and Apple settings wanted: Exams, Weekend, Homework, Travel. Use when none of the ready-made modes fits, when the person wants a copy of a mode to change, or to rename or delete a mode."
+description: "A mode of your own on a phone with Tinyphone, with its own name and just the apps, websites and Apple settings wanted: Exams, Weekend, Homework, Travel. Use when none of the ready-made modes fits, when the person wants a copy of a mode to change, or to rename or delete a mode."
 ---
 
 # A mode of your own

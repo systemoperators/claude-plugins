@@ -1,6 +1,6 @@
 ---
 name: tinyphone-schedules
-description: "Make a phone change mode by itself at set hours with Tinyphone schedules: school hours, nights and bedtime, weekends, working hours. Use when someone wants a phone quieter at night, during school or work, or on weekends, or asks why a phone is in a mode nobody put it in."
+description: "Tinyphone schedules: a phone that changes mode by itself at set hours, for school, nights and bedtime, weekends or working hours. Use when someone wants a phone quieter at night, during school or work, or on weekends, or asks why a phone is in a mode nobody put it in."
 ---
 
 # Schedules: school hours, nights, weekends

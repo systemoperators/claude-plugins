@@ -1,6 +1,6 @@
 ---
 name: tinyphone-guided-access
-description: "Troubleshoots Guided Access on iPhone and iPad: why it will not start (outside an app, the Accessibility Shortcut, the iOS 26 \"Guided Access Unavailable\" reports), will not end, or lets go after a restart, and what holds instead: Single App Mode or a supervised phone. Use when Guided Access is not working, is stuck, ends on restart, or the person wants an iPhone or iPad locked to one app for a child, a kiosk or a music player."
+description: "Guided Access on iPhone and iPad when it fails: why it will not start (outside an app, the Accessibility Shortcut, the iOS 26 \"Guided Access Unavailable\" reports), will not end, or lets go after a restart, and what holds instead: Single App Mode or a supervised phone. Use when Guided Access is not working, is stuck, ends on restart, or the person wants an iPhone or iPad locked to one app for a child, a kiosk or a music player."
 ---
 
 # Guided Access not working

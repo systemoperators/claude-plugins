@@ -1,6 +1,6 @@
 ---
 name: tinyphone-one-app-device
-description: "Give an iPad or an old iPhone one job with Tinyphone: one app full screen with Kiosk (a till, a check-in screen, a photo frame, the shop's music), or a music player with iPod. Use when someone asks about kiosk mode, locking an iPad to one app, a shared iPad on a counter, or an old iPhone as a music player."
+description: "An iPad or an old iPhone with one job in Tinyphone: one app full screen with Kiosk (a till, a check-in screen, a photo frame, the shop's music), or a music player with iPod. Use when someone asks about kiosk mode, locking an iPad to one app, a shared iPad on a counter, or an old iPhone as a music player."
 ---
 
 # One app on an iPad or an old iPhone

@@ -1,6 +1,6 @@
 ---
 name: tinyphone-focus-phone
-description: "Turn your own iPhone, or an old one from a drawer, into a phone with fewer apps with Tinyphone: Essentials, Dumbphone or iPod, and another mode for a while when you need it. Use when someone wants a dumb phone, a focus phone, a quiet second phone, or fewer apps on their own iPhone."
+description: "Your own iPhone, or an old one from a drawer, as a phone with fewer apps through Tinyphone: Essentials, Dumbphone or iPod, and another mode for a while when you need it. Use when someone wants a dumb phone, a focus phone, a quiet second phone, or fewer apps on their own iPhone."
 ---
 
 # Your own phone with fewer apps
