@@ -1,6 +1,6 @@
 ---
 name: deepcalc-public-data
-description: "Answers from Deepcalc's public datasets with no sign-in: World Bank indicators, countries, currencies, US states, US sales tax, the US federal income tax brackets and EU VAT rates, each number with its source; compares a few countries over time and publishes the comparison as a page when asked. Use when the person asks for a country's or a US state's numbers, a currency, a sales tax, income tax or VAT rate, or to compare places over the years."
+description: "Deepcalc's public datasets, read with no sign-in: World Bank indicators, countries, currencies, US states, US sales tax, US federal income tax brackets and EU VAT rates, each number with its source; a few countries compared over time, published as a page when asked. Use when the person asks for a country's or a US state's numbers, a currency, a sales tax, income tax or VAT rate, or to compare places over the years."
 ---
 
 # Answer from Deepcalc's public data

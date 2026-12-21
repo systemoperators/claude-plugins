@@ -1,6 +1,6 @@
 ---
 name: deepcalc-pricing
-description: "Explains what Deepcalc costs: the Mac, iPhone and iPad apps are free with no purchase, and a Deepcalc account has plans (Free, Starter, Pro) that differ by how many workbooks it holds, rate limits and support; and what this connection answers when a plan's limit is reached. Use when the person asks whether Deepcalc is free, what a plan gives, how to upgrade, or why a new workbook was refused with a plan cap."
+description: "Deepcalc's prices: the Mac, iPhone and iPad apps free with no purchase, account plans (Free, Starter, Pro) that differ by how many workbooks they hold, rate limits and support, and the answer when a plan's limit is reached. Use when the person asks whether Deepcalc is free, what a plan gives, how to upgrade, or why a new workbook was refused with a plan cap."
 ---
 
 # Deepcalc: free and plans
@@ -19,7 +19,7 @@ Every plan has the full engine (hundreds of Excel-compatible functions), branche
 
 The pricing page (in deepcalc-onboarding's links) has each plan's numbers; the person changes plan at deepcalc.com/account after signing in.
 
-## When this connection reaches a limit
+## When a limit is reached
 
 A new workbook, or a day's work, past the plan's limit is refused with "plan cap exceeded", the metric, and how much of it was used. Tell the person plainly which limit it was; nothing they had is lost. They can delete workbooks they no longer need at deepcalc.com, or move to a larger plan on the pricing page. Limits on a day's work reset the next day.
 

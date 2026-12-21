@@ -1,11 +1,11 @@
 ---
 name: deepcalc-onboarding
-description: "Starts a person on Deepcalc: what the Mac, iPhone and iPad app and deepcalc.com do and where to get them, then the workbooks this connection can open, making or importing one when there are none, and how changes wait on a branch. Use when the person first asks about Deepcalc, a spreadsheet app for Excel and csv files, or their spreadsheets, or when no workbook is known yet."
+description: "Deepcalc for someone new: what the Mac, iPhone and iPad app and deepcalc.com do and where to get them, the workbooks Deepcalc's tools can open, making or importing one when there are none, and how changes wait on a branch. Use when the person first asks about Deepcalc, a spreadsheet app for Excel and csv files, or their spreadsheets, or when no workbook is known yet."
 ---
 
 # Start using Deepcalc
 
-Deepcalc is a spreadsheet for the Mac, iPhone and iPad, and on the web at deepcalc.com. It opens Excel (.xlsx) and csv files as they are, outlines their tables, checks their formulas and keeps every change. The apps work with no account: files stay on the device. Signed in, the spreadsheets moved to Deepcalc stay the same on the Mac, iPhone, iPad and deepcalc.com, and this connection can open them.
+Deepcalc is a spreadsheet for the Mac, iPhone and iPad, and on the web at deepcalc.com. It opens Excel (.xlsx) and csv files as they are, outlines their tables, checks their formulas and keeps every change. The apps work with no account: files stay on the device. Signed in, the spreadsheets moved to Deepcalc stay the same on the Mac, iPhone, iPad and deepcalc.com, and Deepcalc's tools can open them.
 
 ## The apps
 
@@ -17,11 +17,11 @@ Deepcalc is a spreadsheet for the Mac, iPhone and iPad, and on the web at deepca
 
 Give the person these links when they ask where to get an app or what it costs. Prices differ by App Store country and on the site, so never quote a number: send them to the Free and Pro page.
 
-## What this connection sees
+## What Deepcalc's tools see
 
-This connection opens the workbooks in the person's Deepcalc account, and the public datasets with no sign-in. A file that is only on their Mac or iPhone is not here until they move it to Deepcalc in the app (deepcalc-apps says how), or attach it here to import.
+They open the workbooks in the person's Deepcalc account, and the public datasets with no sign-in. A file that is only on their Mac or iPhone is not here until they move it to Deepcalc in the app (deepcalc-apps says how), or attach it here to import.
 
-On first use, call list_workbooks to see the workbooks this connection can open. Use the owner/name it returns (or the id) in every later call; never invent one.
+On first use, call list_workbooks to see the person's workbooks. Use the owner/name it returns (or the id) in every later call; never invent one.
 
 If there are none, offer to make one with create_workbook, or to open an xlsx or csv of theirs with import_workbook. If you can pass the attached file, pass it as file; otherwise ask for a link and pass file_url. Do not make a workbook merely because the list is empty.
 

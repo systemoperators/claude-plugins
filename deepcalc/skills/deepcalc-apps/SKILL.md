@@ -1,6 +1,6 @@
 ---
 name: deepcalc-apps
-description: "Explains which Deepcalc app does what: the Mac app for xlsx and csv files with Quick Look in Finder, the iPhone and iPad app with its formula key row and iPhone Duo, and deepcalc.com in the browser; working with no account, and signing in so the same spreadsheets are on every device. Use when the person asks for a spreadsheet app for Mac or iPhone, how to open or edit Excel or csv files, an alternative to Excel or Numbers, or how to get a file into Deepcalc."
+description: "Deepcalc's apps and which does what: the Mac app for xlsx and csv files with Quick Look in Finder, the iPhone and iPad app with its formula key row, and deepcalc.com in the browser; working with no account, and signing in to have the same spreadsheets on every device. Use when the person asks for a spreadsheet app for Mac or iPhone, how to open or edit Excel or csv files, an alternative to Excel or Numbers, or how to get a file into Deepcalc."
 ---
 
 # Which Deepcalc app does what
@@ -32,6 +32,6 @@ deepcalc.com opens the same workbooks in the browser, with Check and Changes bes
 
 - With no account, files stay on the device. Signing in is optional: Sign in with Apple or Continue with Google (on the Mac, Deepcalc ▸ Sign In…; on iPhone and iPad, the person button at the top left).
 - Signed in, a spreadsheet moved to Deepcalc stays the same on the Mac, iPhone, iPad and deepcalc.com. On iPhone and iPad: touch and hold a file under On My iPhone, then Move to Deepcalc; its row then says Synced.
-- Only moved spreadsheets reach this connection. A file attached in the chat can be imported instead (deepcalc-workbooks).
+- Only moved spreadsheets reach Deepcalc's tools. A file attached in the chat can be imported instead (deepcalc-workbooks).
 
 Where to get each app and what is free: deepcalc-onboarding's links and deepcalc-pricing.

@@ -1,6 +1,6 @@
 ---
 name: deepcalc-formulas
-description: "Explains spreadsheet formula errors (#DIV/0!, #N/A, #NAME?, #NULL!, #NUM!, #REF!, #VALUE!, #SPILL!, #CALC!) and how to fix each, the ideas behind formulas (absolute and relative references, A1 notation, spill ranges, array formulas, circular references, volatile functions, recalculation), Deepcalc's Excel-compatible function reference, and the grid's limits. Use when the person asks why a formula shows an error, how a function works, what $ does in a reference, or how many rows a sheet can hold."
+description: "Spreadsheet formulas from Deepcalc's docs: what each error value means (#DIV/0!, #N/A, #REF!, #VALUE!, #SPILL! and the rest) and how to fix it, the ideas behind formulas like $ references and spill ranges, the Excel-compatible function reference, and the grid's limits. Use when the person asks why a formula shows an error, how a function works, what $ does in a reference, or how many rows a sheet can hold."
 ---
 
 # Formula help from Deepcalc's docs

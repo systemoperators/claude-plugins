@@ -1,6 +1,6 @@
 ---
 name: deepcalc-workbooks
-description: Reads, checks and changes Deepcalc workbooks, tries numbers without writing, shows what a branch changes, keeps or deletes it, and publishes a workbook when asked. Use when the person asks what a spreadsheet says or assumes, whether it is right, what if a number changed, or asks to make, import, change or share a workbook.
+description: "Deepcalc workbooks: reading, checking and changing them, trying numbers without writing, what a branch changes, keeping or deleting it, and publishing a workbook when asked. Use when the person asks what a spreadsheet says or assumes, whether it is right, what if a number changed, or asks to make, import, change or share a workbook."
 ---
 
 # Work with Deepcalc workbooks
