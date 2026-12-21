@@ -1,6 +1,6 @@
 ---
 name: superclock-calls
-description: "Phone the person, or someone they care for, for an alarm with Superclock: wake-up calls, medication calls, daily check-in calls to a parent, leave-now calls and rescue calls, to any iPhone, Android or landline. Use when the person asks to be called, a wake-up call, a call if they sleep through an alarm, a call to take a pill, a call to check on a parent, a call when it is time to leave, or a call in a few minutes."
+description: "Superclock phone calls for an alarm, to the person or someone they care for: wake-up, medication, check-in, leave-now and rescue calls, to any iPhone, Android or landline. Use when the person asks to be called, a wake-up call, a call if they sleep through an alarm, a call to take a pill, a call to check on a parent, a call when it is time to leave, or a call in a few minutes."
 ---
 
 # Superclock calls

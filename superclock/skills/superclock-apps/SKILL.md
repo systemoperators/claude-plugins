@@ -1,6 +1,6 @@
 ---
 name: superclock-apps
-description: "Explains which Superclock app does what: the iPhone app that plans and rings every alarm, Superclock for Mac, alarms on Apple Watch, superclock.app in the browser and timer links that need no app, and what this connection reaches. Use when the person asks whether Superclock works on Mac or Apple Watch, in a browser, where their alarms live, whether they need an account, or which device rings."
+description: "Superclock's apps and what each does: the iPhone app that plans and rings every alarm, the Mac app, Apple Watch, and superclock.app in the browser with timer links that need no app. Use when the person asks whether Superclock works on Mac or Apple Watch, in a browser, where their alarms live, whether they need an account, or which device rings."
 ---
 
 # Which Superclock app does what
@@ -22,7 +22,7 @@ An alarm can ring on the wrist only, with taps and no sound, so nobody beside th
 - Signed in, superclock.app shows today, their alarms with an on and off switch, timers they can start, their people and every change.
 - A superclock.app/timer link opens a timer with no app installed, and it rings like an alarm, even on silent.
 
-## Through this connection
+## From an assistant
 
 Alarms, reminders and limits go to the iPhone; a timer rings on the iPhone or the Mac. Every change says who made it, and a notification with Undo tells the person when an assistant changed an alarm. Phone calls for an alarm reach any phone (superclock-calls).
 

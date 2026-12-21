@@ -1,6 +1,6 @@
 ---
 name: superclock-onboarding
-description: "Starts a person on Superclock: what the iPhone and Mac apps do, where to get them, the first things to ask, then connecting and checking an iPhone (or, for timers, a Mac) is signed in. Use when the person first asks about Superclock, an alarm clock app that rings through silent, what it can do, or a tool answers that no iPhone or Mac is signed in."
+description: "Superclock for someone new: what the iPhone and Mac apps do, where to get them, the first things to ask, and checking an iPhone (or, for timers, a Mac) is signed in. Use when the person first asks about Superclock, an alarm clock app that rings through silent, what it can do, or a tool answers that no iPhone or Mac is signed in."
 ---
 
 # Start using Superclock

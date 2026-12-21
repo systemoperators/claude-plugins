@@ -1,6 +1,6 @@
 ---
 name: superclock-widgets-siri
-description: "Explains Superclock's widgets, Live Activity, Control Center button, Siri and Shortcuts: the next alarm on the Home Screen and Lock Screen, recent timers one tap away, people's time, app limits, Pause and Stop on the Lock Screen, and asking Siri to set, move, snooze or stop an alarm or run a timer. Use when the person asks about a Superclock widget, the Lock Screen or Dynamic Island, Control Center, Siri, Shortcuts, or a floating timer."
+description: "Superclock's widgets, Live Activity, Control Center button, Siri and Shortcuts: the next alarm on the Home Screen and Lock Screen, recent timers one tap away, and asking Siri to set, move, snooze or stop an alarm. Use when the person asks about a Superclock widget, the Lock Screen or Dynamic Island, Control Center, Siri, Shortcuts, or a floating timer."
 ---
 
 # Superclock widgets, Siri and Shortcuts
@@ -26,4 +26,4 @@ The Home Screen and Lock Screen widgets come with Superclock Pro; someone who pl
 - Ask Siri to set, move, snooze or stop an alarm, start, pause or cancel a timer, or run a stopwatch with laps.
 - Timers typed in words: "pasta 10 min", "1h 30" or "5pm".
 
-Widgets and Siri live on the iPhone; this connection sets the same alarms and timers they show.
+Widgets and Siri live on the iPhone; Superclock's tools set the same alarms and timers they show.

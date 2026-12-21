@@ -1,6 +1,6 @@
 ---
 name: superclock-limits
-description: "Set, change and remove limits on time in apps with Superclock: minutes a day or a week, then an alarm, a block, or both. Use when the person asks to limit their time in apps (social media, games, video), to be told when their time is up, to block apps after a while, or to change or remove a limit."
+description: "Superclock limits on time in apps: minutes a day or a week, then an alarm, a block, or both. Use when the person asks to limit their time in apps (social media, games, video), to be told when their time is up, to block apps after a while, or to change or remove a limit."
 ---
 
 # Superclock limits

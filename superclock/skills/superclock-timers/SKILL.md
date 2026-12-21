@@ -1,6 +1,6 @@
 ---
 name: superclock-timers
-description: Start, stop and resume timers with Superclock, ringing on the person's iPhone or Mac, naps and power naps included. Use when the person asks for a timer, a countdown, "in 20 minutes", a nap or power nap, a cooking, laundry or focus timer, which timers are running, or to stop or resume one.
+description: "Superclock timers that ring on the person's iPhone or Mac: start, stop and resume them, naps and power naps included. Use when the person asks for a timer, a countdown, \"in 20 minutes\", a nap or power nap, a cooking, laundry or focus timer, which timers are running, or to stop or resume one."
 ---
 
 # Superclock timers

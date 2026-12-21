@@ -1,6 +1,6 @@
 ---
 name: superclock-mac
-description: "Explains Superclock for Mac: an alarm takes the screen on every display with sound even when the Mac is muted, the iPhone waits and rings only if it is not stopped, alarms before meetings with Join, a floating timer above a full-screen presentation, the menu bar, and keys to stop and snooze. Use when the person asks for an alarm or timer on their Mac, a Mac alarm clock, a timer over a presentation or Keynote, or how the Mac and iPhone share alarms."
+description: "Superclock for Mac: an alarm takes the screen with sound even when the Mac is muted while the iPhone waits, alarms before meetings, a floating timer above a full-screen presentation, and the menu bar. Use when the person asks for an alarm or timer on their Mac, a Mac alarm clock, a timer over a presentation or Keynote, or how the Mac and iPhone share alarms."
 ---
 
 # Superclock for Mac
@@ -23,6 +23,6 @@ Superclock for Mac puts the alarms from the person's iPhone on their Mac, and ri
 - Timers: a floating timer stays above every app, even a full-screen presentation. Type "pasta 10 min" or pick a length. A timer started on the iPhone rings on the Mac while they are at it, and a timer rings on one device, never both.
 - The menu bar shows the time left on a timer, the next alarm, Start a Timer and New Alarm.
 
-## Through this connection
+## From an assistant
 
 start_timer rings on the Mac when they are using it at the end, otherwise on the iPhone. Alarms set here reach the Mac through the same account.

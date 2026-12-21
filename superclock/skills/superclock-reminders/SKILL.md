@@ -1,6 +1,6 @@
 ---
 name: superclock-reminders
-description: Set reminders that ring on the person's iPhone until they stop them, with Superclock, and a phone call for one if they want. Use when the person asks to be reminded to do something at a time (take the bins out, call the bank, water the plants), a reminder that keeps ringing until it is done, or a reminder that phones them.
+description: Superclock reminders that ring on the person's iPhone until they stop them, with a phone call for one if they want. Use when the person asks to be reminded to do something at a time (take the bins out, call the bank, water the plants), a reminder that keeps ringing until it is done, or a reminder that phones them.
 ---
 
 # Superclock reminders

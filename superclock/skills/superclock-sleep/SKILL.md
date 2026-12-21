@@ -1,6 +1,6 @@
 ---
 name: superclock-sleep
-description: "Explains Superclock for sleep: alarms that ring again until they are up and get louder, a silent alarm on Apple Watch that wakes nobody else, the Bedside clock for the nightstand and StandBy, a nap timer with a 20-minute power nap, and the sleep calculator in 90-minute cycles. Use when the person asks how to wake up on time, a heavy sleeper or snooze-proof alarm, an alarm that does not wake a partner, a nightstand clock, a nap or power nap, or when to go to bed."
+description: "Superclock for sleep: alarms that ring again until they are up and get louder, a silent alarm on Apple Watch that wakes nobody else, the Bedside clock for the nightstand, naps, and the sleep calculator. Use when the person asks how to wake up on time, a heavy sleeper or snooze-proof alarm, an alarm that does not wake a partner, a nightstand clock, a nap or power nap, or when to go to bed."
 ---
 
 # Superclock for sleep and waking up
@@ -22,7 +22,7 @@ description: "Explains Superclock for sleep: alarms that ring again until they a
 - A nap is a timer. superclock.app/nap-timer runs one in the browser with no app: 20 minutes for a power nap, 90 for a whole sleep cycle.
 - superclock.app/sleep-calculator says when to wake for a bedtime, or when to go to bed for a wake time, counted with 15 minutes to fall asleep and 90 minutes a sleep cycle.
 
-## Through this connection
+## From an assistant
 
 - An alarm that rings until they are up: one alarm with againEveryMinutes and times (superclock-alarms), never a row of alarms.
 - A nap: start_timer named Nap, 20 minutes unless they say (superclock-timers).

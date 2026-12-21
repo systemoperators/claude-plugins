@@ -1,6 +1,6 @@
 ---
 name: superclock-alarms
-description: Set, change and remove real alarms on the person's iPhone with Superclock, see and undo changes, and send feedback. Use when the person asks for an alarm or to be woken at a time, backups a few minutes apart, alerts for the stops on a train, subway or bus ride, a day in blocks, what changed on their alarms, or to undo a change.
+description: "Superclock alarms on the person's iPhone: set, change and remove them, see and undo changes, and send feedback. Use when the person asks for an alarm or to be woken at a time, backups a few minutes apart, alerts for the stops on a train, subway or bus ride, a day in blocks, what changed on their alarms, or to undo a change."
 ---
 
 # Superclock alarms
