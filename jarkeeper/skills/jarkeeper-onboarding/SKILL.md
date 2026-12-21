@@ -41,4 +41,4 @@ To switch, they connect jarkeeper again and choose the other. No tool asks first
 - "Which reviews are waiting for a reply?"
 - Before connecting: "Check my App Store listing", "Where do I rank for markdown editor in Germany?"
 
-Follow jarkeeper-apps for the work itself and jarkeeper-weekly-review for a weekly review. jarkeeper-change-result, jarkeeper-keywords, jarkeeper-release and jarkeeper-localization walk the usual App Store jobs.
+Follow jarkeeper-apps for the work itself and jarkeeper-weekly-review for a weekly review. jarkeeper-change-result, jarkeeper-keywords, jarkeeper-release, jarkeeper-localization, jarkeeper-aso-audit, jarkeeper-screenshots, jarkeeper-review-replies, jarkeeper-pricing, jarkeeper-search-ads, jarkeeper-new-app and jarkeeper-submission-check walk the usual App Store jobs.

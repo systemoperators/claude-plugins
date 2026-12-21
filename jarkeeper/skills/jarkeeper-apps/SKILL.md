@@ -5,7 +5,7 @@ description: "The person's App Store apps in jarkeeper: downloads, sales, countr
 
 # Use jarkeeper
 
-jarkeeper's tools read every App Store account in the person's jarkeeper; no tool takes an account. An app is named the way people say it ("Superblur", "exporter", a typo is fine); list_apps finds one, and a name that matches several apps is said with their full names. Any app on the App Store, theirs before they connect or a competitor's, is read from what the store shows anyone: find_store_apps finds apps by a developer's or an app's name, get_store_listing reads one listing and sets it against the App Store's limits, search_store says where an app stands for a search today.
+jarkeeper's tools read every App Store account in the person's jarkeeper; no tool takes an account. An app is named the way people say it ("Superblur", "exporter", a typo is fine); list_apps finds one, and a name that matches several apps is said with their full names. Any app on the App Store, theirs before they connect or a competitor's, is read from what the store shows anyone. find_store_apps finds apps by a developer's or an app's name. get_store_listing reads one listing and sets it against the App Store's limits. search_store says where an app stands for a search today.
 
 - How one app is doing: get_app_summary. Several apps, other days, or a split by country, source, device, version, in-app purchase or week: get_app_numbers.
 - What needs them: list_todo. Each item says why and links where to act.
