@@ -1,6 +1,6 @@
 ---
 name: tinydot-onboarding
-description: "Starts a person on tinydot: what it is (a folder that is a website, on Mac, iPhone, iPad and the web), where to get the apps, what to try first, then the sites this connection sees and what goes live when. Use when the person first connects tinydot, asks what it can do, wants to publish a website or blog from a folder of markdown files, or has no site yet."
+description: "tinydot for someone new: a folder that is a website, on Mac, iPhone, iPad and the web; where to get the apps, what to try first, the person's sites and what goes live when. Use when the person first connects tinydot, asks what it can do, wants to publish a website or blog from a folder of markdown files, or has no site yet."
 ---
 
 # Start using tinydot
@@ -31,7 +31,7 @@ Give the person these links when they ask where to get an app or what it costs. 
 - What in the folder is never published, and drafts (tinydot-not-published).
 - Their own domain (tinydot-domain) and private sites (tinydot-private), both tinydot Pro (tinydot-pro).
 
-## This connection
+## tinydot's tools
 
 On first use, call list_sites to see the person's sites. Never assume a site that is not listed; name a site by its address name (blog for blog.tinydot.com) or its id.
 

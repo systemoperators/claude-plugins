@@ -1,6 +1,6 @@
 ---
 name: tinydot-sites
-description: Use when the person works on their tinydot sites and the tinydot folder is not on this computer (Claude on the web or a phone, Cowork). Makes and changes sites through the tinydot connector at mcp.tinydot.com.
+description: "tinydot sites through the tinydot connector at mcp.tinydot.com: making and changing sites, pages and domains. Use when the person works on their tinydot sites and the tinydot folder is not on this computer (Claude on the web or a phone, Cowork)."
 user-invocable: false
 allowed-tools: Read, Glob, Grep, LS
 ---

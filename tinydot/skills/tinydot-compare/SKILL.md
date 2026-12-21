@@ -1,6 +1,6 @@
 ---
 name: tinydot-compare
-description: "Compares tinydot with Blot, GitBook and Pika from tinydot's own comparison pages: where each fits better, folder sync in Finder and Files, editing in any app, private sites, version history, and importing from an address. Use when the person asks for a Blot, GitBook or Pika alternative, how tinydot differs from them, or which to pick for a blog or docs site."
+description: "tinydot compared with Blot, GitBook and Pika, from tinydot's own comparison pages: where each fits better, folder sync in Finder and Files, editing in any app, private sites, version history, and importing from an address. Use when the person asks for a Blot, GitBook or Pika alternative, how tinydot differs from them, or which to pick for a blog or docs site."
 ---
 
 # tinydot compared with Blot, GitBook and Pika

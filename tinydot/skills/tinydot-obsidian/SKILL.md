@@ -1,6 +1,6 @@
 ---
 name: tinydot-obsidian
-description: "Explains publishing an Obsidian vault with tinydot: open the tinydot folder as the vault and every saved note is a page, with wikilinks, backlinks, properties, attachments and embeds carried over, drafts kept private, and .obsidian and .trash never published. Use when the person asks how to publish Obsidian notes as a website, an Obsidian Publish alternative, or a digital garden from a markdown vault."
+description: "An Obsidian vault published with tinydot: the tinydot folder opened as the vault, every saved note a page, wikilinks, backlinks, properties and embeds carried over, drafts kept private, and .obsidian and .trash never published. Use when the person asks how to publish Obsidian notes as a website, an Obsidian Publish alternative, or a digital garden from a markdown vault."
 ---
 
 # Publish an Obsidian vault with tinydot

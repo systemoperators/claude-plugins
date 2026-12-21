@@ -1,6 +1,6 @@
 ---
 name: tinydot-import
-description: "Explains importing an existing blog or docs site into tinydot from its address: pages become markdown files in the site's folder with images and paths kept; and making a docs site from a folder of markdown. Use when the person asks to move or migrate a blog to tinydot, import a website, leave WordPress, Substack or another platform, or make a documentation site from markdown files."
+description: "A blog or docs site imported into tinydot from its address: pages become markdown files in the site's folder with images and paths kept; and a docs site made from a folder of markdown. Use when the person asks to move or migrate a blog to tinydot, import a website, leave WordPress, Substack or another platform, or make a documentation site from markdown files."
 ---
 
 # Import a blog, or make a docs site
