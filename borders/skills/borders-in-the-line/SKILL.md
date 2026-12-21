@@ -1,6 +1,6 @@
 ---
 name: borders-in-the-line
-description: "Explains the Borders iPhone app while waiting at a border: I'm in the line counts the person's own minutes on the Lock Screen, the Dynamic Island and Apple Watch, Through posts their wait for the next driver, and the phone can measure the wait by itself. Use when the person asks how to track their wait in the line, about the Live Activity, the Apple Watch, posting their wait, or how waits are measured where there is no official number."
+description: "The Borders iPhone app while waiting at a border: I'm in the line counts the person's own minutes on the Lock Screen, the Dynamic Island and Apple Watch, Through posts their wait for the next driver, and the phone can measure the wait by itself. Use when the person asks how to track their wait in the line, about the Live Activity, the Apple Watch, posting their wait, or how waits are measured where there is no official number."
 ---
 
 # In the line with Borders
@@ -16,6 +16,6 @@ All of this is in the Borders iPhone app, and all of it is free.
 
 Some crossings have no official feed. There the wait is measured by the phones of drivers in the line: they tap I'm in the line when they join and Through when they pass, and the next driver sees it. Such a wait says how many phones measured it and when.
 
-## In this connection
+## In this chat
 
-This connection reads waits; it cannot start a line or post one. When an answer's wait was measured by phones, say so, as the answer gives it.
+Borders' tools read waits; they cannot start a line or post one. When an answer's wait was measured by phones, say so, as the answer gives it.

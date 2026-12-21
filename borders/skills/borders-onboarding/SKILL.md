@@ -1,6 +1,6 @@
 ---
 name: borders-onboarding
-description: "Starts a person on Borders: what the iPhone app and borders.me show, where to get the app, which borders and airports it covers, where the numbers come from, and the first three things to ask. Use when the person asks what Borders or borders.me is, for a border wait times app, or how to start with border and airport waits."
+description: "Borders for someone new: what the iPhone app and borders.me show, where to get the app, which borders and airports it covers, where the numbers come from, and the first things to ask. Use when the person asks what Borders or borders.me is, for a border wait times app, or how to start with border and airport waits."
 ---
 
 # Borders: getting started
@@ -23,7 +23,7 @@ Give the person these links when they ask where to get an app or what it costs. 
 - Sources: U.S. Customs and Border Protection, Poland's Border Guard, the State Border Guard Service of Ukraine, Canada Border Services Agency, Hong Kong's Immigration Department.
 - Airports: passport control on arrival in the United States, security in Canada and Sweden (borders-airports).
 
-The app has the same numbers as borders.me, plus the line on the Lock Screen and the Watch (borders-in-the-line), alerts (borders-alerts) and Pro (borders-pro). Everything this connection answers is free.
+The app has the same numbers as borders.me, plus the line on the Lock Screen and the Watch (borders-in-the-line), alerts (borders-alerts) and Pro (borders-pro). Everything Borders' tools answer is free.
 
 ## First things to ask
 

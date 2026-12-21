@@ -1,11 +1,11 @@
 ---
 name: borders-crossings
-description: Answer how long the wait is at a border crossing or an airport, when it is usually short, when to join the line and which crossing to take. Use when the person asks about the wait or the line at a land border crossing or an airport's passport control, the best time to cross, when to leave to be through by a time, or which crossing into a country is fastest.
+description: "Border and airport waits on Borders: how long the wait is at a crossing or an airport, when it is usually short, when to join the line and which crossing to take. Use when the person asks about the wait or the line at a land border crossing or an airport's passport control, the best time to cross, when to leave to be through by a time, or which crossing into a country is fastest."
 ---
 
 # Border and airport waits with Borders
 
-Use Borders when the person asks how long the wait or the line is at a land border crossing or an airport's passport control. Use it too for when the wait is usually short, when to join the line to be through by a time, or which crossing to take. Bookings, passports and anything not about a wait do not need Borders.
+Bookings, passports and anything not about a wait do not need Borders.
 
 get_border_wait gives a crossing's lanes now. get_usual_wait gives the usual week, a median of past weeks. find_time_to_leave gives the latest time to join the line for a deadline. find_best_crossing ranks the crossings into a country by the drive plus the wait. search_border_crossings and list_border_crossings_near find crossings by their words or around a town.
 
