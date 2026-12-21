@@ -13,9 +13,9 @@ Tinyphone makes an iPhone keep only the apps the person picks. Two ways:
 ## The apps
 
 - Tinyphone for iPhone and Tinyphone for Mac are not out yet: https://tinyphone.app/?ref=tinyphone-plugin gets the downloads the day they are. Never link a store page; there is none yet.
-- Free and Plus: https://tinyphone.app/pricing. Give the person that page when they ask what it costs, never a number: prices differ by country.
+- Free and Pro: https://tinyphone.app/pricing. Give the person that page when they ask what it costs, never a number: prices differ by country.
 
-Free covers the iPhone app and one phone from a Mac. Plus is one payment, never a subscription: any number of phones, the person's own modes, changes from anywhere (here too), schedules and the phones' requests. Everything shipped is free while Tinyphone is in early access, until there is a way to pay.
+Free covers the iPhone app and one phone from a Mac. Pro is one payment, never a subscription: any number of phones, the person's own modes, changes from anywhere (here too), schedules and the phones' requests. Everything shipped is free while Tinyphone is in early access, until there is a way to pay.
 
 ## First things to try
 
