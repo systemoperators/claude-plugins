@@ -32,12 +32,14 @@ When they ask what it can do, say it in a line each:
 
 Every font and icon is free for any project, commercial too.
 
-Say plainly what these tools cannot do: install fonts, name the font in a picture, or find paid fonts. Asked for a paid font by name, search_fonts answers which free fonts to use instead. Installing is the app's job (onlyfonts-install).
+When they show a picture of letters they like, describe what you see in words (kind, weight, width, contrast, mood) and search with that: the answers look like it, and are never named as the font in the picture.
+
+Say plainly what these tools cannot do: install fonts, name the font in a picture, or sell paid fonts. Asked for a paid font by name or for one like it, search_fonts answers which free fonts to use instead, and where the font's maker sells it when that is known. When they gave the words the font is for, pass them as sample: a chat that shows cards draws each font in them. Installing is the app's job (onlyfonts-install).
 
 ## First things to try
 
 - "Find me a warm serif for a bakery menu"
-- "Which weights does Lora have, and what pairs with it?"
-- "Give me the CSS to use Lora and Inter on my website"
+- "Which weights does Fraunces have, and what pairs with it?"
+- "Give me the CSS to use Fraunces and Inter on my website"
 
 Follow onlyfonts-fonts for the work itself. onlyfonts-install, onlyfonts-google-fonts, onlyfonts-licenses and onlyfonts-pro answer questions about the app and the site.
