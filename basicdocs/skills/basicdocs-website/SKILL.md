@@ -1,6 +1,6 @@
 ---
 name: basicdocs-website
-description: "basicdocs.app in the browser, with no assistant and no account: official forms found, filled on their page and downloaded, any PDF form filled or signed, invoice, résumé and cover letter templates, digital nomad visas compared, and the Moving to Berlin checklist. Use when the person asks to fill a PDF form online, sign a PDF without uploading it, find an invoice or résumé template, or wants to do it themselves on the site."
+description: "basicdocs.app in the browser, with no assistant and no account: official forms found, filled on their page and downloaded, any PDF form filled or signed, invoice, receipt, estimate, résumé and cover letter templates, digital nomad visas compared, and the Moving to Berlin checklist. Use when the person asks to fill a PDF form online, sign a PDF without uploading it, find an invoice or résumé template, or wants to do it themselves on the site."
 ---
 
 # basicdocs.app in the browser
@@ -21,7 +21,7 @@ Everything on basicdocs.app works with no account. The forms the person fills an
 
 ## Templates
 
-basicdocs.app/templates: invoices, résumés and cover letters. The person types their details beside the document and downloads it as a PDF.
+basicdocs.app/templates: invoices, receipts, estimates, résumés and cover letters. The person types their details beside the document and downloads it as a PDF.
 
 ## Visas and moving
 
