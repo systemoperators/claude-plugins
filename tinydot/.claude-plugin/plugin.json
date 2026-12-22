@@ -1,8 +1,8 @@
 {
   "name": "tinydot",
   "displayName": "Tinydot",
-  "version": "2.4.3",
-  "description": "Make a website with Claude: write its pages, add images and files, and change its menus, colors and fonts, at name.tinydot.com or your own domain. A new page stays a draft until you say so. Claude asks you before it publishes or takes down a page, deletes anything or moves a site; a change to the look or settings shows at once and can be undone. Sites at name.tinydot.com are free; your own domain and private sites need tinydot Pro.",
+  "version": "2.4.4",
+  "description": "Make a website with Claude: write its pages, add images and files, and change its menus, colors and fonts, at name.tinydot.com or your own domain. A new page stays a draft until you say so. Claude asks you before it publishes, changes a live page, takes a page down or deletes anything. Sites at name.tinydot.com are free; your own domain and private sites need tinydot Pro.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"
