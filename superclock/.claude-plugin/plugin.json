@@ -1,7 +1,7 @@
 {
   "name": "superclock",
   "displayName": "Superclock",
-  "version": "1.10.2",
+  "version": "1.11.0",
   "description": "Ask Claude to set alarms and timers on your iPhone, limit your time in apps, or have Superclock phone you to wake you up.\n\nTry asking:\n• What alarms do I have tomorrow?\n• Can you wake me at 6:45 on weekdays?\n• Can you call me if I sleep through my 7:00 alarm?\n\nClaude can also move, pause or remove an alarm, and every change has Undo. It asks you before it removes, stops or undoes anything.\n\nAlarms, timers, limits and your first three calls are free. More calls, calls to someone else and alarm colors need Superclock Pro, a single payment.\n\nYou need the free Superclock app on your iPhone. Install it, then sign in with Apple in Settings, Account, using the same Apple ID as here. Calls reach US numbers for now.",
   "author": {
     "name": "system operator",

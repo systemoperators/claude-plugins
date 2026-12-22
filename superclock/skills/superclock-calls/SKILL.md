@@ -13,6 +13,7 @@ Superclock can phone any number for an alarm: an iPhone, an Android or a landlin
 - Rescue Call: "call me in 5 minutes", once, with start_call
 
 How:
+- no iPhone signed in: a call still works, with no app. Ask what city they are in and give zone (America/New_York) with the call, or it cannot be timed
 - a number is added once: add_phone calls it with a code, read in its language, and verify_phone takes the code. For someone else's number, give a name like Mom; that person tells them the code. list_phones gives each number's id
 - then an alarm calls with add_alarm or change_alarm: callAfterMinutes 0 calls at the alarm time, 5 only if it is not stopped 5 minutes after it rings, null takes the call off. callPhone is the number's id (leave it out for their own), callBackupPhone is called when nobody answers, callPurpose picks the words and keys (wake, medication, checkin, reminder, leave)
 - callOnly true makes the call the alarm itself: nothing rings on their devices. For a parent with no app
