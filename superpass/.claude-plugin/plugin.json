@@ -1,8 +1,8 @@
 {
   "name": "superpass",
   "displayName": "Superpass",
-  "version": "1.2.2",
-  "description": "Ask Claude where the chip is in your passport or ID card, and how to hold your iPhone to read it, for 120 countries.\n\nTry asking:\n• Where is the chip in a German passport?\n• Why won't my iPhone read my Japanese passport?\n• Does the Dutch ID card have a chip my iPhone can read?\n\nClaude only answers from Superpass's research, with its source and how sure it is. It never reads your passport, and nothing about you is asked for or kept.\n\nEverything here is free, with no account.\n\nYou need nothing to start: ask about your country. To read the chip itself, get the free Superpass app on an iPhone with iOS 27.",
+  "version": "1.2.3",
+  "description": "Ask Claude where the chip is in your passport or ID card, and how to hold your iPhone to read it, for 120 countries.\n\nTry asking:\n• Where is the chip in a German passport?\n• Why won't my iPhone read my Japanese passport?\n• Does the Dutch ID card have a chip my iPhone can read?\n\nClaude answers from Superpass's research, with its source and how sure it is. It never reads your passport. Nothing about you is asked for or kept, apart from a note you ask it to send to the people who make Superpass.\n\nEverything here is free, with no account.\n\nYou need nothing to start: ask about your country. To read the chip itself, get the free Superpass app on an iPhone with iOS 27.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"

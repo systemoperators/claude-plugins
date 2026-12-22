@@ -7,7 +7,7 @@ Try asking:
 • Why won't my iPhone read my Japanese passport?
 • Does the Dutch ID card have a chip my iPhone can read?
 
-Claude only answers from Superpass's research, with its source and how sure it is. It never reads your passport, and nothing about you is asked for or kept.
+Claude answers from Superpass's research, with its source and how sure it is. It never reads your passport. Nothing about you is asked for or kept, apart from a note you ask it to send to the people who make Superpass.
 
 Everything here is free, with no account.
 

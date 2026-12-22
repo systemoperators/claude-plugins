@@ -7,7 +7,7 @@ Try asking:
 • When is the wait shortest at San Ysidro on Saturday?
 • Which crossing into Ukraine is fastest from Rzeszów right now?
 
-Claude only reads the waits, from the border agencies' own numbers and drivers' phones. Every number says who made it and when.
+Claude reads the waits from the border agencies' own numbers and drivers' phones, and every number says who made it and when. The one thing it sends is a note you write to the people who make Borders.
 
 Everything here is free, with no account.
 

@@ -7,7 +7,7 @@ Try asking:
 • Can you save a summary of this chat in my notes folder?
 • Where is the invoice from September?
 
-Claude can also put back an old version, make a share link, publish a website or sell a file. It asks you before anything reaches other people, and it never deletes a file.
+Claude can also put back an old version, publish a page, make a share link, publish a website or sell a file. A page is online once published. It asks before it shares, publishes a website, sells or takes anything down, and never deletes a file.
 
 Folder is free to start. Folder Pro, a subscription, adds more space and your own domain.
 

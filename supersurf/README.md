@@ -7,7 +7,7 @@ Try asking:
 • How is the surf at Ericeira this week?
 • When is low tide at Supertubos tomorrow?
 
-Claude only reads the forecasts. Each answer says which forecast model it comes from and when it was made.
+Claude reads the forecasts, and each answer says which forecast model it comes from and when it was made. The one thing it sends is a note you write to the people who make Supersurf.
 
 Everything here is free, with no account.
 

@@ -1,8 +1,8 @@
 {
   "name": "basicmusic",
   "displayName": "Basic Music",
-  "version": "1.2.2",
-  "description": "Ask Claude how to play any chord on guitar, ukulele, bass, mandolin, banjo or piano, find the easiest way through a song, tune your instrument and keep time.\n\nTry asking:\n• How do I play Am, F, C and G on ukulele?\n• What capo makes Bb, F, Gm and Eb easy on guitar?\n• How do I tune a ukulele?\n\nTap a chord to hear it, or start a strum or a metronome. Claude only answers here: it saves nothing and changes nothing.\n\nEverything here is free. Basic Music Pro, a single payment in the app, adds the practice path and the whole band in Beats.\n\nYou need nothing to start: no account, no app. For a tuner that hears your strings, get the free Basic Music app for iPhone, iPad or Mac.",
+  "version": "1.2.3",
+  "description": "Ask Claude how to play any chord on guitar, ukulele, bass, mandolin, banjo or piano, find the easiest way through a song, tune your instrument and keep time.\n\nTry asking:\n• How do I play Am, F, C and G on ukulele?\n• What capo makes Bb, F, Gm and Eb easy on guitar?\n• How do I tune a ukulele?\n\nTap a chord to hear it, or start a strum or a metronome. It saves nothing and changes nothing; the one thing it sends is a note you write to the people who make Basic Music.\n\nEverything here is free. Basic Music Pro, a single payment in the app, adds the practice path and the whole band in Beats.\n\nYou need nothing to start: no account, no app. For a tuner that hears your strings, get the free Basic Music app for iPhone, iPad or Mac.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"

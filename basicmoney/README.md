@@ -7,7 +7,7 @@ Try asking:
 • Does my bank statement add up?
 • How do I download my statements from Chase?
 
-Claude only reads. It never asks for a bank password and cannot move money. A converted statement is deleted after 24 hours.
+Claude never asks for a bank password and cannot move money. A converted statement is deleted after 24 hours, unless you are signed in and keep it in your library.
 
 Converting statements is free and needs no account. Ask Claude to convert one, then drop the PDF on the page it gives you. To keep statements, sign in on basicmoney.app.
 

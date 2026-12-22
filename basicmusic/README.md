@@ -7,7 +7,7 @@ Try asking:
 • What capo makes Bb, F, Gm and Eb easy on guitar?
 • How do I tune a ukulele?
 
-Tap a chord to hear it, or start a strum or a metronome. Claude only answers here: it saves nothing and changes nothing.
+Tap a chord to hear it, or start a strum or a metronome. It saves nothing and changes nothing; the one thing it sends is a note you write to the people who make Basic Music.
 
 Everything here is free. Basic Music Pro, a single payment in the app, adds the practice path and the whole band in Beats.
 

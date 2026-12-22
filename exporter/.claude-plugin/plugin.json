@@ -1,8 +1,8 @@
 {
   "name": "exporter-dev",
   "displayName": "Exporter.dev",
-  "version": "1.5.2",
-  "description": "Ask Claude about your Linear issues and Notion pages. With Exporter for Mac, Claude Code can also read your Apple Notes, iMessage, Apple Mail, Apple Calendar, Apple Reminders and more, saved as Markdown files on your Mac.\n\nTry asking:\n• What changed in Linear today?\n• What did our roadmap page in Notion say last week?\n• What did I write in Apple Notes about the trip?\n\nClaude only reads. Nothing in your apps, Linear or Notion is changed or deleted.\n\nEach app exports free up to a limit, and unlocking it is a single payment. Linear and Notion are a subscription after a free week.\n\nFor your Apple apps, get Exporter for Mac or Exporter for iPhone from the App Store. For Linear and Notion, choose Add a Source at exporter.dev, then connect Exporter in Claude and tick your workspaces.",
+  "version": "1.5.3",
+  "description": "Ask Claude about your Linear issues and Notion pages. With Exporter for Mac, Claude Code can also read your Apple Notes, iMessage, Apple Mail, Apple Calendar, Apple Reminders and more, saved as Markdown files on your Mac.\n\nTry asking:\n• What changed in Linear today?\n• What did our roadmap page in Notion say last week?\n• What did I write in Apple Notes about the trip?\n\nClaude reads, and the one thing it sends is a note you write to the people who make Exporter. Nothing in your apps, Linear or Notion is changed or deleted.\n\nEach app exports free up to a limit, and unlocking it is a single payment. Linear and Notion are a subscription after a free week.\n\nFor your Apple apps, get Exporter for Mac or Exporter for iPhone from the App Store. For Linear and Notion, choose Add a Source at exporter.dev, then connect Exporter in Claude and tick your workspaces.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"

@@ -7,7 +7,7 @@ Try asking:
 • What did our roadmap page in Notion say last week?
 • What did I write in Apple Notes about the trip?
 
-Claude only reads. Nothing in your apps, Linear or Notion is changed or deleted.
+Claude reads, and the one thing it sends is a note you write to the people who make Exporter. Nothing in your apps, Linear or Notion is changed or deleted.
 
 Each app exports free up to a limit, and unlocking it is a single payment. Linear and Notion are a subscription after a free week.
 
