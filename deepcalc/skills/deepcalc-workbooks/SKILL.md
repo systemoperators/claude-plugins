@@ -1,6 +1,6 @@
 ---
 name: deepcalc-workbooks
-description: "Deepcalc workbooks: reading, checking and changing them, trying numbers without writing, what a branch changes, keeping or deleting it, and publishing a workbook when asked. Use when the person asks what a spreadsheet says or assumes, whether it is right, what if a number changed, or asks to make, import, change or share a workbook."
+description: "Spreadsheets kept in Deepcalc: read, check and change a workbook, ask what if a number changed, import an Excel or csv file, and share it as a page; changes wait on a branch the person keeps. Use when the person asks what a spreadsheet says or assumes, whether it is right, what if a number changed, or asks to make, import, change or share a workbook."
 ---
 
 # Work with Deepcalc workbooks
@@ -42,6 +42,8 @@ Report success only after the tool succeeds, and surface errors as they come.
 | search_datasets | the public datasets on Deepcalc whose name, title or description holds those words (all of them when none do): each one's name (owner/name), what it holds, its source and license, its address at deepcalc.com and when it changed |
 | compare_entities | each one's numbers by year in one public dataset (or the person's own), side by side as a table, with the dataset's address, source and license, and the compare page that draws them |
 | get_entity | one row of Deepcalc's public lists (core/countries, core/currencies, core/us-states): its codes and names, its Wikidata id, its latest number in each public dataset with the year and a formula that pulls it into any workbook, the public workbooks that use it, and its page at deepcalc.com |
+| get_sales_tax_rate | the combined sales tax rate for that address, ZIP or city from data/us-sales-tax (the states' own rate and boundary files): the rate, the city or county it is for, the other rates inside the same ZIP when special districts split it, the quarter the rates are from, and the dataset's page; an address goes through the Census geocoder to its ZIP, county and city |
+| check_sales_tax_thresholds | for each state given: at or over its threshold (register), close (80% or more), under, or no sales tax, with the amount counted, the threshold and its period, whether that state counts the marketplace sales, and the state's own page, from data/us-sales-tax-thresholds |
 
 | Write tool | What it does | Asks first |
 |---|---|---|

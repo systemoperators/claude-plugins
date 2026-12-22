@@ -1,8 +1,8 @@
 {
   "name": "deepcalc",
   "displayName": "Deepcalc",
-  "version": "0.4.2",
-  "description": "Ask Claude about your Deepcalc spreadsheets and get answers from the actual cells. Look up GDP, population and other public numbers for any country too.\n\nTry asking:\n• Check my budget spreadsheet for mistakes.\n• What if churn were 5% in my plan?\n• Compare Poland's GDP with Ukraine's since 1991.\n\nClaude can open an Excel or CSV file and change cells. Its changes wait on a copy until you keep them, and it asks you before it keeps, deletes or publishes anything.\n\nPublic numbers need no account. A free account holds 100 workbooks, and paid plans hold more.\n\nYou need a free Deepcalc account for your own spreadsheets. Connect Deepcalc in Claude and sign in, then ask about a workbook.",
+  "version": "0.5.0",
+  "description": "Find mistakes in Excel and CSV files, clean up messy lists, compare two versions, and build budgets, loan calculators and financial models with working formulas. Look up US sales tax by address, EU VAT rates, income tax brackets, and GDP or population for any country, each with its source. Claude's edits to your Deepcalc spreadsheets wait on a copy until you keep them. Files and public data need no account; your own workbooks need a free one.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"
