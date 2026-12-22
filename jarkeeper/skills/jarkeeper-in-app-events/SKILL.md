@@ -1,6 +1,6 @@
 ---
 name: jarkeeper-in-app-events
-description: "App Store in-app events with jarkeeper: a card on the product page and in search while an event runs, its limits, what to run and when, and how to read its lift. Use when the person asks about in-app events, a holiday or seasonal event, a challenge, a Major Update card, or whether an event brought anyone."
+description: "App Store in-app events with Jarkeeper: a card on the product page and in search while an event runs, its limits, what to run and when, and how to read its lift. Use when the person asks about in-app events, a holiday or seasonal event, a challenge, a Major Update card, or whether an event brought anyone."
 ---
 
 # In-app events

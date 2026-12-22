@@ -1,8 +1,8 @@
 {
   "name": "onlyfonts",
   "displayName": "OnlyFonts",
-  "version": "1.6.1",
-  "description": "Ask Claude for free fonts and icons for whatever you are making, and get the code to use them on a website.\n\nTry asking:\n• What warm serif would suit a bakery menu?\n• Can you give me the CSS to use Fraunces and Inter on my site?\n• Can you find me a settings icon as SVG?\n\nEvery font and icon is free for any project, commercial too. Claude only finds them here: it cannot install a font.\n\nEverything here is free, with no account. OnlyFonts Pro, a single payment in the app, adds font sets and copying any glyph.\n\nYou need nothing to start. To install fonts on your Mac, iPhone or iPad, get the free OnlyFonts app.",
+  "version": "1.6.2",
+  "description": "Ask Claude for free fonts and icons for whatever you are making, and get the code to use them on a website. Ask for a font like a paid one and get the closest free fonts, each shown in your own words. Every font and icon is free for any project, commercial too, with no account. Claude finds them but cannot install a font: the free OnlyFonts app installs fonts on your Mac, iPhone and iPad.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"

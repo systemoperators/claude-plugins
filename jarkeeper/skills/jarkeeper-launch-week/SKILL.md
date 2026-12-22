@@ -1,6 +1,6 @@
 ---
 name: jarkeeper-launch-week
-description: "The week a version or a new app goes live, with jarkeeper: where it stands in review, what to check before it is sent, the first 48 hours, what to do outside the store, and the read a week later. Use when the person is about to release, just released, asks how a launch is going, or whether a version is out of review."
+description: "The week a version or a new app goes live, with Jarkeeper: where it stands in review, what to check before it is sent, the first 48 hours, what to do outside the store, and the read a week later. Use when the person is about to release, just released, asks how a launch is going, or whether a version is out of review."
 ---
 
 # Launch week

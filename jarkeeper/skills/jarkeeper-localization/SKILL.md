@@ -1,6 +1,6 @@
 ---
 name: jarkeeper-localization
-description: "Which App Store languages to add, from jarkeeper's numbers by country: storefronts already converting on an English page, keyword fields that one storefront also searches, and the listing and the app as two halves. Use when the person asks which languages to localize their app or App Store listing into, whether a translation is worth it, or how App Store localization affects keywords."
+description: "Which App Store languages to add, from Jarkeeper's numbers by country: storefronts already converting on an English page, keyword fields that one storefront also searches, and the listing and the app as two halves. Use when the person asks which languages to localize their app or App Store listing into, whether a translation is worth it, or how App Store localization affects keywords."
 ---
 
 # Add a language

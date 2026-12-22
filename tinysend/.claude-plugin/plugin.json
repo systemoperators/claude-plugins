@@ -1,8 +1,8 @@
 {
   "name": "tinysend",
   "displayName": "Tinysend",
-  "version": "0.5.2",
-  "description": "Ask Claude how your newsletter is doing, turn your notes into the next issue, and send it to your readers when you are ready.\n\nTry asking:\n• How did my last issue do?\n• How many people joined my newsletter this month?\n• Is jane@example.com on my list?\n\nClaude can also start a newsletter, edit a draft and add or import subscribers. It asks you before it sends an issue, adds, imports or removes subscribers, or deletes a draft.\n\nStarting is free, with a set number of emails. Paid plans send more each month.\n\nYou need a Tinysend account. Connect Tinysend, sign in or choose Create an account, then choose Authorize.",
+  "version": "0.5.3",
+  "description": "Ask Claude how your newsletter is doing, turn your notes into the next issue, and send it to your readers when you are ready. Claude can also start a newsletter, edit a draft and add or import subscribers. It asks you before it sends an issue, adds, imports or removes subscribers, or deletes a draft. Starting is free with a set number of emails, and paid plans send more each month. You need a Tinysend account.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"

@@ -1,8 +1,8 @@
 {
   "name": "folder",
   "displayName": "Folder",
-  "version": "0.7.3",
-  "description": "Keep files from your chats in Folder, then find, read and edit them in any later chat. They show in Finder, the Files app and at folder.dev. Folder starts empty and does not read your computer.\n\nTry asking:\n• What does my plan.md say about the launch?\n• Can you save a summary of this chat in my notes folder?\n• Where is the invoice from September?\n\nClaude can also put back an old version, publish a page, make a share link, publish a website or sell a file. A page is online once published. It asks before it shares, publishes a website, sells or takes anything down, and never deletes a file.\n\nFolder is free to start. Folder Pro, a subscription, adds more space and your own domain.\n\nConnect Folder in Claude and sign in with Apple or Google, or choose Try Without an Account for a folder that lasts 24 hours. Then tick the folders Claude may use.",
+  "version": "0.7.4",
+  "description": "Keep files from your chats in Folder, then find, read and edit them in any later chat. They show in Finder, the Files app and at folder.dev, and Folder never reads your computer. Claude can also put back an old version, publish a page, make a share link, publish a website or sell a file. A page is online once published; Claude asks before it shares, publishes a website, sells or takes anything down, and never deletes a file. Folder Pro adds space and your own domain.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"

@@ -1,6 +1,6 @@
 ---
 name: jarkeeper-ratings
-description: "App Store ratings with jarkeeper: when to ask for a rating, the system prompt and its limit of three a year, resetting the summary with a version, replying to reviews, and reading the rating over time. Use when the person asks how to get more ratings, why their rating dropped, when to show the review prompt, or whether to reset their rating."
+description: "App Store ratings with Jarkeeper: when to ask for a rating, the system prompt and its limit of three a year, resetting the summary with a version, replying to reviews, and reading the rating over time. Use when the person asks how to get more ratings, why their rating dropped, when to show the review prompt, or whether to reset their rating."
 ---
 
 # Ratings

@@ -1,6 +1,6 @@
 ---
 name: jarkeeper-custom-product-pages
-description: "App Store custom product pages with jarkeeper: a page per kind of searcher, with its own screenshots, promotional text and keywords that Apple shows in search, how many to make, which keywords each takes, and how to read whether one is seen. Use when the person asks about custom product pages, a page per audience or ad group, or showing different screenshots to different searches."
+description: "App Store custom product pages with Jarkeeper: a page per kind of searcher, with its own screenshots, promotional text and keywords that Apple shows in search, how many to make, which keywords each takes, and how to read whether one is seen. Use when the person asks about custom product pages, a page per audience or ad group, or showing different screenshots to different searches."
 ---
 
 # Custom product pages

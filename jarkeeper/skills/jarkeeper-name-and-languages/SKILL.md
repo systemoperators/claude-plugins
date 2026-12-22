@@ -1,6 +1,6 @@
 ---
 name: jarkeeper-name-and-languages
-description: "The App Store name, subtitle and languages with jarkeeper: the name carries the most weight in search, then the subtitle, the 30 characters of each, what each language adds in the stores that search two, and how a name change is read. Use when the person asks what to name their app, whether to change its name or subtitle, which languages to add, or why a word in another language is wasted."
+description: "The App Store name, subtitle and languages with Jarkeeper: the name carries the most weight in search, then the subtitle, the 30 characters of each, what each language adds in the stores that search two, and how a name change is read. Use when the person asks what to name their app, whether to change its name or subtitle, which languages to add, or why a word in another language is wasted."
 ---
 
 # Name, subtitle and languages

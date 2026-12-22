@@ -1,8 +1,8 @@
 {
   "name": "borders",
   "displayName": "Borders.me",
-  "version": "1.2.3",
-  "description": "Ask Claude how long the line is at a land border crossing or an airport's passport control, now or at any hour of the week. It covers the U.S. borders, Ukraine's borders with the EU and Moldova, and Hong Kong.\n\nTry asking:\n• How long is the line at Medyka now?\n• When is the wait shortest at San Ysidro on Saturday?\n• Which crossing into Ukraine is fastest from Rzeszów right now?\n\nClaude reads the waits from the border agencies' own numbers and drivers' phones, and every number says who made it and when. The one thing it sends is a note you write to the people who make Borders.\n\nEverything here is free, with no account.\n\nYou need nothing to start: ask about a crossing by its name or a town near it. The Borders app for iPhone also shows your wait on the Lock Screen while you stand in line.",
+  "version": "1.2.4",
+  "description": "Ask Claude how long the line is at a land border crossing or an airport's passport control, now or at any hour of the week: U.S. borders, Ukraine's borders with the EU and Moldova, and Hong Kong. Waits come from the border agencies' own numbers and drivers' phones, and every number says who made it and when. The one thing Claude sends is a note you write to the people who make Borders. Free, with no account.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"

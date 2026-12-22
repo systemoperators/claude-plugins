@@ -1,6 +1,6 @@
 ---
 name: jarkeeper-screenshots
-description: "App Store screenshots with jarkeeper: page views and downloads before and after a new set, the order and count that matter, and sets left behind on old devices. Use when the person asks whether new screenshots worked, which screenshots to change, how many to upload, or why their page converts worse after a redesign."
+description: "App Store screenshots with Jarkeeper: page views and downloads before and after a new set, the order and count that matter, and sets left behind on old devices. Use when the person asks whether new screenshots worked, which screenshots to change, how many to upload, or why their page converts worse after a redesign."
 ---
 
 # Are the new screenshots working?

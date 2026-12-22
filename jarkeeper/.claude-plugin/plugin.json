@@ -1,8 +1,8 @@
 {
   "name": "jarkeeper",
-  "displayName": "jarkeeper",
-  "version": "0.6.1",
-  "description": "Ask Claude how your App Store apps are doing: downloads, sales, subscriptions and reviews, and where each app ranks in App Store search, from Apple's own numbers.\n\nTry asking:\n• How did my apps do this week?\n• Which reviews are waiting for a reply?\n• Where does my app rank for \"markdown editor\" in Germany?\n\nWith Read and Track, Claude can also track a keyword or follow a competitor. It never sends anything to the App Store.\n\njarkeeper is free for your own apps.\n\nConnect jarkeeper in Claude and sign in with Apple. Then add your App Store Connect key under Add an App Store Account at jarkeeper.com. Until then it can check any public listing.",
+  "displayName": "Jarkeeper",
+  "version": "0.6.2",
+  "description": "Ask Claude how your App Store apps are doing: downloads, sales, subscriptions and reviews, and where each app ranks in App Store search, from Apple's own numbers. With Read and Track, Claude can also track a keyword or follow a competitor. It never sends anything to the App Store. It is free for your own apps: connect jarkeeper and sign in with Apple, then add your App Store Connect key at jarkeeper.com.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"

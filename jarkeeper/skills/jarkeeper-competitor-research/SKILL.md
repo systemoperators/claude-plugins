@@ -1,6 +1,6 @@
 ---
 name: jarkeeper-competitor-research
-description: "App Store competitor research with jarkeeper: who ranks above the app, which searches a rival ranks in and the app does not, what a followed rival changes, and what its unhappy reviewers repeat. Use when the person asks who their competitors are, how they compare to one, which keywords a rival gets that they do not, or where a rival is weak."
+description: "App Store competitor research with Jarkeeper: who ranks above the app, which searches a rival ranks in and the app does not, what a followed rival changes, and what its unhappy reviewers repeat. Use when the person asks who their competitors are, how they compare to one, which keywords a rival gets that they do not, or where a rival is weak."
 ---
 
 # Competitor research
@@ -22,7 +22,7 @@ A search the app does not track is not in the answer. search_store checks one to
 
 ## What a rival changes
 
-follow_app watches one rival per app: from the next night jarkeeper reads its public listing and keeps each change of name, developer and rating, shown on Competitors and in list_competitors. get_store_listing reads its listing today: its name, description, version, what's new, screenshot counts and rating (Apple's public lookup carries no subtitle or keyword field).
+follow_app watches one rival per app: from the next night Jarkeeper reads its public listing and keeps each change of name, developer and rating, shown on Competitors and in list_competitors. get_store_listing reads its listing today: its name, description, version, what's new, screenshot counts and rating (Apple's public lookup carries no subtitle or keyword field).
 
 ## Where they are weak
 

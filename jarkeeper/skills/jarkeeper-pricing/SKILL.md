@@ -1,6 +1,6 @@
 ---
 name: jarkeeper-pricing
-description: "App and subscription prices with jarkeeper: downloads and proceeds by country before and after a price change, subscribers and trials, and how to test a new price so the result can be read. Use when the person asks whether to raise or lower their price, what a price change did, how their subscriptions are doing, or whether a sale worked."
+description: "App and subscription prices with Jarkeeper: downloads and proceeds by country before and after a price change, subscribers and trials, and how to test a new price so the result can be read. Use when the person asks whether to raise or lower their price, what a price change did, how their subscriptions are doing, or whether a sale worked."
 ---
 
 # Should the price change?

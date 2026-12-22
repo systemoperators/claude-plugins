@@ -1,6 +1,6 @@
 ---
 name: jarkeeper-new-app
-description: "A new app set up in App Store Connect with jarkeeper: one bundle id for the iPhone and Mac app, a name checked against the store before the record is made, the listing fields in order, the forms Apple asks for, and jarkeeper connected before 1.0 so the first release is read. Use when the person is creating a new app, setting up App Store Connect for it, choosing its name, or preparing its first listing."
+description: "A new app set up in App Store Connect with Jarkeeper: one bundle id for the iPhone and Mac app, a name checked against the store before the record is made, the listing fields in order, the forms Apple asks for, and Jarkeeper connected before 1.0 so the first release is read. Use when the person is creating a new app, setting up App Store Connect for it, choosing its name, or preparing its first listing."
 ---
 
 # Set up a new app
@@ -23,4 +23,4 @@ Some choices here cannot be undone, so they come first.
 
 ## Before 1.0 ships
 
-Connect jarkeeper at jarkeeper.com/connect with an App Store Connect API key, so its numbers and its ranks are kept from day one. Then jarkeeper-submission-check before sending it to review, and jarkeeper-launch-week for the release itself.
+Connect Jarkeeper at jarkeeper.com/connect with an App Store Connect API key, so its numbers and its ranks are kept from day one. Then jarkeeper-submission-check before sending it to review, and jarkeeper-launch-week for the release itself.

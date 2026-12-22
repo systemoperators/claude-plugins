@@ -1,6 +1,6 @@
 ---
 name: jarkeeper-submission-check
-description: "An App Store version checked before App Review with jarkeeper: the build, the listing in every language, screenshots still processing, review notes and a demo account, purchases in the same submission, and the forms Apple refuses a submission without. Use when the person asks whether their version is ready to submit, why App Store Connect will not let them submit, what is missing before review, or how to submit in-app purchases with a version."
+description: "An App Store version checked before App Review with Jarkeeper: the build, the listing in every language, screenshots still processing, review notes and a demo account, purchases in the same submission, and the forms Apple refuses a submission without. Use when the person asks whether their version is ready to submit, why App Store Connect will not let them submit, what is missing before review, or how to submit in-app purchases with a version."
 ---
 
 # Is the version ready for review?

@@ -1,8 +1,8 @@
 {
   "name": "tinydot",
   "displayName": "Tinydot",
-  "version": "2.4.2",
-  "description": "Make a website with Claude: write its pages, add images and files, and change its menus, colors and fonts. Your site lives at name.tinydot.com or at your own domain.\n\nTry asking:\n• Make me a website for my bakery.\n• What pages are on my site?\n• Write a page with our opening hours.\n\nA new page stays a draft until you say so. Claude asks you before it publishes, changes a live page, takes a page down or deletes anything.\n\nSites at name.tinydot.com are free. Your own domain and private sites need tinydot Pro.\n\nYou need a free tinydot account from tinydot.com. Connect tinydot in Claude, sign in, then ask for your first site.",
+  "version": "2.4.3",
+  "description": "Make a website with Claude: write its pages, add images and files, and change its menus, colors and fonts, at name.tinydot.com or your own domain. A new page stays a draft until you say so. Claude asks you before it publishes or takes down a page, deletes anything or moves a site; a change to the look or settings shows at once and can be undone. Sites at name.tinydot.com are free; your own domain and private sites need tinydot Pro.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"

@@ -1,8 +1,8 @@
 {
   "name": "basicdocs",
   "displayName": "Basic Docs",
-  "version": "1.0.0",
-  "description": "Find the official form you need and fill it in with Claude, box by box in the agency's own words. Ask about visas, or make an invoice or a résumé.\n\nTry asking:\n• Which form do I need to register my address in Berlin?\n• Help me fill out a W-9.\n• What does Spain's digital nomad visa ask for?\n\nClaude fills the form and gives you a link to check it, sign it and download the PDF on basicdocs.app. It never hands anything in, and nothing you say is kept.\n\nBasic Docs is free and needs no account or app. Ask Claude about a form to start.",
+  "version": "1.0.1",
+  "description": "Find the official form you need and fill it in with Claude, box by box in the agency's own words. Ask which visa fits and what it asks for, or make an invoice, receipt, estimate, timesheet or résumé. Claude fills the form and gives you a link to check it, sign it and download the PDF on basicdocs.app. It never hands anything in, and nothing you say is kept. Basic Docs is free and needs no account or app.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"
