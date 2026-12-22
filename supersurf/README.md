@@ -9,9 +9,9 @@ Try asking:
 
 Claude reads the forecasts, and each answer says which forecast model it comes from and when it was made. The one thing it sends is a note you write to the people who make Supersurf.
 
-Everything here is free, with no account.
+Everything here is free, with no account. In the Supersurf app for iPhone, Supersurf Pro rings at dawn when the surf will be good.
 
-You need nothing to start: ask about a town or a spot by its name. The free Supersurf app for iPhone keeps your own spots, and with Supersurf Pro rings at dawn when the surf will be good.
+You need nothing to start: ask about a town or a spot by its name. The Supersurf app for iPhone keeps your own spots.
 
 ## What the plugin holds
 

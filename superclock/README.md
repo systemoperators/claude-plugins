@@ -11,7 +11,7 @@ Claude can also move, pause or remove an alarm, and every change has Undo. It as
 
 Alarms, timers, limits and your first three calls are free. More calls, calls to someone else and alarm colors need Superclock Pro, a single payment.
 
-You need the free Superclock app on your iPhone. Install it, then sign in with Apple in Settings, Account, using the same Apple ID as here. Calls reach US numbers for now.
+You need the Superclock app on your iPhone. Install it, then sign in with Apple in Settings, Account, using the same Apple ID as here. Calls reach US numbers for now.
 
 ## What the plugin holds
 

@@ -2,7 +2,7 @@
   "name": "supersurf",
   "displayName": "Supersurf",
   "version": "1.2.3",
-  "description": "Ask Claude where and when to surf, how the waves, wind and tide look at a spot, and where to take a lesson or rent a board. It covers more than 2,000 surf spots in 46 countries.\n\nTry asking:\n• Where should I surf tomorrow morning near Lisbon?\n• How is the surf at Ericeira this week?\n• When is low tide at Supertubos tomorrow?\n\nClaude reads the forecasts, and each answer says which forecast model it comes from and when it was made. The one thing it sends is a note you write to the people who make Supersurf.\n\nEverything here is free, with no account.\n\nYou need nothing to start: ask about a town or a spot by its name. The free Supersurf app for iPhone keeps your own spots, and with Supersurf Pro rings at dawn when the surf will be good.",
+  "description": "Ask Claude where and when to surf, how the waves, wind and tide look at a spot, and where to take a lesson or rent a board. It covers more than 2,000 surf spots in 46 countries.\n\nTry asking:\n• Where should I surf tomorrow morning near Lisbon?\n• How is the surf at Ericeira this week?\n• When is low tide at Supertubos tomorrow?\n\nClaude reads the forecasts, and each answer says which forecast model it comes from and when it was made. The one thing it sends is a note you write to the people who make Supersurf.\n\nEverything here is free, with no account. In the Supersurf app for iPhone, Supersurf Pro rings at dawn when the surf will be good.\n\nYou need nothing to start: ask about a town or a spot by its name. The Supersurf app for iPhone keeps your own spots.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"

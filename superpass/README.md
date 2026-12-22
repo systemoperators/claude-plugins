@@ -11,7 +11,7 @@ Claude answers from Superpass's research, with its source and how sure it is. It
 
 Everything here is free, with no account.
 
-You need nothing to start: ask about your country. To read the chip itself, get the free Superpass app on an iPhone with iOS 27.
+You need nothing to start: ask about your country. To read the chip itself, get the Superpass app on an iPhone with iOS 27.
 
 ## What the plugin holds
 

@@ -11,7 +11,7 @@ Claude reads the waits from the border agencies' own numbers and drivers' phones
 
 Everything here is free, with no account.
 
-You need nothing to start: ask about a crossing by its name or a town near it. The free Borders app for iPhone also shows your wait on the Lock Screen while you stand in line.
+You need nothing to start: ask about a crossing by its name or a town near it. The Borders app for iPhone also shows your wait on the Lock Screen while you stand in line.
 
 ## What the plugin holds
 
