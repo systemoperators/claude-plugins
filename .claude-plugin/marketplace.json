@@ -118,6 +118,11 @@
       "name": "ultrathink",
       "source": "./ultrathink",
       "description": "Notes that work things out: money, dates, splits and plans, worked out exactly in a doc you can open and share."
+    },
+    {
+      "name": "vintage",
+      "source": "./vintage",
+      "description": "See which Claude Code sessions on your Macs wait for you, what they asked, and answer them; each Claude account's room and each Mac's load."
     }
   ]
 }

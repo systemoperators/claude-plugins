@@ -34,7 +34,7 @@ Nothing runs on your computer: no command, hook or script. Claude sends a tool c
 ## Links
 
 - Documentation: https://vintage.dev/claude
-- Privacy policy: https://mcp.vintage.dev/privacy
+- Privacy policy: https://vintage.dev/privacy
 - Support: https://vintage.dev/support
 
 By system operator (System Operator LLC). MIT license.

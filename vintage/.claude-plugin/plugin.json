@@ -10,7 +10,7 @@
   "homepage": "https://vintage.dev/claude",
   "repository": "https://github.com/systemoperators/claude-plugins",
   "license": "MIT",
-  "privacyPolicyUrl": "https://mcp.vintage.dev/privacy",
+  "privacyPolicyUrl": "https://vintage.dev/privacy",
   "keywords": [
     "vintage",
     "developer tools",
