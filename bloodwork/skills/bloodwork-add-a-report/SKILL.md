@@ -1,27 +1,35 @@
 ---
 name: bloodwork-add-a-report
-description: "Adding a blood test report to Bloodwork: a lab PDF on bloodwork.md or the iPhone, or a paper report scanned with the camera; which labs and languages work, values marked Please check, and what is free and what needs a credit pack. Use when the person asks how to upload or scan lab results, whether their lab works, whether Bloodwork is free, or what a report costs."
+description: "Adding a blood test report to Bloodwork from here: a private link where the person drops the PDF their lab gave them, then their values read back; which labs, languages and files work, and scanning a paper report with the iPhone. Use when the person wants to add, upload or import a blood test or lab results, attaches a lab PDF, or asks whether their lab works."
 ---
 
-# Add a report to Bloodwork
+# Add a report
 
-## How
+## Do it now
 
-- On bloodwork.md: drop the PDF on the Add a Report page.
-- On the iPhone: choose the file, or scan the paper report with the camera. The iPhone checks the file first: one that is not a lab report, holds two people or has no readable page is stopped before anything is sent.
-- Any lab whose report is a PDF with selectable text, in any language. Reports from Quest, LabCorp, Synevo, ALAB and Diagnostyka are among those read so far.
-- Every value is matched to the LOINC catalog, so different labs line up on one chart.
-- A value whose match or unit looked doubtful is marked Please check and does not count until they confirm it. A test name the catalog does not know yet is kept exactly as the lab printed it.
-- An example report with made-up values shows what they get before they add their own.
-- An account is one person's. A file with results for two people is stopped.
+1. Call add_blood_test_report. It answers a private link to a page of Bloodwork's.
+2. Give them the link as it is, with one line: open it, choose the lab's PDF, press Add This Report. It needs no second sign-in and works on any device for an hour, for up to 10 reports.
+3. When they say it is added, call get_report. Reading usually takes under a minute. If it is still being read, say so and try once more shortly after.
+4. Go through it (bloodwork-latest-report).
 
-## Free, and credit packs
+When upload_blood_test_report is among your tools and the PDF is in the chat, pass the PDF to it instead of giving a link.
 
-- The first report is free with no account, on the iPhone or the site. Without signing in it is kept 48 hours; signing in keeps it.
-- Signing in adds two more free reports.
-- After that, reports come in credit packs bought in the iPhone app and used on the site too.
-- A long report counts as more than one. A report that cannot be read gives its credit back.
+When the PDF is in the chat and that tool is not there, you can read the PDF for them, but it is not in Bloodwork until they add it with the link. Say that. Never present values you read yourself as Bloodwork's.
 
-Never quote a price: it differs by App Store country. The App Store link is in bloodwork-onboarding.
+The link is theirs: whoever holds it can add a report to their account, though not see anything in it. Do not put it in a shared document or a message to someone else.
 
-Bloodwork's tools read reports once they are added; they cannot add one.
+## What works
+
+- Any lab whose report is a PDF with text you can select, in any language. Reports from Quest, LabCorp, Synevo, ALAB and Diagnostyka are among those read so far.
+- Up to 10 MB and 25 pages. One person's report at a time.
+- Paper: scan it with the camera in the Bloodwork iPhone app (its link is in bloodwork-onboarding).
+- Every value is matched to the LOINC catalog, so different labs line up. A match or a unit that looked doubtful is marked Please Check until they confirm it.
+- Several reports: older ones are worth adding too, since they show how values moved.
+
+The first 3 reports are free (bloodwork-free-and-packs). A report that could not be read: bloodwork-report-not-read. To delete one, they open it in the app or on bloodwork.md; no tool changes or deletes a report.
+
+## Examples
+
+- "Add my blood test"
+- "Here's my lab PDF, track it for me"
+- "Does it work with a report in Polish?"

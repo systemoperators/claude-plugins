@@ -19,7 +19,7 @@ description: "Bloodwork's privacy: reports and values kept in the EU, the PDF re
 ## Assistants
 
 - The public reference holds nothing about anyone: an assistant that uses it sends only the name of a test it looks up.
-- An assistant reads a person's own results only after they sign in at mcp.bloodwork.md and allow it. It reads and changes nothing. What it reads is then held under that assistant's own privacy policy, and they disconnect it in the assistant's settings.
+- An assistant reads a person's own results only after they sign in at mcp.bloodwork.md and allow it. It can add a report they give it, through a private link that works for an hour, and never changes or deletes one. What it reads is then held under that assistant's own privacy policy, and they disconnect it in the assistant's settings.
 
 ## Their choices
 

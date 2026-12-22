@@ -1,11 +1,44 @@
 ---
 name: bloodwork-onboarding
-description: "Bloodwork for someone new: what the iPhone app and bloodwork.md do with a lab report (every value against its reference range, trends, biological age, Apple Health), where to get them, what Bloodwork's tools can read, and the first things to ask. Use when the person first asks about Bloodwork, wants an app to read or track their blood test results, or asks where to get it."
+description: "Bloodwork for someone new: their first blood test report added and read here, what Bloodwork does with it (every value beside the lab's own range, trends, biological age), the iPhone app, and the first things to ask. Use when the person first connects Bloodwork, asks what it can do or where to get it, wants their blood tests read or tracked, or has no reports in it yet."
 ---
 
 # Start with Bloodwork
 
-Bloodwork reads a blood test PDF from any lab, in any language, or a paper report scanned with an iPhone, and shows every value against its reference range and how each one moves over time. It runs on the iPhone and on bloodwork.md in any browser, with one account on both. Bloodwork is not a medical device and gives no medical advice.
+Bloodwork reads a blood test PDF from any lab, in any language, and keeps every value beside the range the lab printed, so they can see how each one moves over time. Bloodwork is not a medical device and gives no medical advice.
+
+## First, look
+
+Call list_my_results. The first call connects Bloodwork: the person signs in on Bloodwork's page, with the Apple ID or email of their Bloodwork account if they have one, and allows it. Then go by what it answers.
+
+### No reports yet
+
+There is nothing to read, so the first report is the next step. Do not list features.
+
+1. Say it in two sentences: Bloodwork reads the PDF their lab gave them and keeps each value with the lab's range; the first 3 reports are free.
+2. Ask if they have a lab PDF at hand: in the lab's email, or in its patient portal under results.
+3. When they do, call add_blood_test_report and give them the link as it is. They open it, choose the file and press Add This Report, with no second sign-in.
+4. When they say it is added, call get_report. Reading usually takes under a minute; if it is still being read, say so and try once more shortly after.
+5. Go through it with them (bloodwork-latest-report). One report is a start: older PDFs show how values moved, so offer to add those next.
+
+Only paper? The iPhone app scans it with the camera. No results at all? The reference works now: "What is in a lipid panel?", "What does ferritin measure?". An example report with made-up values is in the app.
+
+They say they added reports before? Then they signed in here with another Apple ID or email. In the assistant's settings, disconnect Bloodwork, connect it again and use Switch account.
+
+### One report
+
+Say its date, its lab and how many values the lab flagged, and offer to go through it. Then offer to add an older one, since a single report has nothing to compare with.
+
+### More than one
+
+Say how many and the newest one's date, then offer two things: what changed since the time before (bloodwork-compare-reports), and what the lab flagged (get_flagged_markers).
+
+## First things to ask
+
+- "Go through my latest blood test"
+- "What changed since last time?"
+- "How has my ferritin moved?"
+- "I see my doctor on Thursday, sum up my results"
 
 ## The apps
 
@@ -16,16 +49,13 @@ Bloodwork reads a blood test PDF from any lab, in any language, or a paper repor
 
 Give the person these links when they ask where to get an app or what it costs. Prices differ by App Store country and on the site, so never quote a number: send them to the Free and Pro page.
 
-## What Bloodwork's tools do
+## Which skill next
 
-The person signed in to Bloodwork when they connected it and allowed this assistant to read their reports. Every tool reads; none adds, changes or deletes anything. A report is added in the app or on bloodwork.md, never here.
+- a report: bloodwork-add-a-report, bloodwork-latest-report, bloodwork-compare-reports, bloodwork-report-not-read
+- over time: bloodwork-marker-trend, bloodwork-own-results, bloodwork-results-table, bloodwork-biological-age
+- a doctor or a condition: bloodwork-doctor-visit, bloodwork-condition-tests, bloodwork-lab-panels
+- a group of tests: bloodwork-cholesterol, bloodwork-iron, bloodwork-thyroid, bloodwork-blood-sugar, bloodwork-vitamins, bloodwork-kidney, bloodwork-liver, bloodwork-blood-count, bloodwork-inflammation, bloodwork-hormones
+- understanding a number: bloodwork-reference, bloodwork-reference-ranges, bloodwork-units
+- the app: bloodwork-free-and-packs, bloodwork-apple-health, bloodwork-privacy
 
-Once they have added a report, bloodwork-own-results reads it here: their reports, one marker over time, and what the lab flagged.
-
-## First things to try
-
-- "What was out of range in my last blood test?"
-- "How has my ferritin changed?"
-- "What does an ALT test measure?"
-
-Explain only what the person needs next. bloodwork-reference looks a test up; bloodwork-add-a-report, bloodwork-biological-age, bloodwork-apple-health, bloodwork-reference-ranges and bloodwork-privacy answer questions about the app.
+One step at a time: explain only what the person needs next.

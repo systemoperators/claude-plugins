@@ -23,4 +23,4 @@ A report without all nine markers gives no biological age for that draw. bloodwo
 
 ## Through Bloodwork's tools
 
-Bloodwork's tools read the values themselves (bloodwork-own-results); the biological age is shown in the app and on bloodwork.md. It is a number from a published study, not a diagnosis.
+Bloodwork's tools read the values themselves (get_report, get_biomarker_history); the biological age is shown in the app and on bloodwork.md. It is a number from a published study, not a diagnosis.

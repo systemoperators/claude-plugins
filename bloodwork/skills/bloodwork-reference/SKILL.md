@@ -9,7 +9,7 @@ Besides what a marker measures and its ranges, a page gives its LOINC code and w
 
 Find the slug first with search_reference (a name, an abbreviation, a slug or a LOINC or ICD-10 code), then read the page with get_biomarker, get_panel or get_condition. Every answer is the page's own words with the page's link; pass the link on.
 
-Give each reference range with the lab that publishes it, by sex and age as the page has it; never merge them into one number. The reference holds no personal data and never takes a person's values: it does not say whether a person's own result is normal, and it is not medical advice. A person who wants their own report read against these ranges adds it on bloodwork.md; once it is there, bloodwork-own-results reads it.
+Give each reference range with the lab that publishes it, by sex and age as the page has it; never merge them into one number. The reference holds no personal data and never takes a person's values: it does not say whether a person's own result is normal, and it is not medical advice. A person who wants their own report read against these ranges adds it on bloodwork.md; here, bloodwork-add-a-report adds it.
 
 ## Available tools
 
