@@ -1,0 +1,19 @@
+{
+  "name": "ultrathink",
+  "displayName": "Ultrathink",
+  "version": "1.0.0",
+  "description": "Notes that work things out: money, dates, splits and plans, worked out exactly in a doc you can open and share.",
+  "author": {
+    "name": "system operator",
+    "url": "https://systemoperator.com"
+  },
+  "homepage": "https://ultrathink.com",
+  "repository": "https://github.com/systemoperators/claude-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://ultrathink.com/privacy",
+  "keywords": [
+    "ultrathink",
+    "productivity",
+    "mcp"
+  ]
+}
