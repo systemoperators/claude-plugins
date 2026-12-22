@@ -1,6 +1,6 @@
 ---
 name: jarkeeper-aso-audit
-description: "An App Store listing audit with jarkeeper: the name, subtitle, keyword field, description, screenshots and ratings checked against the App Store's limits and the app's own ranks, one fix for each, the fixes jarkeeper can draft left on To Do. Use when the person asks to audit or review their App Store listing, for an ASO audit, why their page does not convert, or what to fix first on their product page."
+description: "An App Store listing audit with jarkeeper: the name, subtitle, keyword field, description, screenshots and ratings checked against the App Store's limits and the app's own ranks, with one fix for each. Use when the person asks to audit or review their App Store listing, for an ASO audit, why their page does not convert, or what to fix first on their product page."
 ---
 
 # Audit an App Store listing
@@ -20,8 +20,8 @@ An audit ends in a short list: one fix per field, the strongest first, each with
 - Keyword field (100 characters): single words, commas and no spaces, no word already in the name or subtitle (jarkeeper-keywords).
 - Description: App Store search does not read it, people and web crawlers do. The first sentence names the app and says what it does.
 - Screenshots: the first two are what most people see. The everyday thing a buyer recognises first, every slot filled on the main device, each language with its own set (jarkeeper-screenshots).
-- Ratings: few ratings or an unanswered low one weighs on the page (jarkeeper-review-replies).
+- Ratings: few ratings or an unanswered low one weighs on the page (jarkeeper-ratings).
 
-## Leaving the fixes
+## Making the fixes
 
-With Read and Draft, propose_listing_text leaves new keywords, a subtitle, a description, what's new or promotional text on To Do, where they wait for approval. Approved, they go into App Store Connect as a draft on the version being prepared, and nothing is submitted. The name is said in words: no tool drafts it. Promotional text changes without a new version; everything else waits for the next one. Once the version ships, each fix is a dated change and get_change_result reads it a week later.
+Give each fix as finished words the person can paste into App Store Connect; no tool here writes to the App Store. Promotional text changes without a new version; everything else waits for the next one. A week after the version goes live, get_app_numbers against the days before shows whether the number each fix was meant to move did.

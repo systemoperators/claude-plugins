@@ -1,6 +1,17 @@
 # Convertfile
 
-Convertfile turns a file into the version you need. Drop a picture or a sound in the chat, or give its web address, and Convertfile converts it on its server and answers a download link; both files are deleted after a day. Up to 50 MB a file, no account needed. Ask what a format is and whether Convertfile opens or makes it. Ask how a conversion goes: what it keeps and what it loses, and the settings. Video and documents convert in the Convertfile app on your Mac, iPhone or iPad, where nothing is uploaded.
+Convert a picture or a sound file with Claude, and learn how any conversion goes in the Convertfile app on your Mac, iPhone or iPad.
+
+Try asking:
+• Convert this photo to a JPG.
+• What do I lose converting HEIC to JPG?
+• Can Convertfile open an MKV video?
+
+Claude converts pictures, sound and text on Convertfile's server and gives you a download link. Both files are deleted after a day.
+
+Conversions here are free. In the app, images, audio and fonts are free, and after 10 videos and 10 documents you need Convertfile Pro, a single payment.
+
+You need no account. Ask Claude to convert a file, then drop it on the page it gives you or share its web address. Video and documents convert in the free Convertfile app.
 
 ## What the plugin holds
 

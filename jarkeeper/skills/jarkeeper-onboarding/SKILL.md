@@ -1,11 +1,11 @@
 ---
 name: jarkeeper-onboarding
-description: "jarkeeper for someone new: every App Store change as a dated experiment, read a week later against a country it did not touch, from Apple's own numbers; where it lives, connecting it, and what Read Only and Read and Draft allow. Use when the person first connects jarkeeper, asks what it can do, or wants App Store analytics or ASO measured for their apps."
+description: "jarkeeper for someone new: every app's App Store numbers on one page, where each app ranks in App Store search and who ranks above it, from Apple's own reports; where it lives, connecting it, and what Read Only and Read and Track allow. Use when the person first connects jarkeeper, asks what it can do, or wants App Store analytics or ASO for their apps."
 ---
 
 # Start with jarkeeper
 
-jarkeeper reads App Store Connect and turns every keyword field, subtitle, screenshot set, language, price and release into a dated change. A week later it answers whether it worked: before, after, a country the person did not touch as the comparison, and whether the move beats a normal week for that app. Every app on one page, with no SDK and no cut of revenue. It is free for the person's own apps.
+jarkeeper reads App Store Connect every night and puts every app on one page: downloads, sales, countries, sources, subscriptions and reviews, each against the period before. It also searches the App Store for the person's keywords every night, so it says where each app ranks, what moved and who ranks above it. No SDK and no cut of revenue. It is free for the person's own apps.
 
 ## The apps
 
@@ -16,7 +16,7 @@ Give the person these links when they ask where to find it. It has no price list
 
 ## Connecting
 
-Call list_apps. The first call connects jarkeeper: the person signs in with Apple on jarkeeper's page and chooses Read Only or Read and Draft. Then name their apps, with the App Store account each is in.
+Call list_apps. The first call connects jarkeeper: the person signs in with Apple on jarkeeper's page and chooses Read Only or Read and Track. Then name their apps, with the App Store account each is in.
 
 When it answers that there are no apps yet, their App Store account is not connected yet. Do not stop there: what the App Store shows anyone answers right away.
 
@@ -24,21 +24,20 @@ When it answers that there are no apps yet, their App Store account is not conne
 2. get_store_listing for the app they care most about: say the two or three checks that stand out, as figures against the App Store's limits.
 3. search_store for the word that app should be found by, with the app: where it stands today and who comes first.
 
-Then say what connecting adds: downloads, sales, every past change and whether it worked. They connect at the link those answers carry, jarkeeper.com/connect, with an App Store Connect API key, in about two minutes. A key never goes in the chat.
+Then say what connecting adds: downloads, sales, subscribers, reviews and where each app ranks. They connect at the link those answers carry, jarkeeper.com/connect, with an App Store Connect API key, in about two minutes. A key never goes in the chat.
 
-Read Only reads every app's numbers, changes, reviews, keywords and To Do, and changes nothing. Read and Draft also lets you:
+Read Only reads every app's numbers, reviews, keywords and competitors, and changes nothing. Read and Track also lets you:
 
-- record a change they made outside the App Store (log_change)
+- add or remove a keyword jarkeeper tracks for them (track_keyword, stop_tracking_keyword)
 - follow or stop following a competitor (follow_app, unfollow_app)
-- leave a review reply, listing words or an experiment on To Do, where it waits for them (propose_review_reply, propose_listing_text, propose_experiment)
 
 To switch, they connect jarkeeper again and choose the other. No tool asks first, and nothing here sends anything to the App Store.
 
 ## First things to try
 
 - "How did my apps do this week?"
-- "Did my last keyword change work?"
+- "Where do I rank for my keywords, and what moved?"
 - "Which reviews are waiting for a reply?"
 - Before connecting: "Check my App Store listing", "Where do I rank for markdown editor in Germany?"
 
-Follow jarkeeper-apps for the work itself and jarkeeper-weekly-review for a weekly review. jarkeeper-change-result, jarkeeper-keywords, jarkeeper-release, jarkeeper-localization, jarkeeper-aso-audit, jarkeeper-screenshots, jarkeeper-review-replies, jarkeeper-pricing, jarkeeper-search-ads, jarkeeper-new-app and jarkeeper-submission-check walk the usual App Store jobs.
+Follow jarkeeper-apps for the work itself and jarkeeper-weekly-review for a weekly review. jarkeeper-keywords, jarkeeper-launch-week, jarkeeper-localization, jarkeeper-aso-audit, jarkeeper-screenshots, jarkeeper-ratings, jarkeeper-pricing, jarkeeper-new-app and jarkeeper-submission-check walk the usual App Store jobs.

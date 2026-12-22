@@ -1,6 +1,17 @@
 # Ultrathink
 
-Ultrathink works out numbers, dates, money and plans exactly. Ask it to split a bill with a tip, count the days left in the Schengen area, work out a loan or a raise after tax, find a meeting time across time zones, or plan a project by weeks. Each answer comes line by line, the way a note reads. Keep it as a doc with a link that opens on ultrathink.com, change a number there and every answer follows, then share it with others to view, fill in or edit. No account is needed.
+Ask Claude to work out money, dates and plans exactly, line by line, and keep the answer as a doc you can open, change and share.
+
+Try asking:
+• How much does each of us pay for a $186 dinner with a 20% tip, split four ways?
+• I was in the Schengen area from October 1 to November 15. How many days do I have left?
+• When can I call Kenji in Tokyo from Warsaw?
+
+Claude can save the answer as a doc on ultrathink.com, where you change a number and every answer follows. It asks you before it shares a doc with anyone.
+
+Everything is free.
+
+You need no app and no account. Add Ultrathink, then ask a question with numbers or dates in it.
 
 ## What the plugin holds
 

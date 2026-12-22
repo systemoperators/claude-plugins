@@ -18,7 +18,7 @@ Basic Docs is made and run by System Operator LLC. There is no account and no si
 
 - The person's question is not sent to Basic Docs, only the words the assistant searches with.
 - When a form is filled from the chat, the answers travel in the link, after the # sign. The browser reads them there and does not send them; the server keeps none of them.
-- A PDF dropped in the chat is kept 24 hours for its link, then deleted.
+- A PDF the assistant passes to a tool is kept 24 hours for its link, then deleted.
 - Social Security numbers, passport numbers and other numbers that identify a person, and signatures, are never filled from the chat: they are typed and signed on the page.
 - Each use of a tool is counted (which assistant, when, how long, whether it worked), with no account, no name and no answers.
 - What the tools answer becomes part of the conversation, kept under the assistant's own policy.

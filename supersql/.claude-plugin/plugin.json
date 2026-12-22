@@ -1,8 +1,8 @@
 {
   "name": "supersql",
   "displayName": "Supersql",
-  "version": "1.1.1",
-  "description": "SQL checked, laid out, moved between databases, traced and explained, for any of twenty databases; data files queried, joined and converted; rows drawn as a chart.",
+  "version": "1.1.2",
+  "description": "Check, tidy, translate and explain SQL with Claude, for Postgres, MySQL, SQLite and more. Add a CSV, Excel or Parquet file and ask questions about it.\n\nTry asking:\n• Is there anything wrong with this query?\n• Move this MySQL schema to Postgres.\n• Why is this query slow? Here is the EXPLAIN.\n\nClaude can also turn a file into another format, with a download link. It never changes a database or asks for a password, and a file added without an account is deleted after 24 hours.\n\nEverything here is free. Supersql Pro, a single payment, adds more databases in the Supersql app.\n\nYou need no account. Paste a query and ask. For your own databases, use the Supersql app on your Mac.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"

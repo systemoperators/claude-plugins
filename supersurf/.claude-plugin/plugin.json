@@ -1,8 +1,8 @@
 {
   "name": "supersurf",
   "displayName": "Supersurf",
-  "version": "1.2.1",
-  "description": "Where and when to surf: forecasts, tides, spots and surf schools.",
+  "version": "1.2.2",
+  "description": "Ask Claude where and when to surf, how the waves, wind and tide look at a spot, and where to take a lesson or rent a board. It covers more than 2,000 surf spots in 46 countries.\n\nTry asking:\n• Where should I surf tomorrow morning near Lisbon?\n• How is the surf at Ericeira this week?\n• When is low tide at Supertubos tomorrow?\n\nClaude only reads the forecasts. Each answer says which forecast model it comes from and when it was made.\n\nEverything here is free, with no account.\n\nYou need nothing to start: ask about a town or a spot by its name. The free Supersurf app for iPhone keeps your own spots, and with Supersurf Pro rings at dawn when the surf will be good.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"

@@ -1,10 +1,17 @@
 # Folder
 
-Folder is a new place for your files, on the web at folder.dev and in Finder and the Files app. Save a summary of a chat, a plan or a file you upload, then find, read and edit it in any later chat. It starts empty: it does not read your computer, Google Drive or Dropbox.
+Keep files from your chats in Folder, then find, read and edit them in any later chat. They show in Finder, the Files app and at folder.dev. Folder starts empty and does not read your computer.
 
-Every change is a new version in the file's history, so any of it can be put back. Make a share link for any file; Claude asks you before a link reaches anyone. Nothing is deleted or moved.
+Try asking:
+• What does my plan.md say about the launch?
+• Can you save a summary of this chat in my notes folder?
+• Where is the invoice from September?
 
-Sign in with Apple or Google and choose which folders Claude can use, and whether it may change them. New to Folder? Start without an account: a folder for 24 hours, kept any time with Apple or Google.
+Claude can also put back an old version, make a share link, publish a website or sell a file. It asks you before anything reaches other people, and it never deletes a file.
+
+Folder is free to start. Folder Pro, a subscription, adds more space and your own domain.
+
+Connect Folder in Claude and sign in with Apple or Google, or choose Try Without an Account for a folder that lasts 24 hours. Then tick the folders Claude may use.
 
 ## What the plugin holds
 

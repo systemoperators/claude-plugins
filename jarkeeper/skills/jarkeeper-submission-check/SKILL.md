@@ -32,4 +32,4 @@ Most refusals are a missing field Apple names only at the last click. Walk the l
 
 ## After it is sent
 
-jarkeeper records the release when it goes live; jarkeeper-release says what to log and when its result is due.
+get_version_status says where it stands. Once it is live, jarkeeper-launch-week covers the first days and the read a week later.

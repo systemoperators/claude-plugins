@@ -1,6 +1,17 @@
 # Superpass
 
-Superpass tells you where the chip is in your passport or ID card and how to hold your iPhone to read it, for 120 countries. Ask why your iPhone will not read your passport, or whether your country's ID card has a chip an iPhone can read. Every answer gives its source and how sure it is, and links the country's page on superpass.me. Nothing about you is asked for or kept, and there is no account. Reading the chip itself happens in the Superpass app on your iPhone.
+Ask Claude where the chip is in your passport or ID card, and how to hold your iPhone to read it, for 120 countries.
+
+Try asking:
+• Where is the chip in a German passport?
+• Why won't my iPhone read my Japanese passport?
+• Does the Dutch ID card have a chip my iPhone can read?
+
+Claude only answers from Superpass's research, with its source and how sure it is. It never reads your passport, and nothing about you is asked for or kept.
+
+Everything here is free, with no account.
+
+You need nothing to start: ask about your country. To read the chip itself, get the free Superpass app on an iPhone with iOS 27.
 
 ## What the plugin holds
 

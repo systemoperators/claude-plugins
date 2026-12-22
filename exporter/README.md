@@ -1,10 +1,17 @@
 # Exporter.dev
 
-Exporter writes your apps as Markdown files. Exporter for Mac writes to a folder on that Mac and has a command, exporter. Get it from the Mac App Store (https://apps.apple.com/app/id6741618455) or as a download from https://exporter.dev/download, unlocked with a license key bought there. Both export the same apps; in the App Store one you install the command by pasting one line from its Command Line card, and the downloaded one installs the command itself. It exports Apple Notes, Messages, Mail, Calendar, Reminders, Contacts, phone calls and voicemail, Voice Memos, Safari, Chrome, Screen Time, Wallet passes, Apple Books, Kindle, Podcasts and more. Exporter for iPhone (https://apps.apple.com/app/id6821963230) exports Apple Health (a file per day), Wallet transactions, Contacts, Calendar, Reminders and WhatsApp chats to a folder you pick in Files.
+Ask Claude about your Linear issues and Notion pages. With Exporter for Mac, Claude Code can also read your Apple Notes, iMessage, Apple Mail, Apple Calendar, Apple Reminders and more, saved as Markdown files on your Mac.
 
-The connector, Exporter's MCP server, reads Linear and Notion through Exporter Cloud: your Linear issues, projects and documents and your Notion pages and databases. They stay in sync within a minute of each edit, with every earlier version kept. Claude can search them, read any file, list what changed since a day you name, and show what a file said before. It sees only the workspaces you tick when you connect. It reads, and two tools do more. send_feedback sends a short note to the people who make Exporter when you ask or when a tool could not do what you asked. buy_exporter, when you ask to buy Exporter for Mac, gives today's price and a checkout link; nothing is charged until you pay on that page. Remove its access on exporter.dev at any time.
+Try asking:
+• What changed in Linear today?
+• What did our roadmap page in Notion say last week?
+• What did I write in Apple Notes about the trip?
 
-The connector does not read a Mac's apps or the iPhone's files: they stay in their folders. The plugin has a skill for each app, and the skills show Claude Code on the same Mac what to do. It runs the exporter command you installed from the Mac app and reads the Markdown files in the export folder, or in iCloud Drive › Exporter for the iPhone's files. The plugin itself installs no command.
+Claude only reads. Nothing in your apps, Linear or Notion is changed or deleted.
+
+Each app exports free up to a limit, and unlocking it is a single payment. Linear and Notion are a subscription after a free week.
+
+For your Apple apps, get Exporter for Mac or Exporter for iPhone from the App Store. For Linear and Notion, choose Add a Source at exporter.dev, then connect Exporter in Claude and tick your workspaces.
 
 ## What the plugin holds
 

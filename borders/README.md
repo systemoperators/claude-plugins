@@ -1,6 +1,17 @@
 # Borders.me
 
-Borders.me tells you how long the wait is at a land border crossing or an airport's passport control, from the border agencies' own numbers and drivers' phones. Ask how long the line is at Medyka now, or when the wait is usually shortest at San Ysidro on Saturday. Tell it when you need to be through, and it says when to join the line. It also ranks the crossings into a country by the drive from your town plus the wait. Every number says who made it and when. No account is needed.
+Ask Claude how long the line is at a land border crossing or an airport's passport control, now or at any hour of the week. It covers the U.S. borders, Ukraine's borders with the EU and Moldova, and Hong Kong.
+
+Try asking:
+• How long is the line at Medyka now?
+• When is the wait shortest at San Ysidro on Saturday?
+• Which crossing into Ukraine is fastest from Rzeszów right now?
+
+Claude only reads the waits, from the border agencies' own numbers and drivers' phones. Every number says who made it and when.
+
+Everything here is free, with no account.
+
+You need nothing to start: ask about a crossing by its name or a town near it. The free Borders app for iPhone also shows your wait on the Lock Screen while you stand in line.
 
 ## What the plugin holds
 

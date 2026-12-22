@@ -1,6 +1,17 @@
 # Supersql
 
-Supersql reads SQL with the parser its Mac app uses, for Postgres, MySQL, SQLite, DuckDB, SQL Server, BigQuery, Snowflake and more. It finds the mistakes in a query with their line and column, and lays a query out one clause to a line. It moves a query or a whole schema dump to another database, and says what changed beyond the words, such as an unsigned number widened or an ENUM kept as a check. It traces where each column of a result comes from, compares two versions of a query clause by clause, and reads a pasted EXPLAIN to name the slowest step and what to fix. Add a CSV, Excel, Parquet, JSON, SQLite or DuckDB file and ask about it: Supersql queries it with DuckDB, joins it with your other files and finds the links between them. It turns a file or a result into another format, with a download link. It draws rows as a chart, picked as the Supersql app picks one. A sample shop database is there to try. No account is needed, and a file added without one is deleted after 24 hours. Supersql never asks for a database password in the chat: your own databases are reached through the Supersql app on your Mac.
+Check, tidy, translate and explain SQL with Claude, for Postgres, MySQL, SQLite and more. Add a CSV, Excel or Parquet file and ask questions about it.
+
+Try asking:
+• Is there anything wrong with this query?
+• Move this MySQL schema to Postgres.
+• Why is this query slow? Here is the EXPLAIN.
+
+Claude can also turn a file into another format, with a download link. It never changes a database or asks for a password, and a file added without an account is deleted after 24 hours.
+
+Everything here is free. Supersql Pro, a single payment, adds more databases in the Supersql app.
+
+You need no account. Paste a query and ask. For your own databases, use the Supersql app on your Mac.
 
 ## What the plugin holds
 

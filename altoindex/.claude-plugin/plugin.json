@@ -1,7 +1,7 @@
 {
   "name": "altoindex",
-  "version": "2.1.0",
-  "description": "Read what Alto Index exports from your Mac: Apple Notes, Reminders, Calendar, Messages, Mail, Contacts, Safari, Voice Memos and more, as Markdown files on your Mac.",
+  "version": "2.1.1",
+  "description": "Ask Claude about your Apple Notes, iMessage, Apple Mail, Apple Calendar, Apple Reminders, Contacts, Safari and more. Alto Index copies them into a folder on your Mac as files Claude can read.\n\nTry asking:\n• What did I write about the move in my notes?\n• What do I have today?\n• What did Sam and I talk about this month?\n\nClaude only reads here. Alto Index never changes your Apple apps.\n\nContacts, Voice Memos, Screen Time, Podcasts and Bear are free in full. The other apps are free to try, then a single payment unlocks the rest.\n\nYou need the Alto Index app on a Mac with macOS 15 or later. Install it, choose where the files go and connect your apps, then ask Claude in Claude Code or Cowork.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"

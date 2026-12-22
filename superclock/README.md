@@ -1,12 +1,17 @@
 # Superclock
 
-Superclock is an iPhone alarm app on Apple's AlarmKit. It rings like Clock and knows your day like Calendar.
+Ask Claude to set alarms and timers on your iPhone, limit your time in apps, or have Superclock phone you to wake you up.
 
-Ask Claude to set or move an alarm, and it is on your iPhone in seconds, with Undo. Set an alarm for any date, name it, move it, pause it or remove it, start a timer on your phone, and limit your time in apps. Every change says who made it, removing an alarm always asks you first, and a notification with Undo tells you when an assistant changed one.
+Try asking:
+• What alarms do I have tomorrow?
+• Can you wake me at 6:45 on weekdays?
+• Can you call me if I sleep through my 7:00 alarm?
 
-It needs the Superclock app on your iPhone: sign in with Apple in Settings under Account, then connect here with the same Apple ID. Your alarms stay on your phone, and you choose which kinds of alarms go up, with a switch for each in Settings under Account.
+Claude can also move, pause or remove an alarm, and every change has Undo. It asks you before it removes, stops or undoes anything.
 
-A limit made here counts once you pick its apps in Superclock on your iPhone. It cannot read your calendar, and it does not change the alarms in Apple's Clock.
+Alarms, timers, limits and your first three calls are free. More calls, calls to someone else and alarm colors need Superclock Pro, a single payment.
+
+You need the free Superclock app on your iPhone. Install it, then sign in with Apple in Settings, Account, using the same Apple ID as here. Calls reach US numbers for now.
 
 ## What the plugin holds
 

@@ -1,8 +1,8 @@
 {
   "name": "convertfile",
   "displayName": "Convertfile",
-  "version": "1.4.1",
-  "description": "Convert a picture, a sound or a text file, and learn how any conversion goes in the Convertfile app.",
+  "version": "1.4.2",
+  "description": "Convert a picture or a sound file with Claude, and learn how any conversion goes in the Convertfile app on your Mac, iPhone or iPad.\n\nTry asking:\n• Convert this photo to a JPG.\n• What do I lose converting HEIC to JPG?\n• Can Convertfile open an MKV video?\n\nClaude converts pictures, sound and text on Convertfile's server and gives you a download link. Both files are deleted after a day.\n\nConversions here are free. In the app, images, audio and fonts are free, and after 10 videos and 10 documents you need Convertfile Pro, a single payment.\n\nYou need no account. Ask Claude to convert a file, then drop it on the page it gives you or share its web address. Video and documents convert in the free Convertfile app.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"

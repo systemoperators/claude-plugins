@@ -1,10 +1,15 @@
 # Bigmission
 
-The books, taxes and dates of a one-person company, kept for you. Bigmission reads your bank, Stripe and the App Store, files every row, checks the books against each statement to the cent, and puts what needs you on one list.
+Ask Claude about your one-person company's books: cash, profit and loss, money by product, taxes and dates. Bigmission keeps them from Mercury, Stripe and App Store Connect.
 
-Connect it here and ask: how the month is going and how much cash there is, what you paid someone and how each row is filed, the profit and loss of a month or a year, what each product brought in after fees and costs, which dates are coming up, whether you owe estimated tax, and whether your connections are syncing. Every answer is the number bigmission.com shows, with a link to the page.
+Try asking:
+• How is the month going, and how much cash is there?
+• Which of my products made money last month?
+• Do I owe estimated tax?
 
-Allow Read and File, and it also does what To Do asks: files rows, keeps the receipts you hand it and matches each to its row, answers the questions about your company, syncs your accounts, and takes a change back. Each shows in Activity as yours, with Undo. A Mercury update and locking a month ask you first. One connection can read several of your companies. It never moves money or connects an account.
+With Read and File, Claude can also file rows, keep receipts and take a change back. It asks you before it writes to Mercury or locks a month, and it never moves money.
+
+Sign in at bigmission.com and connect your accounts in Four Steps to Your Books. Then connect Bigmission in Claude and choose Read Only or Read and File.
 
 ## What the plugin holds
 

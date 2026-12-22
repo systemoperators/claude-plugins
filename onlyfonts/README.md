@@ -1,14 +1,17 @@
 # OnlyFonts
 
-OnlyFonts finds free fonts for whatever you are making and gives you the code to use them, from a catalog of thousands of free fonts.
+Ask Claude for free fonts and icons for whatever you are making, and get the code to use them on a website.
 
-Ask for a style, a mood or a use, like a warm serif for a bakery menu or a monospace for a code blog, and it searches the catalog by how the fonts look. Ask about one font to see its weights, its license, the languages it covers and the fonts that pair with it. Then ask for the CSS: one stylesheet link loads every family you picked from cdn.onlyfonts.ai, in the same css2 format as Google Fonts. It comes with the lines for Next.js and Tailwind CSS too.
+Try asking:
+• What warm serif would suit a bakery menu?
+• Can you give me the CSS to use Fraunces and Inter on my site?
+• Can you find me a settings icon as SVG?
 
-Ask for an icon, like a settings gear or a red trash can. It searches six open icon sets: Lucide, Heroicons, Material Symbols, Phosphor, Pierre and Tabler. Each icon comes as SVG in the color and style you want, with its license line.
+Every font and icon is free for any project, commercial too. Claude only finds them here: it cannot install a font.
 
-Every font is under the SIL Open Font License or the Apache License, and every icon under its set's open license, free for any project, commercial too. No account is needed.
+Everything here is free, with no account. OnlyFonts Pro, a single payment in the app, adds font sets and copying any glyph.
 
-Installing a font is the OnlyFonts app's job: it installs fonts on Mac, iPhone and iPad. Here it cannot install fonts, name the font in a picture, or sell paid fonts.
+You need nothing to start. To install fonts on your Mac, iPhone or iPad, get the free OnlyFonts app.
 
 ## What the plugin holds
 

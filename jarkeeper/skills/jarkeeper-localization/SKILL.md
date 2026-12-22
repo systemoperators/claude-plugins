@@ -1,6 +1,6 @@
 ---
 name: jarkeeper-localization
-description: "Which App Store languages to add, from jarkeeper's numbers by country: storefronts already converting on an English page, keyword fields that one storefront also searches, the listing and the app as two halves, and translated listing words left on To Do. Use when the person asks which languages to localize their app or App Store listing into, whether a translation is worth it, or how App Store localization affects keywords."
+description: "Which App Store languages to add, from jarkeeper's numbers by country: storefronts already converting on an English page, keyword fields that one storefront also searches, and the listing and the app as two halves. Use when the person asks which languages to localize their app or App Store listing into, whether a translation is worth it, or how App Store localization affects keywords."
 ---
 
 # Add a language
@@ -21,4 +21,4 @@ A language has two halves: the store listing and the app itself. Translating onl
 
 ## Writing it
 
-With Read and Draft, propose_listing_text leaves the translated keywords, description, release notes or promotional text for one language on To Do, where they wait for approval. Approved, they go into App Store Connect as a draft on the version being prepared. Once the version ships, jarkeeper records the new language as a change, and get_change_result reads it a week later.
+Write the translated subtitle, keywords, description and release notes for one language at a time, check its keywords with check_keyword_field, and give them to the person to paste into App Store Connect. A week after the version ships, get_app_numbers for that country, compared with the days before, shows whether page views and downloads moved there.

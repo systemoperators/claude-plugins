@@ -1,6 +1,15 @@
 # Basic Docs
 
-Basic Docs finds the official form for a task, such as a W-9, a US passport application or a Berlin address registration. It explains every box in the form's own words, with the agency's help quoted from its instructions, and says how to hand the form in, quoted from the agency with its link. It can also fill the form from what you said in the chat: you get a link to the form on basicdocs.app with your answers in place, where you check them, type the numbers that identify you, sign and download the PDF. Your answers travel in the link and are not kept. It also knows visas and other government procedures in 50 countries: who may apply, the documents, the fee and the steps with their forms, each in the government's own words with its link, and it puts the digital nomad visas side by side by the income they ask. It makes invoices, résumés and cover letters from what you said, as a PDF you check and download on basicdocs.app. It fills a PDF of your own, such as a lease or a school form: dropped in the chat, it comes back filled as a link kept 24 hours; or you drop it on basicdocs.app, where it is read and filled on your device. It opens a PDF on its signing page, where you draw your signature once and it is placed on every line that asks for it, in your browser. No account is needed.
+Find the official form you need and fill it in with Claude, box by box in the agency's own words. Ask about visas, or make an invoice or a résumé.
+
+Try asking:
+• Which form do I need to register my address in Berlin?
+• Help me fill out a W-9.
+• What does Spain's digital nomad visa ask for?
+
+Claude fills the form and gives you a link to check it, sign it and download the PDF on basicdocs.app. It never hands anything in, and nothing you say is kept.
+
+Basic Docs is free and needs no account or app. Ask Claude about a form to start.
 
 ## What the plugin holds
 
@@ -18,7 +27,7 @@ Basic Docs finds the official form for a task, such as a W-9, a US passport appl
   - basicdocs-visa-application: A visa or residence permit application with Basic Docs, start to finish: which one fits, the papers to gather, each official form filled, and how to hand it in, in the government's own words. Use when the person is applying for a visa or permit, or asks how to get one for a country.
   - basicdocs-visas: Visas and government procedures in the countries Basic Docs covers (a residence permit, registering an address, a tax number): who may apply, the documents, the fee and the steps with their forms in the government's own words, and digital nomad visas by the income they ask. Use when the person asks which visa lets them live, work or study in a country, what a visa or permit asks for, or where they could go on a remote income.
   - basicdocs-website: basicdocs.app in the browser, with no assistant and no account: official forms found, filled on their page and downloaded, any PDF form filled or signed, invoice, résumé and cover letter templates, digital nomad visas compared, and the Moving to Berlin checklist. Use when the person asks to fill a PDF form online, sign a PDF without uploading it, find an invoice or résumé template, or wants to do it themselves on the site.
-  - basicdocs-your-pdf: A PDF of the person's own (a lease, an application, a school or club form) filled from what they say in the chat. Use when the person wants a PDF they have filled in: one they dropped in the chat, or one on their computer.
+  - basicdocs-your-pdf: A PDF of the person's own (a lease, an application, a school or club form) filled from what they say in the chat. Use when the person wants a PDF they have filled in: a file they have on their computer or gave in the chat.
 
 ## Install
 

@@ -1,8 +1,8 @@
 {
   "name": "ultrathink",
   "displayName": "Ultrathink",
-  "version": "1.0.0",
-  "description": "Notes that work things out: money, dates, splits and plans, worked out exactly in a doc you can open and share.",
+  "version": "1.0.1",
+  "description": "Ask Claude to work out money, dates and plans exactly, line by line, and keep the answer as a doc you can open, change and share.\n\nTry asking:\n• How much does each of us pay for a $186 dinner with a 20% tip, split four ways?\n• I was in the Schengen area from October 1 to November 15. How many days do I have left?\n• When can I call Kenji in Tokyo from Warsaw?\n\nClaude can save the answer as a doc on ultrathink.com, where you change a number and every answer follows. It asks you before it shares a doc with anyone.\n\nEverything is free.\n\nYou need no app and no account. Add Ultrathink, then ask a question with numbers or dates in it.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"

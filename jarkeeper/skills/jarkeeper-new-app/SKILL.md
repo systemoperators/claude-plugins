@@ -23,4 +23,4 @@ Some choices here cannot be undone, so they come first.
 
 ## Before 1.0 ships
 
-Connect jarkeeper at jarkeeper.com/connect with an App Store Connect API key, so the first release, its languages and its keywords are dated changes from day one. Then jarkeeper-submission-check before sending it to review, and jarkeeper-release for the release itself.
+Connect jarkeeper at jarkeeper.com/connect with an App Store Connect API key, so its numbers and its ranks are kept from day one. Then jarkeeper-submission-check before sending it to review, and jarkeeper-launch-week for the release itself.

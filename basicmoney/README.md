@@ -1,6 +1,15 @@
 # Basic Money
 
-Basic Money converts bank, credit card and brokerage statement PDFs to Excel or CSV. It checks whether the transactions and opening balance come to the closing balance and shows any difference. The upload page also accepts PDFs locked with a password. You can convert statements and look up bank guides without an account. Conversion results expire after 24 hours. Sign in to open your Basic Money library. Statements you convert from a PDF attached in chat while signed in are saved to your library.
+Turn bank, credit card and brokerage statement PDFs into Excel or CSV with Claude, each one checked to add up. Signed in, ask about the statements in your Basic Money library too.
+
+Try asking:
+• Turn this statement into a spreadsheet.
+• Does my bank statement add up?
+• How do I download my statements from Chase?
+
+Claude only reads. It never asks for a bank password and cannot move money. A converted statement is deleted after 24 hours.
+
+Converting statements is free and needs no account. Ask Claude to convert one, then drop the PDF on the page it gives you. To keep statements, sign in on basicmoney.app.
 
 ## What the plugin holds
 

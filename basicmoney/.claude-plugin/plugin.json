@@ -1,8 +1,8 @@
 {
   "name": "basicmoney",
   "displayName": "Basic Money",
-  "version": "1.3.1",
-  "description": "Bank, card and brokerage statements to spreadsheets, each one checked to add up.",
+  "version": "1.3.2",
+  "description": "Turn bank, credit card and brokerage statement PDFs into Excel or CSV with Claude, each one checked to add up. Signed in, ask about the statements in your Basic Money library too.\n\nTry asking:\n• Turn this statement into a spreadsheet.\n• Does my bank statement add up?\n• How do I download my statements from Chase?\n\nClaude only reads. It never asks for a bank password and cannot move money. A converted statement is deleted after 24 hours.\n\nConverting statements is free and needs no account. Ask Claude to convert one, then drop the PDF on the page it gives you. To keep statements, sign in on basicmoney.app.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"

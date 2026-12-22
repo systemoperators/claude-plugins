@@ -1,6 +1,6 @@
 ---
 name: jarkeeper-keywords
-description: "App Store keywords, the name and the subtitle with jarkeeper: where the app ranks and what moved in search, competitors above it, the 100-character keyword field rules, what counts as evidence for a swap, and new words left on To Do for approval. Use when the person asks for ASO help, to improve App Store keywords, rewrite a subtitle for search, why their app does not rank, or what to drop from a full keyword field."
+description: "App Store keywords, the name and the subtitle with jarkeeper: where the app ranks and what moved in search, competitors above it, the 100-character keyword field rules, and what counts as evidence for a swap. Use when the person asks for ASO help, to improve App Store keywords, rewrite a subtitle for search, why their app does not rank, or what to drop from a full keyword field."
 ---
 
 # Keywords, name and subtitle
@@ -10,8 +10,10 @@ The name carries the most weight in App Store search, then the subtitle, then th
 ## Look first
 
 - list_keywords gives where the app ranks and what moved, for the iPhone store, or the Mac's with mac, over the days asked.
-- list_competitors gives who ranks above them, in the App Store's own words.
+- list_competitors gives who ranks above them, in the App Store's own words; compare_keywords sets one of them against the app, search by search.
+- check_keyword_field checks one language's field as Apple and the store read it: its length, spaces after commas, words the name or subtitle carry, and words repeated. It also says where another of the app's languages carries a word in a store that searches both.
 - get_app_numbers gives the funnel the change should move, such as impressions to page views.
+- A word the app is not tracked on has no rank yet: search_store answers it once today, and track_keyword has it searched every night from the next one.
 
 ## What counts as evidence for a swap
 
@@ -26,8 +28,8 @@ The name carries the most weight in App Store search, then the subtitle, then th
 - A word already in the name or subtitle is indexed; repeating it in the field wastes room.
 - Apple builds phrases from single words, so buy words, not phrases.
 - Changing the subtitle means recomputing the field: words it stops covering come back, words it starts covering leave.
-- These fields change only with a new version, so the result is read from the release (jarkeeper-change-result).
+- These fields change only with a new version, so the result is read from the day the version goes live.
 
 ## Writing it
 
-With Read and Draft, propose_listing_text leaves the new keywords or subtitle, with why, on To Do for one language, where they wait for the person's approval. Approved, they go into App Store Connect as a draft on the version being prepared. Nothing is submitted for review, and no tool changes the live listing.
+Check the new field with check_keyword_field and keywords set to it, then give the person the finished line with why each word is in it. They paste it into App Store Connect on the version being prepared: no tool here writes to the App Store. Track the new words with track_keyword (Read and Track) before the version ships, so list_keywords shows each one's rank before and after.

@@ -1,16 +1,17 @@
 # Basic Music
 
-Basic Music helps you play guitar, ukulele, bass, mandolin, banjo and piano, with the same chord engine as the Basic Music app.
+Ask Claude how to play any chord on guitar, ukulele, bass, mandolin, banjo or piano, find the easiest way through a song, tune your instrument and keep time.
 
-Ask how to play a chord and see every chord for your instrument with the easiest fingers. Tap one to hear it.
+Try asking:
+• How do I play Am, F, C and G on ukulele?
+• What capo makes Bb, F, Gm and Eb easy on guitar?
+• How do I tune a ukulele?
 
-Give a song's chords and see the easiest way through it: where to put a capo, easier versions of hard chords, the finger that stays down and where the next one goes. Move a song to any key, or ask what a shape is called.
+Tap a chord to hear it, or start a strum or a metronome. Claude only answers here: it saves nothing and changes nothing.
 
-Ask how to tune an instrument and hear each string's note: guitar, ukulele, bass, violin, viola, cello, mandolin, banjo, kalimba and more, with the usual tunings for each.
+Everything here is free. Basic Music Pro, a single payment in the app, adds the practice path and the whole band in Beats.
 
-Learn a strumming pattern and hear it played on your chords, start a metronome with an accented first beat, or play one of 20 songs old enough to belong to everyone, with their words and chords, easiest first.
-
-No account, no ads. Every answer links to basicmusic.app and to the Basic Music app for iPhone and iPad, whose tuner hears the string you play.
+You need nothing to start: no account, no app. For a tuner that hears your strings, get the free Basic Music app for iPhone, iPad or Mac.
 
 ## What the plugin holds
 

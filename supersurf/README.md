@@ -1,6 +1,17 @@
 # Supersurf
 
-Supersurf tells you where and when to surf, at 2,435 surf spots in 46 countries. Ask where the surf is best tomorrow morning near a town, or how the waves and wind look at a spot this week. Ask when the tide is low, or where to take a lesson or rent a board. Each answer gives the wave height, the period and the wind in plain words. It says which forecast model the numbers come from and when they were made. No account is needed.
+Ask Claude where and when to surf, how the waves, wind and tide look at a spot, and where to take a lesson or rent a board. It covers more than 2,000 surf spots in 46 countries.
+
+Try asking:
+• Where should I surf tomorrow morning near Lisbon?
+• How is the surf at Ericeira this week?
+• When is low tide at Supertubos tomorrow?
+
+Claude only reads the forecasts. Each answer says which forecast model it comes from and when it was made.
+
+Everything here is free, with no account.
+
+You need nothing to start: ask about a town or a spot by its name. The free Supersurf app for iPhone keeps your own spots, and with Supersurf Pro rings at dawn when the surf will be good.
 
 ## What the plugin holds
 

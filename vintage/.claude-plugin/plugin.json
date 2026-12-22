@@ -2,7 +2,7 @@
   "name": "vintage",
   "displayName": "Vintage",
   "version": "1.0.0",
-  "description": "See which Claude Code sessions on your Macs wait for you, what they asked, and answer them; each Claude account's room and each Mac's load.",
+  "description": "Vintage shows the Claude Code sessions running on your Macs, from Claude on the web or your phone.\n\nAsk what waits for you: the sessions that stopped with a question come first, with the answers they offer, then the ones that finished their turn, longest wait first. Answer one from the chat; Vintage asks you first, then types the answer into the session's own tab.\n\nSee what every session is doing, its context size and what a step would cost on the API. Pause a busy session to free the Mac, and resume it later.\n\nSee each Claude account's room for the next five hours and the week, which one to use next, and which Mac is calmest.\n\nYour sessions stay on your Mac. The free Vintage app for Mac answers each request; the server passes it along and keeps nothing it says.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"

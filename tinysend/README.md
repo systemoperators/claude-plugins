@@ -1,6 +1,17 @@
 # Tinysend
 
-Read how your newsletter issues did, who subscribed and who opened. Turn notes into a draft, change it, and send it when you ask: tinysend asks before every send, every new subscriber and every removal, and a sent email cannot be taken back.
+Ask Claude how your newsletter is doing, turn your notes into the next issue, and send it to your readers when you are ready.
+
+Try asking:
+• How did my last issue do?
+• How many people joined my newsletter this month?
+• Is jane@example.com on my list?
+
+Claude can also start a newsletter, edit a draft and add or import subscribers. It asks you before it sends an issue, adds, imports or removes subscribers, or deletes a draft.
+
+Starting is free, with a set number of emails. Paid plans send more each month.
+
+You need a Tinysend account. Connect Tinysend, sign in or choose Create an account, then choose Authorize.
 
 ## What the plugin holds
 

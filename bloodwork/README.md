@@ -1,6 +1,17 @@
 # Bloodwork
 
-Bloodwork keeps the blood test reports you add, each value with the range and flag your lab printed on that report. With this plugin, Claude can go through your latest report, compare two of them, tell you how one of your values changed and what your lab flagged, and get a page ready for your doctor. It can also look up any marker: what it measures, the ranges named labs publish for it by sex and age, the tests in a panel, and the tests followed for a condition. To add a report, Claude gives you a private link to a page of Bloodwork's where you choose the PDF; the link works for an hour. No tool changes or deletes a report. Bloodwork is not a medical device and gives no medical advice.
+Ask Claude about your blood test reports: what your lab flagged, how a value changed over time, and what a marker measures.
+
+Try asking:
+• Go through my latest blood test.
+• How has my ferritin changed?
+• What changed since last time?
+
+Claude reads your results with your lab's own ranges, and can add a report through a private link. It never changes or deletes one, and gives no medical advice.
+
+Your first 3 reports are free. More come in packs in the Bloodwork iPhone app, and reading your results stays free.
+
+You need a Bloodwork account; connecting opens its sign-in. Then ask Claude to add a report and choose your lab's PDF on the page it opens.
 
 ## What the plugin holds
 

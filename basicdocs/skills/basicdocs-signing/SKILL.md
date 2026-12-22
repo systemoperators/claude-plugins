@@ -9,7 +9,7 @@ A signature is only ever drawn by the person on the signing page: never describe
 
 ## Sign it
 
-Call sign_pdf with the link fill_pdf answered, or with the PDF dropped in the chat. It answers a link to the signing page with the PDF open, and how many places the PDF asks for a signature. With no PDF, it answers the signing page, where the person drops theirs.
+Call sign_pdf with the link fill_pdf answered, or with the PDF itself where the assistant can pass a file to a tool. It answers a link to the signing page with the PDF open, and how many places the PDF asks for a signature. With no PDF (Claude does not pass a file from the chat to a tool), it answers the signing page, where the person drops theirs.
 
 On that page the person draws their signature once and it is placed on each line. The signed PDF is made in their browser and downloaded; the signature is never sent to Basic Docs. A link to a PDF from the chat opens for 24 hours.
 

@@ -1,8 +1,8 @@
 {
   "name": "wander-md",
   "displayName": "Wander.md",
-  "version": "0.5.1",
-  "description": "Save anything from a chat as a markdown note on wander.md, edit it there and publish it as a page.",
+  "version": "0.5.2",
+  "description": "Save what you make with Claude as a note in your own Wander vault, then find, read and edit your notes from any chat.\n\nTry asking:\n• What did I write about pricing?\n• Can you save a short summary of this chat as a note?\n• What changed in my notes this week?\n\nClaude can also edit a note, add an image, sort notes into folders and bring back an older version. It asks you before it publishes a note, takes it off the web or moves it to the trash.\n\nPublic vaults and one private vault are free. More private vaults and history older than a month need Wander Cloud Pro, a subscription.\n\nYou need no app. Connect Wander, then sign in with Apple or Google, or choose Try Without an Account. In the Wander app on Mac, iPhone or iPad, turn on Sync with Wander Cloud for a vault and Claude sees it too.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"

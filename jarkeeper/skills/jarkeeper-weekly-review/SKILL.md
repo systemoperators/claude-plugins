@@ -1,24 +1,23 @@
 ---
 name: jarkeeper-weekly-review
-description: "A weekly review of the person's apps from jarkeeper: what moved this week and why, which changes worked, what reviews and To Do ask of them, and the few things to do next. Use when the person asks for their weekly review, a summary of the week, or how their apps did this week."
+description: "A weekly review of the person's apps from jarkeeper: downloads and sales against the week before, which apps moved and where, what moved in App Store search, the low reviews with no reply, and the few things to do next. Use when the person asks for their weekly review, a summary of the week, or how their apps did this week."
 ---
 
 # Weekly review of my apps
 
-The review reads; it drafts nothing unless the person asks.
+The review reads; it changes nothing.
 
-1. list_todo: what jarkeeper already found. Keep each item's why and link.
-2. get_app_numbers with days 7, compare previous, split_by app, measures first_time_downloads, sales, proceeds, page_views and deletions: the week for every app against the week before.
-3. The two or three apps that moved most, up or down, by downloads or sales: get_app_summary for each, for its To Do item, its latest changes and its newest version's uptake.
-4. list_changes with days 14: for each change with a change_id, get_change_result. Keep the ones with a verdict; say the rest are still measuring and when they end.
-5. list_reviews with days 7, max_stars 2 and unanswered: the reviews waiting for a reply.
+1. get_app_numbers with days 7, compare previous, split_by app, measures first_time_downloads, sales, proceeds, page_views and deletions: the week for every app against the week before.
+2. The two or three apps that moved most, up or down, by downloads or sales: get_app_numbers for each, split_by source and then country, to say where the move came from. get_app_summary says how fast its newest version is taken.
+3. list_keywords with days 7: the searches that moved most, either way.
+4. list_reviews with days 7, max_stars 2 and unanswered: the reviews waiting for a reply.
 
 Then write the review, short, in this order:
 
 - The week in one line: downloads and sales for all apps against the week before.
-- What moved: each app that moved, by how much, and the reason jarkeeper gives (a change, a To Do finding). When no reason is given, say none is known; never guess one.
-- What worked and what did not: each change with a verdict, in its own words.
-- Waiting on them: the To Do items and the unanswered low reviews, each with its link.
+- What moved: each app that moved, by how much, and the source or country it came from. When the numbers do not say why, say none is known; never guess one.
+- In search: the ranks that rose or fell most.
+- Waiting on them: the low reviews with no reply, with the link.
 - Next: at most three things to do, each tied to one of the above.
 
-Every number is jarkeeper's, with its change against the week before. Apple's newest one to three days may still be filling in: say so when the last days look low. Offer to draft replies to the low reviews (propose_review_reply), only after the person says yes, and only when they connected jarkeeper with Read and Draft.
+Every number is jarkeeper's, with its change against the week before. Apple's newest one to three days may still be filling in: say so when the last days look low. Offer to write replies to the low reviews; the person posts them in App Store Connect.

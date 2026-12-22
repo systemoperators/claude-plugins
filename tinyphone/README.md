@@ -1,12 +1,17 @@
 # Tinyphone
 
-Tinyphone sets up a kid's or a parent's iPhone with a Mac, once, so the phone keeps only the apps you chose and can't undo it. After that, change it from anywhere.
+Tinyphone keeps only the apps you choose on a kid's or a parent's iPhone. Ask Claude to see or change any phone's mode, apps, websites and Apple settings, and to find a lost phone.
 
-Ask Claude what mode a phone is in, or put it in Kid, Essentials, Dumbphone or Easy. Make a mode of your own with just the apps, websites and Apple settings you want. Give a phone another mode for an hour, answer what it asked for, or add someone it can call. A lost phone can ring, and in Lost Mode you see where it is. Every change shows in the phone's History with who made it, and anything that removes or erases asks you first.
+Try asking:
+• What mode is Maya's phone in?
+• Put Maya's phone in Dumbphone mode for an hour.
+• Let Maya open wikipedia.org.
 
-It needs Tinyphone for Mac and one cable to set each phone up, once. The Tinyphone iPhone app is optional. With Wireless Changes on, a change reaches the phone in seconds. Any other phone takes it the next time it is plugged into your Mac. Tinyphone never reads messages or photos, and never where someone is, except a lost phone in Lost Mode, which says so on its own screen.
+Claude can change modes, apps, websites, settings, schedules and contacts. It asks you before it deletes, erases, restarts or updates a phone, removes a passcode, turns on Lost Mode or invites someone.
 
-It acts in your name. On the phones you manage, it can change modes, apps, websites, Apple settings, schedules and contacts. It can delete a mode, a schedule or a contact. It can lock, restart, shut down or update a phone, put it in Lost Mode, remove its passcode or Screen Time passcode, or erase it. It can invite someone to manage your family's phones by making a join link for you to send. Tinyphone sends nothing itself. It can send a note you write to the people who make Tinyphone, and give a link to buy Tinyphone Pro, but it never pays for anything. Every delete, erase, passcode removal, restart, shutdown, update, Lost Mode and invitation asks you first. Each says what would happen and gives a confirm code, and is done only after you say yes.
+One phone is free. More phones, your own modes, schedules and changes from anywhere, Claude included, need Tinyphone Pro, a single payment.
+
+You need Tinyphone for Mac from tinyphone.app, on macOS 27, and a cable to set up each phone once. Then connect Tinyphone in Claude and sign in with your Tinyphone account.
 
 ## What the plugin holds
 

@@ -1,6 +1,17 @@
 # Deepcalc
 
-Ask about your spreadsheets in Deepcalc and get answers from the actual cells: what a model assumes, whether a total leaves out a row, what happens to cash if growth changes. Claude reads your workbooks, runs the same checks as the Check tab in Deepcalc, and tries numbers on a copy without writing anything. Give it an .xlsx or .csv and it opens it as a private workbook. When it changes cells, the changes go on a branch of their own, never into the workbook itself: you keep them or not in Changes, on the web or in Deepcalc for Mac. Keeping a branch, deleting one and publishing ask you first, every time. It also reads public datasets with no sign-in: the World Bank's GDP, population, life expectancy, inflation and CO2 for every country, plus currencies, US states and US sales tax. Every number comes with its source.
+Ask Claude about your Deepcalc spreadsheets and get answers from the actual cells. Look up GDP, population and other public numbers for any country too.
+
+Try asking:
+• Check my budget spreadsheet for mistakes.
+• What if churn were 5% in my plan?
+• Compare Poland's GDP with Ukraine's since 1991.
+
+Claude can open an Excel or CSV file and change cells. Its changes wait on a copy until you keep them, and it asks you before it keeps, deletes or publishes anything.
+
+Public numbers need no account. A free account holds 100 workbooks, and paid plans hold more.
+
+You need a free Deepcalc account for your own spreadsheets. Connect Deepcalc in Claude and sign in, then ask about a workbook.
 
 ## What the plugin holds
 

@@ -1,13 +1,13 @@
 {
   "name": "jarkeeper",
   "displayName": "jarkeeper",
-  "version": "0.5.0",
-  "description": "Ask how your App Store apps are doing and whether your last change worked, from Apple's own numbers in jarkeeper.",
+  "version": "0.6.1",
+  "description": "Ask Claude how your App Store apps are doing: downloads, sales, subscriptions and reviews, and where each app ranks in App Store search, from Apple's own numbers.\n\nTry asking:\n• How did my apps do this week?\n• Which reviews are waiting for a reply?\n• Where does my app rank for \"markdown editor\" in Germany?\n\nWith Read and Track, Claude can also track a keyword or follow a competitor. It never sends anything to the App Store.\n\njarkeeper is free for your own apps.\n\nConnect jarkeeper in Claude and sign in with Apple. Then add your App Store Connect key under Add an App Store Account at jarkeeper.com. Until then it can check any public listing.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"
   },
-  "homepage": "https://jarkeeper.com/docs/chatgpt-and-claude",
+  "homepage": "https://jarkeeper.com/docs/tools",
   "repository": "https://github.com/systemoperators/claude-plugins",
   "license": "MIT",
   "privacyPolicyUrl": "https://jarkeeper.com/privacy",
