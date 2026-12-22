@@ -1,6 +1,17 @@
 # Tinydot
 
-Write, edit, review and customize your tinydot sites with Claude. Every folder in the tinydot folder on your Mac (~/Library/CloudStorage/tinydot, from the tinydot app) is a site and every markdown file a page; a saved change publishes at once. Where that folder is not on the computer (Claude on the web or a phone, Cowork), the tinydot connector does the same work through tinydot's server.
+Make a website with Claude: write its pages, add images and files, and change its menus, colors and fonts. Your site lives at name.tinydot.com or at your own domain.
+
+Try asking:
+• Make me a website for my bakery.
+• What pages are on my site?
+• Write a page with our opening hours.
+
+A new page stays a draft until you say so. Claude asks you before it publishes, changes a live page, takes a page down or deletes anything.
+
+Sites at name.tinydot.com are free. Your own domain and private sites need tinydot Pro.
+
+You need a free tinydot account from tinydot.com. Connect tinydot in Claude, sign in, then ask for your first site.
 
 ## What the plugin holds
 
