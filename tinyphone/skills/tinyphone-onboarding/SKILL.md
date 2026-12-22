@@ -7,7 +7,7 @@ description: "Tinyphone for someone new: an iPhone that keeps only the apps they
 
 Tinyphone makes an iPhone keep only the apps the person picks. Two ways:
 
-- Their own iPhone, in a minute, with the Tinyphone app and no account: a mode pauses every other app with Apple's Screen Time (tinyphone-own-iphone).
+- Their own iPhone, in a minute, with the Tinyphone app and no account: it pauses every other app with Apple's Screen Time (tinyphone-own-iphone).
 - A kid's or a parent's iPhone, set up once with a Mac and a cable, so the apps not picked are gone and the phone cannot undo it. After that it changes from anywhere, here too.
 
 ## The apps

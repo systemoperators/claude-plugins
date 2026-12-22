@@ -1,8 +1,8 @@
 {
   "name": "tinyphone",
   "displayName": "Tinyphone",
-  "version": "1.4.1",
-  "description": "Tinyphone keeps only the apps you choose on a kid's or a parent's iPhone. Ask Claude to see or change any phone's mode, apps, websites and Apple settings, and to find a lost phone.\n\nTry asking:\n• What mode is Maya's phone in?\n• Put Maya's phone in Dumbphone mode for an hour.\n• Let Maya open wikipedia.org.\n\nClaude can change modes, apps, websites, settings, schedules and contacts. It asks you before it deletes, erases, restarts or updates a phone, removes a passcode, turns on Lost Mode or invites someone.\n\nOne phone is free. More phones, your own modes, schedules and changes from anywhere, Claude included, need Tinyphone Pro, a single payment.\n\nYou need Tinyphone for Mac from tinyphone.app, on macOS 27, and a cable to set up each phone once. Then connect Tinyphone in Claude and sign in with your Tinyphone account.",
+  "version": "1.4.2",
+  "description": "Tinyphone keeps only the apps you choose on a kid's or a parent's iPhone. Ask Claude to see or change any phone's mode, apps, websites and Apple settings, and to find a lost phone. Claude asks you before it deletes, erases, restarts or updates a phone, removes a passcode, turns on Lost Mode or invites someone. One phone is free; more phones and your own modes need Tinyphone Pro, a single payment. You need Tinyphone for Mac on macOS 27.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"
