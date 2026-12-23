@@ -10,7 +10,7 @@ Products in Bigmission has one table, By Product: a line per product with where 
 ## Giving costs to a product
 
 - Under the table, each payee whose costs no product carries yet gets a pick: the company, a product, or split by usage. The pick is kept for every row from that payee after.
-- Split by Usage divides a Cloudflare, Anthropic or PlanetScale bill so each product carries its share.
+- Split by Usage divides a Cloudflare or Anthropic bill so each product carries its share.
 - An ad network's charges: "Which app are these ads for?" on To Do, answered here with set_payee_product.
 
 ## A product's page

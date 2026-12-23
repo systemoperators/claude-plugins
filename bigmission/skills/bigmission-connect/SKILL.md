@@ -22,10 +22,8 @@ The first sync brings every row Mercury has. Mercury's monthly statements arrive
 ## Bills and work, split by product
 
 - Cloudflare: the account ID and a token that reads analytics, billing, tags and resources; each resource's cost lands on Products › Cloud Costs.
-- PlanetScale: the organization and a service token with read_invoices; a read-only Postgres address splits the bill by each schema's storage.
 - Anthropic: an admin key from the Claude Console; the AI cost per product, by workspace.
 - GitHub: one repository and a fine-grained token with read-only Contents; each product's share of the work from its commits.
-- Modal and Vercel: a token each, for their bills.
 
 ## In this chat
 
