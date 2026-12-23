@@ -32,6 +32,7 @@ Every item you name is a link: its title as a markdown link to the `link` in the
 
 ## Save and change
 
+- Reading is free. A change needs Outliner Pro on the Mac: without it the tool says so and nothing is changed.
 - create_apple_note takes a title and a body in markdown: checklists, lists, headings, tables and pictures all come through, and a picture may be a web address (the Mac fetches it). append_to_apple_note takes markdown the same way, at the end of a note or of @today. create_apple_reminder and create_apple_calendar_event take when in words ("tomorrow 9:00").
 - To change a few lines of a note, fetch it and send just those lines to update_apple_note_lines, each by its id from fetch with the text it had. To rewrite most of it, change only what was asked and send the whole markdown back to update_apple_note. Keep every line that stands for a picture, a drawing, a file, a table or a mention exactly as fetch showed it, or nothing is written.
 - Every change takes dry_run. Use it when the person has not said exactly what to change, and show them what it would do.

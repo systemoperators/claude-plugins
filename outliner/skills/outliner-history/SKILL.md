@@ -15,7 +15,7 @@ description: "Outliner's history and undo for Apple Notes, Reminders, Calendar a
 
 - It never opens or writes a locked note.
 - Pictures, tables and drawings stay as Apple Notes keeps them. A change that would drop one is refused, and nothing is written.
-- It changes things only when asked, or when an assistant asks in the ways allowed in Settings › AI.
+- It changes things only when asked, or when an assistant asks in the ways allowed in Settings › Claude.
 
 ## Through Outliner's tools
 

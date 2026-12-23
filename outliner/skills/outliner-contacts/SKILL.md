@@ -22,6 +22,8 @@ The person can ask:
 - create_apple_contacts_group: The person asks for a new group in Contacts.
 - delete_apple_contacts_group: The person asks to delete a group in Contacts. Its contacts stay, and it asks for a confirm code first. Asks first.
 
+Reading is free. A change needs Outliner Pro on the Mac: without it the tool says so and nothing is changed.
+
 ## What an item says
 
 Every item has id, kind, app, title, url (opens it on any device), updated_at and version; most have in (its folder, list or calendar), people, snippet and icon. Its own fields:

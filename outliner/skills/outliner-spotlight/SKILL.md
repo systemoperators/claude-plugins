@@ -18,7 +18,7 @@ Outliner stays where it is for the last two.
 
 ## People in Spotlight
 
-The people on the People tab are Spotlight results: typing a name shows the next time they meet and how many notes they share, and opens their card. Settings › Search › Spotlight › Show in Spotlight turns it off.
+The people on the People tab are Spotlight results: typing a name shows the next time they meet and how many notes they share, and opens their card. Settings › General › Search › People in Spotlight turns it off.
 
 ## Siri and Shortcuts
 

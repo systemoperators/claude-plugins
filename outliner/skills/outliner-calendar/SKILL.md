@@ -21,6 +21,8 @@ The person can ask:
 - delete_apple_calendar_event: The person asks to delete an event. Asks for a confirm code first. Asks first.
 - list_apple_calendars: The person asks which calendars they have, or which one to put an event in.
 
+Reading is free. A change needs Outliner Pro on the Mac: without it the tool says so and nothing is changed.
+
 ## What an item says
 
 Every item has id, kind, app, title, url (opens it on any device), updated_at and version; most have in (its folder, list or calendar), people, snippet and icon. Its own fields:

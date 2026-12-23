@@ -29,6 +29,8 @@ The person can ask:
 - list_apple_notes_tags: The person asks which tags their notes use, or how many notes carry one.
 - update_apple_notes_tag: The person asks to rename a tag in every note that carries it.
 
+Reading is free. A change needs Outliner Pro on the Mac: without it the tool says so and nothing is changed.
+
 ## Writing a note's text
 
 - A blank line is an empty line in the note, the gap the person sees in Notes. Put one wherever the note needs space between two blocks: a picture, its caption, a quote, a table, a heading. Leave none where two lines belong together. Two blank lines are two empty lines.

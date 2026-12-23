@@ -16,6 +16,8 @@ The person can ask:
 - send_apple_message: The person asks to send a message to someone. It asks for a confirm code first, then the message waits a few seconds (Settings, Wait Before Sending) and goes unless the person presses Stop. The answer says sent or stopped. Asks first.
 - list_apple_mail: The person asks for their recent mail, one person's mail, what is unread or flagged, or one mailbox.
 
+Reading is free. A change needs Outliner Pro on the Mac: without it the tool says so and nothing is changed.
+
 ## What an item says
 
 Every item has id, kind, app, title, url (opens it on any device), updated_at and version; most have in (its folder, list or calendar), people, snippet and icon. Its own fields:

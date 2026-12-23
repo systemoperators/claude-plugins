@@ -17,6 +17,8 @@ The person can ask:
 - restore_finder_file_version: The person asks to put a file back as it was (a version from list_finder_file_versions). It can be undone.
 - stop_sharing_icloud_drive_file: The person asks to stop sharing an iCloud Drive file. Asks for a confirm code first. Asks first.
 
+Reading is free. A change needs Outliner Pro on the Mac: without it the tool says so and nothing is changed.
+
 ## What an item says
 
 Every item has id, kind, app, title, url (opens it on any device), updated_at and version; most have in (its folder, list or calendar), people, snippet and icon. Its own fields:
