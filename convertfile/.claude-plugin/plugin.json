@@ -1,7 +1,7 @@
 {
   "name": "convertfile",
   "displayName": "Convertfile",
-  "version": "1.4.3",
+  "version": "1.4.4",
   "description": "Convert a picture, a sound or a text file with Claude and get a download link, and learn how any conversion goes in the Convertfile app on your Mac, iPhone or iPad. Files are converted on Convertfile's server and both are deleted after a day. Conversions here are free with no account. In the app, images, audio and fonts are free; after 10 videos and 10 documents you need Convertfile Pro, a single payment.",
   "author": {
     "name": "system operator",
@@ -11,9 +11,14 @@
   "repository": "https://github.com/systemoperators/claude-plugins",
   "license": "MIT",
   "privacyPolicyUrl": "https://convertfile.io/privacy",
+  "termsOfServiceUrl": "https://convertfile.io/terms",
   "keywords": [
-    "convertfile",
-    "productivity",
-    "mcp"
+    "Convertfile",
+    "file converter",
+    "images",
+    "audio",
+    "video",
+    "documents",
+    "fonts"
   ]
 }

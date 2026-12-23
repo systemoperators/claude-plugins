@@ -1,7 +1,7 @@
 {
   "name": "folder",
   "displayName": "Folder",
-  "version": "0.7.4",
+  "version": "0.7.5",
   "description": "Keep files from your chats in Folder, then find, read and edit them in any later chat. They show in Finder, the Files app and at folder.dev, and Folder never reads your computer. Claude can also put back an old version, publish a page, make a share link, publish a website or sell a file. A page is online once published; Claude asks before it shares, publishes a website, sells or takes anything down, and never deletes a file. Folder Pro adds space and your own domain.",
   "author": {
     "name": "system operator",
@@ -11,9 +11,14 @@
   "repository": "https://github.com/systemoperators/claude-plugins",
   "license": "MIT",
   "privacyPolicyUrl": "https://folder.dev/privacy",
+  "termsOfServiceUrl": "https://folder.dev/terms",
   "keywords": [
-    "folder",
-    "productivity",
-    "mcp"
+    "Folder",
+    "files",
+    "Finder",
+    "Files app",
+    "version history",
+    "share link",
+    "website"
   ]
 }

@@ -45,6 +45,7 @@ Nothing runs on your computer: no command, hook or script. Claude sends a tool c
 
 - Documentation: https://basicdocs.app
 - Privacy policy: https://basicdocs.app/privacy
+- Terms: https://basicdocs.app/terms
 - Support: mailto:basicdocs@tinysend.com
 
 By system operator (System Operator LLC). MIT license.

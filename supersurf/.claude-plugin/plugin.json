@@ -1,7 +1,7 @@
 {
   "name": "supersurf",
   "displayName": "Supersurf",
-  "version": "1.2.4",
+  "version": "1.2.5",
   "description": "Ask Claude where and when to surf, how the waves, wind and tide look at a spot, and where to take a lesson or rent a board. It covers more than 2,000 surf spots in 46 countries. Each answer says which forecast model it comes from and when it was made. The one thing Claude sends is a note you write to the people who make Supersurf. Free, with no account. The Supersurf app for iPhone keeps your spots, and Pro rings at dawn when the surf will be good.",
   "author": {
     "name": "system operator",
@@ -11,9 +11,14 @@
   "repository": "https://github.com/systemoperators/claude-plugins",
   "license": "MIT",
   "privacyPolicyUrl": "https://supersurf.app/privacy",
+  "termsOfServiceUrl": "https://supersurf.app/terms",
   "keywords": [
-    "supersurf",
-    "travel",
-    "mcp"
+    "Supersurf",
+    "surf forecast",
+    "surf spots",
+    "tides",
+    "waves",
+    "surf lessons",
+    "board rental"
   ]
 }

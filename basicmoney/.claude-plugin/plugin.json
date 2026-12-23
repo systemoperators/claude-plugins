@@ -1,7 +1,7 @@
 {
   "name": "basicmoney",
   "displayName": "Basic Money",
-  "version": "1.3.4",
+  "version": "1.3.5",
   "description": "Turn bank, credit card and brokerage statement PDFs into Excel or CSV, each one checked to add up, and ask about the statements in your Basic Money library when signed in. Claude never asks for a bank password and cannot move money. A converted statement is deleted after 24 hours, unless you are signed in and keep it in your library. Converting is free with no account: ask Claude to convert a statement, then drop the PDF on the page it gives you.",
   "author": {
     "name": "system operator",
@@ -11,9 +11,14 @@
   "repository": "https://github.com/systemoperators/claude-plugins",
   "license": "MIT",
   "privacyPolicyUrl": "https://basicmoney.app/privacy",
+  "termsOfServiceUrl": "https://basicmoney.app/terms",
   "keywords": [
-    "basicmoney",
-    "finance",
-    "mcp"
+    "Basic Money",
+    "Excel",
+    "CSV",
+    "PDF",
+    "bank statement",
+    "credit card statement",
+    "brokerage statement"
   ]
 }

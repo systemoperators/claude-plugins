@@ -1,7 +1,7 @@
 {
   "name": "bigmission",
   "displayName": "Bigmission",
-  "version": "0.4.3",
+  "version": "0.4.4",
   "description": "Ask Claude about your one-person company's books: cash, profit and loss, money by product, taxes and dates, kept by Bigmission from Mercury, Stripe and App Store Connect. With Read and File, Claude can also file rows, keep receipts and take a change back. It asks you before it writes to Mercury or locks a month, and it never moves money. Sign in at bigmission.com and connect your accounts, then connect Bigmission in Claude.",
   "author": {
     "name": "system operator",
@@ -11,9 +11,15 @@
   "repository": "https://github.com/systemoperators/claude-plugins",
   "license": "MIT",
   "privacyPolicyUrl": "https://bigmission.com/privacy",
+  "termsOfServiceUrl": "https://bigmission.com/terms",
   "keywords": [
-    "bigmission",
-    "finance",
-    "mcp"
+    "Bigmission",
+    "Mercury",
+    "Stripe",
+    "App Store Connect",
+    "bookkeeping",
+    "profit and loss",
+    "receipts",
+    "taxes"
   ]
 }

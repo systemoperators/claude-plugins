@@ -1,7 +1,7 @@
 {
   "name": "basicdocs",
   "displayName": "Basic Docs",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Find the official form you need and fill it in with Claude, box by box in the agency's own words. Ask which visa fits and what it asks for, or make an invoice, receipt, estimate, timesheet or résumé. Claude fills the form and gives you a link to check it, sign it and download the PDF on basicdocs.app. It never hands anything in, and nothing you say is kept. Basic Docs is free and needs no account or app.",
   "author": {
     "name": "system operator",
@@ -11,9 +11,15 @@
   "repository": "https://github.com/systemoperators/claude-plugins",
   "license": "MIT",
   "privacyPolicyUrl": "https://basicdocs.app/privacy",
+  "termsOfServiceUrl": "https://basicdocs.app/terms",
   "keywords": [
-    "basicdocs",
-    "productivity",
-    "mcp"
+    "Basic Docs",
+    "PDF",
+    "official forms",
+    "visa",
+    "invoice",
+    "receipt",
+    "résumé",
+    "timesheet"
   ]
 }

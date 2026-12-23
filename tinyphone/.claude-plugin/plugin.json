@@ -11,9 +11,14 @@
   "repository": "https://github.com/systemoperators/claude-plugins",
   "license": "MIT",
   "privacyPolicyUrl": "https://tinyphone.app/privacy",
+  "termsOfServiceUrl": "https://tinyphone.app/terms",
   "keywords": [
-    "tinyphone",
-    "productivity",
-    "mcp"
+    "Tinyphone",
+    "iPhone",
+    "parental controls",
+    "Screen Time",
+    "kids",
+    "Lost Mode",
+    "Mac"
   ]
 }

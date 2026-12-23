@@ -1,7 +1,7 @@
 {
   "name": "tinysend",
   "displayName": "Tinysend",
-  "version": "0.5.3",
+  "version": "0.5.4",
   "description": "Ask Claude how your newsletter is doing, turn your notes into the next issue, and send it to your readers when you are ready. Claude can also start a newsletter, edit a draft and add or import subscribers. It asks you before it sends an issue, adds, imports or removes subscribers, or deletes a draft. Starting is free with a set number of emails, and paid plans send more each month. You need a Tinysend account.",
   "author": {
     "name": "system operator",
@@ -11,9 +11,12 @@
   "repository": "https://github.com/systemoperators/claude-plugins",
   "license": "MIT",
   "privacyPolicyUrl": "https://tinysend.com/privacy",
+  "termsOfServiceUrl": "https://tinysend.com/terms",
   "keywords": [
-    "tinysend",
-    "productivity",
-    "mcp"
+    "Tinysend",
+    "newsletter",
+    "email",
+    "subscribers",
+    "mailing list"
   ]
 }

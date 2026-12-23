@@ -1,7 +1,7 @@
 {
   "name": "borders",
   "displayName": "Borders.me",
-  "version": "1.2.4",
+  "version": "1.2.5",
   "description": "Ask Claude how long the line is at a land border crossing or an airport's passport control, now or at any hour of the week: U.S. borders, Ukraine's borders with the EU and Moldova, and Hong Kong. Waits come from the border agencies' own numbers and drivers' phones, and every number says who made it and when. The one thing Claude sends is a note you write to the people who make Borders. Free, with no account.",
   "author": {
     "name": "system operator",
@@ -11,9 +11,14 @@
   "repository": "https://github.com/systemoperators/claude-plugins",
   "license": "MIT",
   "privacyPolicyUrl": "https://borders.me/privacy",
+  "termsOfServiceUrl": "https://borders.me/terms",
   "keywords": [
-    "borders",
-    "travel",
-    "mcp"
+    "Borders.me",
+    "border wait",
+    "border crossing",
+    "passport control",
+    "airport",
+    "US border",
+    "Ukraine border"
   ]
 }

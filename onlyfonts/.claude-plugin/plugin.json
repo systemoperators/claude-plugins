@@ -1,7 +1,7 @@
 {
   "name": "onlyfonts",
   "displayName": "OnlyFonts",
-  "version": "1.6.2",
+  "version": "1.6.3",
   "description": "Ask Claude for free fonts and icons for whatever you are making, and get the code to use them on a website. Ask for a font like a paid one and get the closest free fonts, each shown in your own words. Every font and icon is free for any project, commercial too, with no account. Claude finds them but cannot install a font: the free OnlyFonts app installs fonts on your Mac, iPhone and iPad.",
   "author": {
     "name": "system operator",
@@ -11,9 +11,13 @@
   "repository": "https://github.com/systemoperators/claude-plugins",
   "license": "MIT",
   "privacyPolicyUrl": "https://onlyfonts.ai/privacy",
+  "termsOfServiceUrl": "https://onlyfonts.ai/terms",
   "keywords": [
-    "onlyfonts",
-    "developer tools",
-    "mcp"
+    "OnlyFonts",
+    "free fonts",
+    "icons",
+    "web fonts",
+    "CSS",
+    "typography"
   ]
 }

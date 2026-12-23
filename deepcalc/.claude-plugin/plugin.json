@@ -1,7 +1,7 @@
 {
   "name": "deepcalc",
   "displayName": "Deepcalc",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Find mistakes in Excel and CSV files, clean up messy lists, compare two versions, and build budgets, loan calculators and financial models with working formulas. Look up US sales tax by address, EU VAT rates, income tax brackets, and GDP or population for any country, each with its source. Claude's edits to your Deepcalc spreadsheets wait on a copy until you keep them. Files and public data need no account; your own workbooks need a free one.",
   "author": {
     "name": "system operator",
@@ -11,9 +11,15 @@
   "repository": "https://github.com/systemoperators/claude-plugins",
   "license": "MIT",
   "privacyPolicyUrl": "https://deepcalc.com/privacy",
+  "termsOfServiceUrl": "https://deepcalc.com/terms",
   "keywords": [
-    "deepcalc",
-    "productivity",
-    "mcp"
+    "Deepcalc",
+    "Excel",
+    "CSV",
+    "spreadsheet",
+    "budget",
+    "loan calculator",
+    "financial model",
+    "sales tax"
   ]
 }

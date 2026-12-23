@@ -44,7 +44,6 @@ Nothing runs on your computer: no command, hook or script. Claude sends a tool c
 
 - Documentation: https://ultrathink.com
 - Privacy policy: https://ultrathink.com/privacy
-- Terms: https://ultrathink.com/privacy
 - Support: mailto:hi@ultrathink.com
 
 By system operator (System Operator LLC). MIT license.

@@ -14,7 +14,7 @@ description: "The App Store name, subtitle and languages with Jarkeeper: the nam
 
 ## Which words
 
-list_keywords gives the app's searches with their popularity and difficulty. Before building a name around a word, search_store shows who ranks on it today: a popular word whose results are apps of another kind is not the person's volume.
+list_keywords gives the app's searches with their popularity and difficulty. Before building a name around a word, search_store shows which apps come up for it: a popular word whose results are apps of another kind is not the person's volume.
 
 ## Languages
 

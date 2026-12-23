@@ -1,7 +1,7 @@
 {
   "name": "superclock",
   "displayName": "Superclock",
-  "version": "1.11.1",
+  "version": "1.11.2",
   "description": "Ask Claude to set alarms and timers on your iPhone, limit your time in apps, or have Superclock phone you to wake you up. Claude can also move, pause or remove an alarm, and every change has Undo; it asks you before it removes, stops or undoes anything. Alarms, timers, limits and your first three calls are free; more calls need Superclock Pro, a single payment. You need the Superclock app on your iPhone, signed in with Apple. Calls reach US numbers for now.",
   "author": {
     "name": "system operator",
@@ -11,9 +11,13 @@
   "repository": "https://github.com/systemoperators/claude-plugins",
   "license": "MIT",
   "privacyPolicyUrl": "https://superclock.app/privacy",
+  "termsOfServiceUrl": "https://superclock.app/terms",
   "keywords": [
-    "superclock",
-    "productivity",
-    "mcp"
+    "Superclock",
+    "iPhone",
+    "alarms",
+    "timers",
+    "wake-up call",
+    "app limits"
   ]
 }

@@ -1,7 +1,7 @@
 {
   "name": "tinydot",
   "displayName": "Tinydot",
-  "version": "2.4.5",
+  "version": "2.4.6",
   "description": "Make a website with Claude: write its pages, add images and files, and change its menus, colors and fonts, at name.tinydot.com or your own domain. A new page stays a draft until you say so. Claude asks you before it publishes a page, edits or takes down a live page, or deletes a page or a site; a change to menus, colors or fonts shows at once. Sites at name.tinydot.com are free; your own domain and private sites need tinydot Pro.",
   "author": {
     "name": "system operator",
@@ -15,9 +15,11 @@
   "termsOfServiceUrl": "https://tinydot.com/terms",
   "license": "MIT",
   "keywords": [
+    "Tinydot",
     "website",
-    "markdown",
-    "publishing",
-    "tinydot"
+    "Markdown",
+    "blog",
+    "custom domain",
+    "publishing"
   ]
 }

@@ -1,7 +1,7 @@
 {
   "name": "wander-md",
   "displayName": "Wander.md",
-  "version": "0.5.3",
+  "version": "0.5.4",
   "description": "Save what you make with Claude as a note in your own Wander vault, then find, read and edit your notes from any chat. Claude can also add an image, sort notes into folders and bring back an older version. In a public vault a new note is on the web at once; Claude asks you before it publishes a note, takes it off the web or moves it to the trash. Public vaults and one private vault are free; more need Wander Cloud Pro.",
   "author": {
     "name": "system operator",
@@ -11,9 +11,13 @@
   "repository": "https://github.com/systemoperators/claude-plugins",
   "license": "MIT",
   "privacyPolicyUrl": "https://wander.md/privacy",
+  "termsOfServiceUrl": "https://wander.md/terms",
   "keywords": [
-    "wander-md",
-    "productivity",
-    "mcp"
+    "Wander.md",
+    "notes",
+    "Markdown",
+    "vault",
+    "publishing",
+    "version history"
   ]
 }

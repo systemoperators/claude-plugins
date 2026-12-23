@@ -22,7 +22,7 @@ When it answers that there are no apps yet, their App Store account is not conne
 
 1. Ask for their developer name as the App Store shows it, or one app's name, and call find_store_apps (developer true for a developer's name). Name their apps.
 2. get_store_listing for the app they care most about: say the two or three checks that stand out, as figures against the App Store's limits.
-3. search_store for the word that app should be found by, with the app: where it stands today and who comes first.
+3. search_store for the word that app should be found by, with the app: who comes first, and where it stands when the answer gives ranks.
 
 Then say what connecting adds: downloads, sales, subscribers, reviews and where each app ranks. They connect at the link those answers carry, jarkeeper.com/connect, with an App Store Connect API key, in about two minutes. A key never goes in the chat.
 

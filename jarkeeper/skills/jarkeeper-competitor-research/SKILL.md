@@ -18,7 +18,7 @@ compare_keywords sets one rival against the app over every search the app tracks
 - the app leads: what it already holds; keep those words in the name, subtitle and field
 - only the app ranks: its own ground
 
-A search the app does not track is not in the answer. search_store checks one today, and track_keyword adds it from the next night.
+A search the app does not track is not in the answer. search_store shows which apps come up for one, and track_keyword adds it from the next night.
 
 ## What a rival changes
 

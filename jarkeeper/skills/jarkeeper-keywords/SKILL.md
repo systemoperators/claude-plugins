@@ -13,7 +13,7 @@ The name carries the most weight in App Store search, then the subtitle, then th
 - list_competitors gives who ranks above them, in the App Store's own words; compare_keywords sets one of them against the app, search by search.
 - check_keyword_field checks one language's field as Apple and the store read it: its length, spaces after commas, words the name or subtitle carry, and words repeated. It also says where another of the app's languages carries a word in a store that searches both.
 - get_app_numbers gives the funnel the change should move, such as impressions to page views.
-- A word the app is not tracked on has no rank yet: search_store answers it once today, and track_keyword has it searched every night from the next one.
+- A word the app is not tracked on has no rank yet: search_store shows which apps come up for it, and track_keyword has it searched every night from the next one.
 
 ## What counts as evidence for a swap
 

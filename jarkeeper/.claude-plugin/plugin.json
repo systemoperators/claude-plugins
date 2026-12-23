@@ -1,7 +1,7 @@
 {
   "name": "jarkeeper",
   "displayName": "Jarkeeper",
-  "version": "0.6.2",
+  "version": "0.6.3",
   "description": "Ask Claude how your App Store apps are doing: downloads, sales, subscriptions and reviews, and where each app ranks in App Store search, from Apple's own numbers. With Read and Track, Claude can also track a keyword or follow a competitor. It never sends anything to the App Store. It is free for your own apps: connect jarkeeper and sign in with Apple, then add your App Store Connect key at jarkeeper.com.",
   "author": {
     "name": "system operator",
@@ -11,9 +11,15 @@
   "repository": "https://github.com/systemoperators/claude-plugins",
   "license": "MIT",
   "privacyPolicyUrl": "https://jarkeeper.com/privacy",
+  "termsOfServiceUrl": "https://jarkeeper.com/terms",
   "keywords": [
-    "jarkeeper",
-    "data & analytics",
-    "mcp"
+    "Jarkeeper",
+    "App Store Connect",
+    "App Store",
+    "app downloads",
+    "app sales",
+    "app reviews",
+    "keyword rankings",
+    "subscriptions"
   ]
 }

@@ -11,9 +11,15 @@
   "repository": "https://github.com/systemoperators/claude-plugins",
   "license": "MIT",
   "privacyPolicyUrl": "https://exporter.dev/privacy",
+  "termsOfServiceUrl": "https://exporter.dev/terms",
   "keywords": [
-    "exporter-dev",
-    "productivity",
-    "mcp"
+    "Exporter.dev",
+    "Linear",
+    "Notion",
+    "Apple Notes",
+    "iMessage",
+    "Apple Mail",
+    "Apple Calendar",
+    "Markdown"
   ]
 }

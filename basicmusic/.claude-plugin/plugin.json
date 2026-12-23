@@ -1,7 +1,7 @@
 {
   "name": "basicmusic",
   "displayName": "Basic Music",
-  "version": "1.2.4",
+  "version": "1.2.5",
   "description": "Ask Claude how to play any chord on guitar, ukulele, bass, mandolin, banjo or piano, find the easiest way through a song with a capo, tune your instrument and keep time. Tap a chord to hear it, or start a strum or a metronome. It saves nothing and changes nothing; the one thing it sends is a note you write to the people who make Basic Music. Everything here is free, with no account. Basic Music Pro, a single payment in the app, adds the practice path.",
   "author": {
     "name": "system operator",
@@ -11,9 +11,15 @@
   "repository": "https://github.com/systemoperators/claude-plugins",
   "license": "MIT",
   "privacyPolicyUrl": "https://basicmusic.app/privacy",
+  "termsOfServiceUrl": "https://basicmusic.app/terms",
   "keywords": [
-    "basicmusic",
-    "education & research",
-    "mcp"
+    "Basic Music",
+    "chords",
+    "guitar",
+    "ukulele",
+    "piano",
+    "capo",
+    "tuner",
+    "metronome"
   ]
 }

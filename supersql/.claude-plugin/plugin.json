@@ -1,7 +1,7 @@
 {
   "name": "supersql",
   "displayName": "Supersql",
-  "version": "1.1.3",
+  "version": "1.1.4",
   "description": "Check, tidy, translate and explain SQL for Postgres, MySQL, SQLite and more, and ask questions about a CSV, Excel or Parquet file. Claude can turn a file into another format with a download link. It never changes a database or asks for a password, and a file added without an account is deleted after 24 hours. Everything here is free with no account. For your own databases, use the Supersql app on your Mac.",
   "author": {
     "name": "system operator",
@@ -11,9 +11,15 @@
   "repository": "https://github.com/systemoperators/claude-plugins",
   "license": "MIT",
   "privacyPolicyUrl": "https://supersql.app/privacy",
+  "termsOfServiceUrl": "https://supersql.app/terms",
   "keywords": [
-    "supersql",
-    "developer tools",
-    "mcp"
+    "Supersql",
+    "SQL",
+    "PostgreSQL",
+    "MySQL",
+    "SQLite",
+    "CSV",
+    "Excel",
+    "Parquet"
   ]
 }

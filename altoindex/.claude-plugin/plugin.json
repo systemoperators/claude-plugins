@@ -1,6 +1,6 @@
 {
   "name": "altoindex",
-  "version": "2.1.2",
+  "version": "2.1.3",
   "description": "Ask Claude about your Apple Notes, iMessage, Apple Mail, Apple Calendar, Apple Reminders, Contacts, Safari and more. Alto Index copies them into a folder on your Mac as files Claude can read, and never changes your Apple apps. Contacts, Voice Memos, Screen Time, Podcasts and Bear are free in full; the other apps are free to try, then a single payment unlocks the rest. You need the Alto Index app on a Mac with macOS 15 or later.",
   "author": {
     "name": "system operator",
@@ -11,13 +11,13 @@
   "license": "MIT",
   "privacyPolicyUrl": "https://altoindex.com/privacy",
   "keywords": [
-    "apple",
-    "notes",
-    "reminders",
-    "calendar",
-    "messages",
-    "macos",
-    "markdown",
-    "alto-index"
+    "Alto Index",
+    "Apple Notes",
+    "iMessage",
+    "Apple Mail",
+    "Apple Calendar",
+    "Apple Reminders",
+    "Contacts",
+    "Voice Memos"
   ]
 }

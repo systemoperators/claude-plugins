@@ -1,7 +1,7 @@
 {
   "name": "ultrathink",
   "displayName": "Ultrathink",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Ask Claude to work out money, dates and plans exactly, line by line: a dinner bill split four ways, the days left in the Schengen area, a good time to call Tokyo. Claude can save the answer as a doc on ultrathink.com, where you change a number and every answer follows. It asks you before it shares a doc with anyone. Everything is free, with no app and no account.",
   "author": {
     "name": "system operator",
@@ -12,8 +12,12 @@
   "license": "MIT",
   "privacyPolicyUrl": "https://ultrathink.com/privacy",
   "keywords": [
-    "ultrathink",
-    "productivity",
-    "mcp"
+    "Ultrathink",
+    "calculator",
+    "split the bill",
+    "Schengen",
+    "time zones",
+    "dates",
+    "budget"
   ]
 }

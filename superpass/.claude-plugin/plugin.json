@@ -1,7 +1,7 @@
 {
   "name": "superpass",
   "displayName": "Superpass",
-  "version": "1.2.4",
+  "version": "1.2.5",
   "description": "Ask Claude where the chip is in your passport or ID card, and how to hold your iPhone to read it, for 120 countries. Answers come from Superpass's research, with the source and how sure it is. Claude never reads your passport, and nothing about you is asked for or kept, apart from a note you ask it to send to the people who make Superpass. Free, with no account. To read the chip itself, get the Superpass app on an iPhone with iOS 27.",
   "author": {
     "name": "system operator",
@@ -11,9 +11,13 @@
   "repository": "https://github.com/systemoperators/claude-plugins",
   "license": "MIT",
   "privacyPolicyUrl": "https://superpass.me/privacy",
+  "termsOfServiceUrl": "https://superpass.me/terms",
   "keywords": [
-    "superpass",
-    "productivity",
-    "mcp"
+    "Superpass",
+    "passport",
+    "ID card",
+    "passport chip",
+    "NFC",
+    "iPhone"
   ]
 }
