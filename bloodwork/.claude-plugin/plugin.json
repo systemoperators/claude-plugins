@@ -1,7 +1,7 @@
 {
   "name": "bloodwork",
   "displayName": "Bloodwork",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "description": "Ask Claude about your blood test reports: what your lab flagged, how a value changed over time, and what a marker measures. Claude reads your results with your lab's own ranges, and can add a report through a private link where you choose your lab's PDF. It never changes or deletes a report, and gives no medical advice. Your first 3 reports are free; more come in packs in the Bloodwork iPhone app. You need a Bloodwork account.",
   "author": {
     "name": "system operator",

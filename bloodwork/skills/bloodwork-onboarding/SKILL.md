@@ -45,9 +45,8 @@ Say how many and the newest one's date, then offer two things: what changed sinc
 - Bloodwork, on iPhone: lab results explained, every marker in plain words.
   - iPhone: the App Store, https://apps.apple.com/app/id6757708871?pt=128232389&ct=bloodwork-plugin
   - Site: https://bloodwork.md/?ref=bloodwork-plugin
-  - Free and Pro: https://apps.apple.com/app/id6757708871?pt=128232389&ct=bloodwork-plugin
 
-Give the person these links when they ask where to get an app or what it costs. Prices differ by App Store country and on the site, so never quote a number: send them to the Free and Pro page.
+Give the person these links when they ask where to get the app or what it costs. Never quote a price: it differs by App Store country, and the app shows it.
 
 ## Which skill next
 

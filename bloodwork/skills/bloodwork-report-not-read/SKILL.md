@@ -10,7 +10,7 @@ Start with list_my_results: under adding, it says whether a report from the last
 ## What it says, and what to do
 
 - Still being read: it usually takes under a minute. When Bloodwork is busy it keeps trying for up to about two hours by itself. Adding the same file again changes nothing.
-- No text in the file: a photo or a scan has none for Bloodwork to read. The PDF from the lab's email or patient portal works. For paper, scan it with the camera in the Bloodwork iPhone app.
+- No text in the file: a photo or a scan has none for Bloodwork to read. The PDF from the lab's email or patient portal works. For paper, scan it with the camera in the Bloodwork iPhone app (https://apps.apple.com/app/id6757708871?pt=128232389&ct=bloodwork-plugin-scan).
 - The PDF would not open: it asks for a password or is damaged. Save a copy without the password and add that.
 - Not a lab report: an invoice, a referral or a doctor's letter has no values to read.
 - Two people in one file: add one person's report at a time.

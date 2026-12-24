@@ -13,4 +13,4 @@ On the iPhone, Bloodwork can read Apple Health. It only reads and never writes a
 - Turning a kind off deletes its copy from their account at once; stopping sync deletes all of it.
 - Apple Health data is never used for advertising, never sold and not used to train any model.
 
-Apple Health lives on the iPhone, so Bloodwork's tools do not read it.
+Apple Health lives on the iPhone, so Bloodwork's tools do not read it. The app: https://apps.apple.com/app/id6757708871?pt=128232389&ct=bloodwork-plugin-health

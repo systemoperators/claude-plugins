@@ -22,7 +22,7 @@ The link is theirs: whoever holds it can add a report to their account, though n
 
 - Any lab whose report is a PDF with text you can select, in any language. Reports from Quest, LabCorp, Synevo, ALAB and Diagnostyka are among those read so far.
 - Up to 10 MB and 25 pages. One person's report at a time.
-- Paper: scan it with the camera in the Bloodwork iPhone app (its link is in bloodwork-onboarding).
+- Paper: scan it with the camera in the Bloodwork iPhone app (https://apps.apple.com/app/id6757708871?pt=128232389&ct=bloodwork-plugin-scan).
 - Every value is matched to the LOINC catalog, so different labs line up. A match or a unit that looked doubtful is marked Please Check until they confirm it.
 - Several reports: older ones are worth adding too, since they show how values moved.
 
