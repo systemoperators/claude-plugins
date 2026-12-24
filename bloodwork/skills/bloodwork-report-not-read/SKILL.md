@@ -1,6 +1,6 @@
 ---
 name: bloodwork-report-not-read
-description: "A blood test report that Bloodwork did not read or read only in part: a scan or a photo, a locked or very long PDF, two people in one file, a value marked Please Check, or a report that is still being read. Use when the person says an upload failed, a report is missing or stuck, a value is wrong or missing, or asks what Please Check means."
+description: "A blood test report that Bloodwork did not read or read only in part: a blurred photo, a locked or very long PDF, two people in one file, a value marked Please Check, or a report that is still being read. Use when the person says an upload failed, a report is missing or stuck, a value is wrong or missing, or asks what Please Check means."
 ---
 
 # A report that was not read
@@ -10,7 +10,8 @@ Start with list_my_results: under adding, it says whether a report from the last
 ## What it says, and what to do
 
 - Still being read: it usually takes under a minute. When Bloodwork is busy it keeps trying for up to about two hours by itself. Adding the same file again changes nothing.
-- No text in the file: a photo or a scan has none for Bloodwork to read. The PDF from the lab's email or patient portal works. For paper, scan it with the camera in the Bloodwork iPhone app (https://apps.apple.com/app/id6757708871?pt=128232389&ct=bloodwork-plugin-scan).
+- A photo or a scan that could not be read: take each page again, flat, sharp and in good light, with the date in the picture. The PDF from the lab's email or patient portal reads best. The Bloodwork iPhone app scans paper with the camera (https://apps.apple.com/app/id6757708871?pt=128232389&ct=bloodwork-plugin-scan).
+- A HEIC photo: some computers cannot open it. Save it as JPEG, or choose it on the iPhone.
 - The PDF would not open: it asks for a password or is damaged. Save a copy without the password and add that.
 - Not a lab report: an invoice, a referral or a doctor's letter has no values to read.
 - Two people in one file: add one person's report at a time.
