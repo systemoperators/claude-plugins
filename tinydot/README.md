@@ -7,7 +7,7 @@ Try asking:
 • What pages are on my site?
 • Write a page with our opening hours.
 
-A new page stays a draft until you say so. Claude asks you before it publishes a page, edits or takes down a live page, or deletes a page or a site. A change to menus, colors or fonts shows at once.
+A new site and the files you add are online at once; a new page waits as a draft. Claude asks before it publishes a page, changes or takes down a live page, deletes a page or a site, or moves a site. Menus, colors and fonts change at once.
 
 Sites at name.tinydot.com are free. Your own domain and private sites need tinydot Pro.
 
@@ -19,7 +19,7 @@ You need a free tinydot account from tinydot.com. Connect tinydot in Claude, sig
 - tinydot-onboarding, with the Mac and iPhone apps and their links, and skills on what tinydot does: tinydot-obsidian, tinydot-import, tinydot-not-published, tinydot-domain, tinydot-private, tinydot-compare and tinydot-pro
 - commands that work on the files in the tinydot folder on your Mac, with no server and no sign-in
 - Claude reads the folder on its own; it asks you before it writes or changes a file, and before /tinydot:import fetches a page
-- one MCP server, tinydot, at https://mcp.tinydot.com/mcp, and the skill tinydot-sites that names its tools. Connecting opens tinydot's own sign-in page (OAuth 2.1), and you choose whether it may make changes; the plugin carries no key, token or password. A new page is a draft until you publish it, and publishing, taking a page down and deleting ask you first
+- one MCP server, tinydot, at https://mcp.tinydot.com/mcp, and the skill tinydot-sites that names its tools. Connecting opens tinydot's own sign-in page (OAuth 2.1), and you choose whether it may make changes; the plugin carries no key, token or password. A new page is a draft until you publish it; a new site and an added file are online at once. Publishing, changing a live page, taking a page down, deleting, moving a site, changing who can see it and taking a domain off ask you first
 - send_feedback sends the people who make tinydot a short note about what failed or was missing. It sends at once, with only the note's own words
 
 ## Install
