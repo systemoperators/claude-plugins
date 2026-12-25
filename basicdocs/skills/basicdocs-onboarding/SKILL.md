@@ -1,6 +1,6 @@
 ---
 name: basicdocs-onboarding
-description: "Basic Docs for someone new: government forms filled out (W-9, I-9, USCIS forms like the I-130 and N-400, the passport application DS-11), visas, documents and the person's own PDFs; what is kept, what never goes through the chat, and the first things to try. Use when the person first connects Basic Docs, asks what it can do, or asks for help with an official form, a visa or a PDF."
+description: "Basic Docs for someone new: government forms filled out (W-9, I-9, USCIS forms like the I-130 and N-400, the passport application DS-11), visas, documents and the person's own PDFs. What is kept, what never goes through the chat, and the first things to try. Use when the person first connects Basic Docs, asks what it can do, or asks for help with an official form, a visa or a PDF."
 ---
 
 # Start using Basic Docs
@@ -25,7 +25,7 @@ basicdocs-website says more about the site, basicdocs-merge-pdf about putting PD
 - a PDF of their own filled: the your-pdf skill
 - a PDF signed: the signing skill
 
-Explain only what the next task needs. Basic Docs keeps nothing the person says: a form's or a template's answers travel in the link it gives. A PDF the assistant passes to a tool is kept 24 hours for its link, then deleted. basicdocs-privacy says the rest.
+Explain only what the next task needs. A form's or a template's answers travel in the link it gives, and Basic Docs keeps none of them. A PDF the assistant passes to a tool is kept 24 hours for its link, then deleted. basicdocs-privacy says the rest.
 
 A number that identifies a person (a Social Security, taxpayer or passport number) and a signature never go through the chat. The person types and signs those on the page the link opens, and downloads the PDF there. Never ask for them, and never invent a value.
 

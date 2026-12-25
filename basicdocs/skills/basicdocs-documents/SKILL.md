@@ -1,6 +1,6 @@
 ---
 name: basicdocs-documents
-description: "An invoice, a receipt, an estimate, a timesheet, a résumé or a cover letter from what the person says in the chat: a PDF made on basicdocs.app that they check and download, changed when they ask. Use when the person wants a document of their own made or changed: an invoice, receipt or quote for a client, a résumé, a cover letter."
+description: "An invoice, a receipt, an estimate, a timesheet, a résumé or a cover letter made from what the person says in the chat. A PDF made on basicdocs.app that they check and download, and change when they ask. Use when the person wants a document of their own made or changed: an invoice, receipt or quote for a client, a résumé, a cover letter."
 ---
 
 # Documents with Basic Docs
@@ -19,4 +19,4 @@ First ask for what the template needs that the person has not said: who it is to
 
 When the person wants something changed, call update_pdf with the last link and only the changes; a list of rows is given whole. It answers a new link; the old one still opens the earlier version.
 
-Basic Docs keeps nothing the person says: the entries travel in the link.
+The entries travel in the link, and Basic Docs keeps none of them.

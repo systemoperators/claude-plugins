@@ -1,6 +1,6 @@
 ---
 name: basicdocs-moving
-description: "The first steps after moving to a country or a city, in order: registering an address, the tax number, health insurance, the residence permit and the rest, each from the agency's own page, with every official form filled. Use when the person is moving to or has just moved to a new country or city, such as Berlin."
+description: "The first steps after moving to a country or a city, in order: registering an address, the tax number, health insurance and the residence permit. Each from the agency's own page, with every official form filled. Use when the person is moving to or has just moved to a new country or city, such as Berlin."
 ---
 
 # Moving to a new country or city
@@ -13,4 +13,4 @@ Every fact comes from Basic Docs' answers, each the agency's own sentence with i
 4. Fill each form. get_form explains a form and fill_form fills it with what the person said. In Berlin, the landlord's confirmation (Wohnungsgeberbestätigung) comes before the registration (Anmeldung), which needs it. The link opens the filled form on basicdocs.app, where the person types identity numbers and signs.
 5. A residence permit or a visa goes through the visa application skill.
 
-Basic Docs books no appointment and hands nothing in. When a step the person asks about is not in Basic Docs' answers, say so; never fill the gap from memory.
+Basic Docs books no appointment and hands nothing in. Basic Docs shows official forms and the government's own pages and helps fill them in; it is not legal advice. When the person asks what applies to their own case, say so, and point them to the agency or a licensed immigration adviser. When a step the person asks about is not in Basic Docs' answers, say so; never fill the gap from memory.

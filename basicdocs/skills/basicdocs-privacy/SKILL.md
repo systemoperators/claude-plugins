@@ -1,6 +1,6 @@
 ---
 name: basicdocs-privacy
-description: "What Basic Docs keeps and never sees: forms and PDFs filled in the browser, answers from the chat that travel in the link, a PDF from the chat deleted after 24 hours, identity numbers and signatures never taken from the chat, and how to reach support. Use when the person asks whether Basic Docs is safe or private, whether their PDF is uploaded, what happens to their Social Security number, or who makes it."
+description: "What Basic Docs keeps and never sees: forms and PDFs filled in the browser, answers from the chat that travel in the link, and a PDF from the chat deleted after 24 hours. Also identity numbers and signatures, never taken from the chat, and how to reach support. Use when the person asks whether Basic Docs is safe or private, whether their PDF is uploaded, what happens to their Social Security number, or who makes it."
 ---
 
 # What Basic Docs keeps

@@ -1,6 +1,6 @@
 ---
 name: basicdocs-website
-description: "basicdocs.app in the browser, with no assistant and no account: government forms (W-9, I-9, USCIS forms, the passport application) filled out on their page and downloaded, any PDF form filled or signed, invoice, receipt, estimate, timesheet, résumé and cover letter templates, digital nomad visas compared, and the Moving to Berlin checklist. Use when the person asks to fill a PDF form online, sign a PDF without uploading it, find an invoice or résumé template, or wants to do it themselves on the site."
+description: "basicdocs.app in the browser, with no assistant and no account: government forms (W-9, I-9, USCIS forms, the passport application) filled out on their page and downloaded. Also any PDF form filled or signed, invoice, receipt, estimate, timesheet, résumé and cover letter templates, digital nomad visas compared, and the Moving to Berlin checklist. Use when the person asks to fill a PDF form online, sign a PDF without uploading it, find an invoice or résumé template, or wants to do it themselves on the site."
 ---
 
 # basicdocs.app in the browser

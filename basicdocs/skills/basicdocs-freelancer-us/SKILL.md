@@ -1,6 +1,6 @@
 ---
 name: basicdocs-freelancer-us
-description: "IRS forms for a freelancer or contractor paid by US clients: the W-9, the W-8BEN, the SS-4 for an employer identification number and the 1040-ES for estimated tax, what each asks, filled, and where each goes. Use when a client asks the person for a W-9 or a W-8BEN, or a freelancer asks which US tax form they need."
+description: "IRS forms for a freelancer or contractor paid by US clients: the W-9, the W-8BEN, the SS-4 for an employer identification number and the 1040-ES for estimated tax. What each asks, filled, and where each goes. Use when a client asks the person for a W-9 or a W-8BEN, or a freelancer asks which US tax form they need."
 ---
 
 # US tax forms for a freelancer

@@ -1,6 +1,6 @@
 ---
 name: basicdocs-digital-nomad-visa
-description: "A digital nomad visa for a remote worker, from their income: the countries that income reaches, one chosen, its documents and forms, and the order to do them in, all in the government's own words. Use when the person works remotely and wants to live in another country for a while."
+description: "A digital nomad visa for a remote worker, from their income: the countries that income reaches, one chosen, and its documents and forms. All in the government's own words, in the order to do them. Use when the person works remotely and wants to live in another country for a while."
 ---
 
 # A digital nomad visa, start to finish
@@ -13,4 +13,4 @@ Every fact comes from Basic Docs' answers, each the government's own sentence wi
 4. Walk the steps in the order get_procedure gives them. Where a step names an official form, get_form explains it and fill_form fills it with what they said; the link opens the filled form on basicdocs.app, where they type their passport number and sign.
 5. Their own papers (a contract, a letter from an employer) can be filled with fill_pdf and signed with sign_pdf.
 
-Basic Docs applies for nothing. How to hand the application in is the government's sentence under where to apply; quote it with its link.
+Basic Docs applies for nothing. Basic Docs shows official forms and the government's own pages and helps fill them in; it is not legal advice. When the person asks what applies to their own case, say so, and point them to the agency or a licensed immigration adviser. How to hand the application in is the government's sentence under where to apply; quote it with its link.
