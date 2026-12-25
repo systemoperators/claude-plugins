@@ -1,6 +1,6 @@
 ---
 name: supersql-writing-sql
-description: "SQL that reads clearly and does what it says: checking it, laying it out and moving it between databases. Use when you write SQL for the person, or they ask you to review, fix or tidy a query."
+description: "SQL for Postgres, MySQL, SQLite and more that reads clearly and does what it says: checking it, laying it out and moving it between databases. Use when you write SQL for the person, or they ask you to review, fix or tidy a query."
 ---
 
 # Writing good SQL
@@ -27,4 +27,4 @@ What makes a query clear:
 - Break a long query into steps with `WITH`, each named for what it holds (`paid_orders`, not `t1`).
 - A window function (`ROW_NUMBER() OVER (PARTITION BY … ORDER BY …)`) says "the latest per customer" more plainly than a self-join.
 
-Hand over the query laid out, with one sentence on what it returns and anything you assumed about the tables.
+Hand over the query laid out, with one sentence on what it returns and anything you assumed about the tables. For a business number, supersql-reports; for a query somebody else wrote, supersql-read-and-review-sql; what MySQL and SQLite do their own way, supersql-mysql and supersql-sqlite.

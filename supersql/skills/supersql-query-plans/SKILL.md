@@ -1,11 +1,11 @@
 ---
 name: supersql-query-plans
-description: "Read an EXPLAIN or EXPLAIN ANALYZE plan from Postgres or DuckDB: the steps, the slowest one, and what it says to fix. Use when the person pastes a query plan or asks what a plan means."
+description: "Query plans from Postgres, MySQL or DuckDB, EXPLAIN and EXPLAIN ANALYZE, read for you: the steps, the slowest one, and what it says to fix. Use when the person pastes a query plan or asks what a plan means."
 ---
 
 # Reading a query plan
 
-Give the plan to explain_query_plan as it is, text or JSON, from Postgres or DuckDB. It answers the steps with their share of the time, the slowest step, and its findings. A finding names a sequential scan of a large table to filter it, a filter that throws most rows away, or estimates far from the actual rows. It also names a nested loop run many times, a sort or hash that spilled to disk, and many blocks read from disk. Lead with the slowest step and the findings; the steps are for when the person asks.
+Give the plan to explain_query_plan as it is: Postgres's text or JSON, MySQL's table, tree or JSON, DuckDB's JSON. It answers the steps with their share of the time, the slowest step, and its findings. A finding names a sequential scan of a large table to filter it, a filter that throws most rows away, or estimates far from the actual rows. It also names a nested loop run many times, a sort or hash that spilled to disk, and many blocks read from disk. Lead with the slowest step and the findings; the steps are for when the person asks.
 
 How a Postgres plan reads (postgresql.org/docs/current/using-explain.html):
 
@@ -30,4 +30,6 @@ When estimates and actual rows differ by ten times or more, the planner chose it
 
 A plain EXPLAIN gives estimates only. For times, ask the person for `EXPLAIN (ANALYZE, BUFFERS)` and the query. EXPLAIN ANALYZE really runs the statement, so for an INSERT, UPDATE or DELETE tell them to wrap it in `BEGIN;` and `ROLLBACK;`.
 
-Tell the person the slowest step and why, the one change to try first, and to run EXPLAIN ANALYZE again to see whether it helped.
+Tell the person the slowest step and why, the one change to try first, and to run EXPLAIN ANALYZE again to see whether it helped. Which index to write: supersql-indexes. What MySQL's own words mean: supersql-mysql.
+
+More: https://www.postgresql.org/docs/current/using-explain.html

@@ -1,8 +1,8 @@
 {
   "name": "supersql",
   "displayName": "Supersql",
-  "version": "1.1.4",
-  "description": "Check, tidy, translate and explain SQL for Postgres, MySQL, SQLite and more, and ask questions about a CSV, Excel or Parquet file. Claude can turn a file into another format with a download link. It never changes a database or asks for a password, and a file added without an account is deleted after 24 hours. Everything here is free with no account. For your own databases, use the Supersql app on your Mac.",
+  "version": "1.2.0",
+  "description": "SQL client and database client for Postgres and SQLite files on your Mac. In Claude, check, fix, convert and explain SQL for Postgres, MySQL and SQLite, and ask a CSV, Excel, Parquet or SQLite file questions, free and with no account. Your own databases need the Supersql app on your Mac: Claude cannot reach them without it. It never asks for a password. Skills cover connecting, a database health check, indexes, schema design, slow queries and moving to Postgres.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"

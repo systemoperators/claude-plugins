@@ -1,6 +1,6 @@
 ---
 name: supersql-planetscale
-description: "Supersql with PlanetScale Postgres and any Postgres: a read-only role Supersql makes for itself, the database's cost month by month and where to save, Query Insights, and an overview of any Postgres. Use when the person asks about a PlanetScale client, PlanetScale costs or Query Insights, a Postgres GUI for Mac or iPhone, or why their Postgres is slow or full."
+description: "Postgres client and database client for PlanetScale, Supabase, Neon and any other Postgres, the Supersql app: a read-only role Supersql makes for itself, the database's cost month by month and where to save, Query Insights, and an overview of any Postgres. Use when the person asks about a PlanetScale client, PlanetScale costs or Query Insights, a Postgres GUI for Mac or iPhone, or why their Postgres is slow or full."
 ---
 
 # Supersql with PlanetScale and Postgres
@@ -24,3 +24,5 @@ This works on the Mac, iPhone and iPad.
 ## In the chat
 
 Supersql never takes a database password in the chat, and its tools here do not reach PlanetScale. For a slow query, ask the person for its `EXPLAIN (ANALYZE, BUFFERS)` output and read it with explain_query_plan.
+
+PlanetScale's own pages: connecting, https://planetscale.com/docs/postgres/connecting, and Query Insights, https://planetscale.com/docs/postgres/monitoring/query-insights

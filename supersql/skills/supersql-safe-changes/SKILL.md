@@ -1,6 +1,6 @@
 ---
 name: supersql-safe-changes
-description: "Change data or a schema on a live database without losing rows or blocking the app: try it, count it, lock little. Use when the person wants to update or delete rows, or change a table, on a database people use."
+description: "Safe changes to a live Postgres or MySQL database, its rows or its schema, without losing data or blocking the app: try it, count it, lock little. Use when the person wants to update or delete rows, or change a table, on a database people use."
 ---
 
 # Making changes safely
@@ -22,6 +22,10 @@ Changing a Postgres table (postgresql.org/docs/current/sql-altertable.html, sql-
 - A plain `CREATE INDEX` blocks writes until it finishes. `CREATE INDEX CONCURRENTLY` lets inserts, updates and deletes go on; it scans the table twice and cannot run inside a transaction. If it fails it leaves an invalid index (psql's `\d` shows INVALID) that still slows writes: drop it and build it again.
 - A unique constraint without a long lock: `CREATE UNIQUE INDEX CONCURRENTLY`, then `ALTER TABLE … ADD CONSTRAINT … UNIQUE USING INDEX`.
 - `DROP INDEX CONCURRENTLY` waits for other transactions instead of locking the table, and cannot run in a transaction either.
+- Before each ALTER TABLE, `SET lock_timeout = '5s';`: a change that waits for its lock makes every query after it wait too, so let it give up and try again.
+- Rename or drop a column in three releases: add the new one and write both, move the readers, then drop the old one. An app still running the last version reads the old name.
+
+MySQL changes tables another way (ALGORITHM=INSTANT, gh-ost, deploy requests on PlanetScale): supersql-mysql.
 
 When a rewrite of a migration is offered, compare_sql shows what changed between the two versions. For another database, convert_sql moves the statements and says what it changed.
 

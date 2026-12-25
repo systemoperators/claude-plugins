@@ -1,6 +1,6 @@
 ---
 name: supersql-agents
-description: "Agents on the person's own databases, through the Supersql app on a Mac: Claude Code, Claude Desktop and Cursor through the app's local MCP server, read only, with every change waiting for Touch ID; Claude on the web running saved queries through the Mac. Use when the person asks how to let Claude Code or Cursor query their Postgres or database, about an MCP server for Postgres or PlanetScale, or why Supersql's tools cannot see their database."
+description: "Agents on the person's own Postgres and SQLite databases, through the Supersql app on a Mac: Claude Code, Claude Desktop and Cursor through the app's local MCP server, read only, with every change waiting for Touch ID; Claude on the web running saved queries through the Mac. Use when the person asks how to let Claude Code or Cursor query their Postgres or database, about an MCP server for Postgres or PlanetScale, or why Supersql's tools cannot see their database."
 ---
 
 # Agents on the person's own databases

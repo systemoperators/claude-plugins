@@ -1,11 +1,11 @@
 ---
 name: supersql-onboarding
-description: "Supersql for someone new: what the Mac, iPhone and iPad app does and where to get it, what Supersql's tools do with no account, the Sample Shop to try, and where their own databases are reached. Use when the person first connects Supersql, asks what it can do, or looks for a SQL client, a Postgres or PlanetScale app, or a way to query CSV, Parquet or Excel files."
+description: "SQL client and database client for Postgres and SQLite, and tools that check and convert SQL for Postgres, MySQL and SQLite: Supersql for someone new. What the Mac, iPhone and iPad app does and where to get it, what the tools do with no account, and where their own databases are reached. Use when the person first connects Supersql, asks what it can do, or looks for a SQL client, a Postgres or PlanetScale app, or a way to query CSV, Parquet or Excel files."
 ---
 
 # Start with Supersql
 
-Supersql is a SQL app for Mac, iPhone and iPad: any Postgres, and CSV, Parquet, JSON, Excel, SQLite and DuckDB files, in one window. DuckDB runs inside the app, so one query can join a CSV to a table in Postgres. The app needs no account.
+Supersql is a SQL client and database client for Mac, iPhone and iPad: any Postgres, and CSV, Parquet, JSON, Excel, SQLite and DuckDB files, in one window. DuckDB runs inside the app, so one query can join a CSV to a table in Postgres. The app needs no account.
 
 ## The apps
 

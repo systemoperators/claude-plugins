@@ -1,6 +1,6 @@
 ---
 name: supersql-app
-description: "The Supersql app on Mac, iPhone and iPad: a folder opens as a project with its data files as tables and its .sql files as saved queries; answers as rows, a chart or a query plan; formula columns and totals; and writes that wait for approval. Use when the person asks for a SQL client or database GUI for Mac or iPhone, how to query a CSV, Parquet, Excel or SQLite file, how to join a file to a Postgres table, or how to open a folder of data in Supersql."
+description: "SQL client and database client for Mac, iPhone and iPad, for Postgres, SQLite, DuckDB and data files, the Supersql app: a folder opens as a project with its data files as tables and its .sql files as saved queries; answers as rows, a chart or a query plan; formula columns and totals; and writes that wait for approval. Use when the person asks for a SQL client or database GUI for Mac or iPhone, how to query a CSV, Parquet, Excel or SQLite file, how to join a file to a Postgres table, or how to open a folder of data in Supersql."
 ---
 
 # The Supersql app
@@ -12,6 +12,7 @@ Supersql opens databases and data files on the Mac, iPhone and iPad, and answers
 - The Sample Shop: there the first time, a small online shop in six data files to try it on. Choose a query under Queries and it runs as it opens.
 - A folder: File › Open… on a Mac, or the Files app on an iPhone or iPad. It becomes a project, in a window of its own on a Mac: its data files are tables, its .sql files saved queries, and its README.md the page it opens on. On a Mac, `supersql` in Terminal opens the folder you are in.
 - A Postgres: paste its connection string, wherever it runs. PlanetScale has its own sign-in (supersql-planetscale).
+- The app does not connect to a MySQL database; Supersql's tools here check and convert MySQL's SQL.
 
 ## Asking and seeing
 

@@ -1,6 +1,6 @@
 ---
 name: supersql-cleaning-files
-description: "Clean a CSV, Excel or Parquet file with DuckDB SQL: read it as text, find the bad values, cast, trim, remove duplicates, save it. Use when the person has a messy CSV, Excel sheet or Parquet file: wrong types, stray spaces, duplicates, or several files to put together."
+description: "Messy CSV, Excel and Parquet files cleaned with DuckDB SQL: read the file as text, find the bad values, cast, trim, remove duplicates, save it. Use when the person has a messy CSV, Excel sheet or Parquet file: wrong types, stray spaces, duplicates, or several files to put together."
 ---
 
 # Cleaning data files
