@@ -1,7 +1,7 @@
 {
   "name": "outliner",
   "displayName": "Outliner",
-  "version": "1.7.3",
+  "version": "1.7.4",
   "description": "Your Apple Notes, Reminders, Calendar, Contacts, Messages and Mail in Claude, through the free Outliner app on your Mac: the outliner command in Claude Code, the Outliner connector everywhere else",
   "author": {
     "name": "system operator",

@@ -15,7 +15,7 @@ At the edge, Outliner shows a stack of cards. Right-click a card's header for Co
 
 ## The window
 
-- The sidebar holds Today, People, Notes, Messages, Mail, Calendar, Reminders and Files. What they pick opens in a panel: a note in the full editor, a chat with Reply, a person's card, a mail, a list, or Calendar's week. View › Show Sidebar (⌃⌘S) hides and shows it.
+- The sidebar holds Today, People, Notes, Messages, Reminders and Files. What they pick opens in a panel: a note in the full editor, a chat with Reply, a person's card or a list. Calendar and Mail have no row there: the day's events are in Today, and an email found by search opens in Mail. View › Show Sidebar (⌃⌘S) hides and shows it.
 - Command-click opens something beside the panel they have. Each panel's header, and the View menu, has Split Right (⌘\), Split Down (⇧⌘\), Open in New Window, Fill the Window and Close. Drag a panel by its header to move it, or the gap between two to resize them; ⌃⇥ moves to the next panel. The window opens as they left it.
 - History, in the toolbar, shows what changed in the panel in front and who changed it (outliner-history).
 - Window › Float on Top keeps it above other apps' windows.
