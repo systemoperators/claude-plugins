@@ -5,7 +5,7 @@ description: "Outliner for someone new: what the free Mac app does and where to 
 
 # Start using Outliner
 
-Outliner is a Mac app that reads Apple Notes, Messages, Mail, Calendar, Reminders, Contacts and the files in the person's folders, where each app already keeps them. It searches them at once and connects them through the people and days they share. What it reads stays on the Mac. It runs on macOS 27 and later, on Apple silicon.
+Outliner is a Mac app that reads Apple Notes, Messages, Mail, Calendar, Reminders, Contacts and the files in the person's folders, where each app already keeps them. It searches them at once and connects them through the people and days they share. What it reads stays on the Mac. It runs on macOS 26 and later, on Apple silicon.
 
 ## The apps
 
