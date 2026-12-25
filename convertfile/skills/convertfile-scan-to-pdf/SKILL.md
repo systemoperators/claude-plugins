@@ -1,6 +1,6 @@
 ---
 name: convertfile-scan-to-pdf
-description: "Scanning paper into a searchable PDF with Convertfile: the document camera on iPhone and iPad, or the iPhone from a Mac, with the words read on the device (OCR) so they can be searched and copied, and nothing uploaded. Use when the person asks how to scan a document to PDF, make a scan searchable, OCR a page, or scan with an iPhone to a Mac."
+description: "Document scanner in the Convertfile app: paper to a searchable PDF with the iPhone or iPad camera, or the iPhone from a Mac. The words are read on the device (OCR) so they can be searched and copied, and nothing is uploaded. Use when the person asks how to scan a document to PDF, make a scan searchable, OCR a page, or scan with an iPhone to a Mac."
 ---
 
 # Scan to PDF with Convertfile

@@ -1,6 +1,6 @@
 ---
 name: convertfile-onboarding
-description: "Convertfile for someone new: what the Mac, iPhone and iPad app converts on the device with nothing uploaded (images, video, audio, PDF, Word, Excel, fonts), where to get it, what Convertfile's tools convert on its server, and the first things to try. Use when the person first asks about Convertfile, a file converter for Mac or iPhone, or what it can do."
+description: "Video converter, PDF converter and image converter for Mac, iPhone and iPad. Convertfile for someone new: what the app converts on the device with nothing uploaded (images, video, audio, PDF, Word, Excel, fonts) and where to get it. Also what Convertfile's tools convert on its server, and the first things to try. Use when the person first asks about Convertfile, a file converter for Mac or iPhone, or what it can do."
 ---
 
 # Start using Convertfile

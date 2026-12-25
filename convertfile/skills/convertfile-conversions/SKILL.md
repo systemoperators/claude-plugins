@@ -1,6 +1,6 @@
 ---
 name: convertfile-conversions
-description: "Files and formats with Convertfile: a picture, a sound or a text file converted on its server, what a file format is, and how a conversion goes (what it keeps and loses, the settings, whether it is free). Use when the person wants a file converted, asks what a file format is, whether a file can be opened or converted, or how to turn one format into another."
+description: "File converter: image converter (HEIC to JPG, WebP to PNG) and audio converter (MP3 to WAV, M4A, FLAC) on Convertfile's server, text files too. Also what a file format is and how a conversion goes (what it keeps and loses, the settings, whether it is free). Use when the person wants a file converted, asks what a file format is, whether a file can be opened or converted, or how to turn one format into another."
 ---
 
 # File formats and conversions with Convertfile

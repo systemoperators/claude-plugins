@@ -1,8 +1,8 @@
 {
   "name": "convertfile",
   "displayName": "Convertfile",
-  "version": "1.4.4",
-  "description": "Convert a picture, a sound or a text file with Claude and get a download link, and learn how any conversion goes in the Convertfile app on your Mac, iPhone or iPad. Files are converted on Convertfile's server and both are deleted after a day. Conversions here are free with no account. In the app, images, audio and fonts are free; after 10 videos and 10 documents you need Convertfile Pro, a single payment.",
+  "version": "1.4.5",
+  "description": "File converter for Claude. Image converter: HEIC to JPG, WebP to PNG, AVIF, TIFF and GIF. Audio converter: MP3 to WAV, M4A or FLAC. Drop a file, get a download link; it runs on Convertfile's server and both files are deleted after a day. Free here, no account. Video converter and PDF converter: in the Convertfile app for Mac, iPhone and iPad, on your device. In the app, 10 videos and 10 documents are free, then Convertfile Pro is a single payment.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"
