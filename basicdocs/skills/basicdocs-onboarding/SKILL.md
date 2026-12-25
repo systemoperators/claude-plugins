@@ -1,6 +1,6 @@
 ---
 name: basicdocs-onboarding
-description: "Basic Docs for someone new: what basicdocs.app and its tools do with official forms, visas, documents and the person's own PDFs, what is kept, what never goes through the chat, and the first things to try. Use when the person first connects Basic Docs, asks what it can do, or asks for help with an official form, a visa or a PDF."
+description: "Basic Docs for someone new: government forms filled out (W-9, I-9, USCIS forms like the I-130 and N-400, the passport application DS-11), visas, documents and the person's own PDFs; what is kept, what never goes through the chat, and the first things to try. Use when the person first connects Basic Docs, asks what it can do, or asks for help with an official form, a visa or a PDF."
 ---
 
 # Start using Basic Docs

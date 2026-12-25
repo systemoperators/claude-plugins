@@ -1,8 +1,8 @@
 {
   "name": "basicdocs",
   "displayName": "Basic Docs",
-  "version": "1.0.2",
-  "description": "Find the official form you need and fill it in with Claude, box by box in the agency's own words. Ask which visa fits and what it asks for, or make an invoice, receipt, estimate, timesheet or résumé. Claude fills the form and gives you a link to check it, sign it and download the PDF on basicdocs.app. It never hands anything in, and nothing you say is kept. Basic Docs is free and needs no account or app.",
+  "version": "1.0.0",
+  "description": "Fill out government forms with Claude: the W-9, the I-9, USCIS forms like the I-130 and the N-400, and the U.S. passport application (DS-11). Claude finds the form you need, explains each box in the agency's own words, fills it with what you say and gives you a link to check it, sign it and download the PDF. Ask which visa fits and what it asks for, or make an invoice or a résumé. It never hands anything in, and your answers are not kept. Basic Docs is free and needs no account.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"
@@ -14,12 +14,12 @@
   "termsOfServiceUrl": "https://basicdocs.app/terms",
   "keywords": [
     "Basic Docs",
-    "PDF",
+    "W-9",
+    "USCIS",
+    "passport application",
     "official forms",
+    "PDF",
     "visa",
-    "invoice",
-    "receipt",
-    "résumé",
-    "timesheet"
+    "invoice"
   ]
 }

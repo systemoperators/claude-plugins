@@ -1,6 +1,6 @@
 ---
 name: basicdocs-forms
-description: "Official forms with Basic Docs (agencies in the United States, Germany and the other places it covers): the form for a task, its boxes in the agency's own help, how to hand it in, and the form filled from the chat as a link on basicdocs.app. Use when the person needs a form, asks what a form asks or where it goes, or wants help filling one."
+description: "Government forms filled out from the chat: the W-9, the I-9, USCIS forms (I-130, N-400), the U.S. passport application (DS-11), and forms of Germany and other countries. Finds the form for a task, gives its boxes in the agency's own help and how to hand it in, and answers the filled form as a link on basicdocs.app. Use when the person needs an official form, asks what a form asks or where it goes, or wants help filling one."
 ---
 
 # Official forms with Basic Docs

@@ -1,11 +1,13 @@
 ---
 name: basicdocs-visa-application
-description: "A visa or residence permit application with Basic Docs, start to finish: which one fits, the papers to gather, each official form filled, and how to hand it in, in the government's own words. Use when the person is applying for a visa or permit, or asks how to get one for a country."
+description: "A visa, residence permit or citizenship application, start to finish: USCIS forms such as the I-130 for a relative and the N-400 for naturalization filled out, and in other countries which visa fits, the papers to gather and how to hand it in, in the government's own words. Use when the person is applying for a visa, a permit, a green card or citizenship, or asks how to get one for a country."
 ---
 
 # A visa application, start to finish
 
 Every fact comes from Basic Docs' answers, each the government's own sentence with its link.
+
+The United States: Basic Docs has the forms, not the steps, so skip to the forms. Call search_forms with the person's words (a USCIS form number, or what they want to do), read what get_form says each form is for, and let the person pick; then step 3. Say the steps and the fee are on the agency's own page.
 
 1. Find it. Call search_procedures with their words and the country; a kind (visa, residence) narrows it. When several fit, show each one's who-may-apply line from get_procedure and let the person pick. Never pick for them on facts Basic Docs did not give.
 2. Explain it. get_procedure gives who may apply, the documents, the fee, the deadline, how long it takes and where to apply. Give the documents as a checklist they can tick, each with its link.
