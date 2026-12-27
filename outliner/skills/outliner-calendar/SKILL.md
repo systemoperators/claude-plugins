@@ -14,8 +14,8 @@ The person can ask:
 ## The tools
 
 - list_apple_calendar_events: The person asks what is on their calendar in a span, or what is next.
-- create_apple_calendar_event: The person asks to put something on their calendar, with when, a calendar, people to invite, and optionally what it is about. Only a day in at makes an all-day event.
-- update_apple_calendar_event: The person asks to change an event's title, notes, time or place: "move my 3pm to 4pm" is at alone, and the event keeps its length. Only a day in at moves it to that day at its own time, and a time given to an all-day event makes it a timed one.
+- create_apple_calendar_event: The person asks to put something on their calendar, with when, a calendar, a place, notes, how it repeats, alerts, people to invite, and optionally what it is about. Only a day in at makes an all-day event.
+- update_apple_calendar_event: The person asks to change an event's title, notes, time, place, calendar, repeat or alerts: "move my 3pm to 4pm" is at alone, and the event keeps its length. Only a day in at moves it to that day at its own time, and a time given to an all-day event makes it a timed one.
 - list_apple_calendar_event_versions: The person asks what a event looked like before, who changed it, or for an earlier copy of it.
 - restore_apple_calendar_event_version: The person asks to put a event back as it was (a version from list_apple_calendar_event_versions). Only what differs changes. It can be undone.
 - delete_apple_calendar_event: The person asks to delete an event. Asks for a confirm code first. Asks first.
