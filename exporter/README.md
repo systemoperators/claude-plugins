@@ -2,6 +2,8 @@
 
 Ask Claude about your Linear issues and Notion pages. With Exporter for Mac, Claude Code can also read your Apple Notes, iMessage, Apple Mail, Apple Calendar, Apple Reminders and more, saved as Markdown files on your Mac.
 
+Exporter for iPhone saves Apple Notes, Apple Health and WhatsApp chats as files too, with no Mac.
+
 Try asking:
 • What changed in Linear today?
 • What did our roadmap page in Notion say last week?
@@ -19,7 +21,7 @@ For your Apple apps, get Exporter for Mac or Exporter for iPhone from the App St
 - skills, which tell Claude how to use its tools:
   - exporter-apple-books: Apple Books highlights and notes as Markdown from Exporter for Mac, one file per book, read in Claude Code or Codex on that Mac with the exporter command and the files. Use when asked what they highlighted in a book, their notes on a book, which books they finished, or to export or back up Apple Books highlights and notes to Markdown.
   - exporter-apple-health: Apple Health data as Markdown from Exporter for iPhone, one file per day plus one per workout, read from the folder the person picked on the iPhone. Use when asked about their sleep, steps, heart rate, HRV, workouts, runs, weight or medications on a day or over weeks, or how to export or back up Apple Health to Markdown or CSV.
-  - exporter-apple-notes: Apple Notes as Markdown from Exporter for Mac, one file per note, found, read and summarized in Claude Code or Codex on that Mac with the exporter command and the files. Use when asked about something in Apple Notes, a note's earlier text, notes changed lately, or to export or back up Apple Notes to Markdown or HTML.
+  - exporter-apple-notes: Apple Notes as Markdown from Exporter on the Mac or the iPhone, one file per note, found, read and summarized in Claude Code or Codex on a Mac with the exporter command and the files. Use when asked about something in Apple Notes, a note's earlier text, notes changed lately, or to export or back up Apple Notes from a Mac or an iPhone to Markdown or HTML.
   - exporter-automation: Exporter for Mac's exporter command on a schedule or in a script: Scheduled Exports (exporter schedule add), cron, a launchd agent, a Carbon Copy Cloner pre-flight, and what each exit code means. Mac only, in Claude Code or a terminal on that Mac. Use when asked to back up Apple Notes or other apps every night, export on a schedule, add Exporter to a backup script, or why a scheduled export failed.
   - exporter-bear: Bear notes as Markdown with Exporter for Mac, free with no limit: one folder per tag, attachments copied beside the notes, kept in sync while the person writes in Bear. Use when the person asks to export or back up Bear notes, move Bear to Obsidian, or get Bear notes out as Markdown or HTML.
   - exporter-calendar: Apple Calendar as Markdown from Exporter on the Mac or the iPhone, one file per month, read in Claude Code or Codex on a Mac with the exporter command and the files. Use when asked what is on the calendar, when a meeting was, who was at an event, or to export or back up Apple Calendar to Markdown.

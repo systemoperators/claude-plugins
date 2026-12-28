@@ -8,7 +8,7 @@ description: "Exporter for someone new: what Exporter for Mac and Exporter for i
 Exporter writes a person's apps as Markdown files in a folder they choose, and keeps the files current as they keep using the apps. Point the folder inside an Obsidian vault and the vault follows the app.
 
 - Exporter for Mac exports Apple Notes, Messages (iMessage and texts), Mail, Calendar, Reminders, Contacts, phone calls and voicemail, Voice Memos, Safari, Chrome and Screen Time. Also Wallet, Apple Books, Kindle, Podcasts, Claude Code sessions, Bear, Logseq, and a folder of Word, PowerPoint, Excel and PDF documents. No account, nothing uploaded, no Full Disk Access: each app is one folder the person selects. It has a command, `exporter`, and a local MCP server.
-- Exporter for iPhone exports Apple Health (a file a day, numbers as CSV, workouts with GPX routes), WhatsApp chats as Markdown and PDF, Wallet transactions, Contacts, Calendar and Reminders, to a folder picked in Files.
+- Exporter for iPhone exports Apple Health (a file a day, CSV for a spreadsheet, workouts with GPX routes), Apple Notes (from iCloud, with a sign-in on Apple's own page and no Mac), WhatsApp chats as Markdown and PDF, Wallet transactions, Contacts, Calendar and Reminders, to a folder picked in Files. It needs iOS 27. More: https://exporter.dev/iphone.
 - Exporter Cloud keeps Linear and Notion as the same kind of files, with every earlier version. That is what Exporter's tools in the chat read.
 
 ## The apps

@@ -34,6 +34,7 @@ Notion connects under Cloud on Exporter's home instead: sign in with Apple, pick
 ## Good to know
 
 - Install companion plugin, on Exporter's Obsidian card, adds sync status inside Obsidian and opens a note back in Apple Notes.
+- Only an iPhone, no Mac: Exporter for iPhone writes Apple Notes into a vault in iCloud Drive or another folder in Files. The steps: https://exporter.dev/guides/notes/export-apple-notes-from-iphone.
 - Moving for good, once: Obsidian's free Importer copies Apple Notes, and Bear's own export works for Bear. Exporter is for keeping the vault in step.
 - Wander reads the same folder: File › Open Folder… on the export folder itself. Edits in Wander are not sent back to Apple Notes either.
 

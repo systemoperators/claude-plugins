@@ -1,7 +1,7 @@
 {
   "name": "exporter-dev",
   "displayName": "Exporter.dev",
-  "version": "1.5.4",
+  "version": "1.5.5",
   "description": "Ask Claude about your Linear issues and Notion pages. With Exporter for Mac, Claude Code can also read your Apple Notes, iMessage, Apple Mail, Apple Calendar, Apple Reminders and more, saved as Markdown files on your Mac. Nothing in your apps, Linear or Notion is changed or deleted; the one thing Claude sends is a note you write to the people who make Exporter. Each app exports free up to a limit; Linear and Notion are a subscription after a free week.",
   "author": {
     "name": "system operator",

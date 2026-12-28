@@ -27,7 +27,7 @@ Bought on exporter.dev instead: one payment unlocks Everything, with a license k
 
 ## Exporter for iPhone
 
-Free: the last 30 days of Apple Health and of every WhatsApp chat, the last three months of Wallet, and 100 each of contacts, events and reminders. All of an app is one purchase, once, no subscription. Exporter for Mac and Exporter for iPhone write the same files, and each is bought on its own.
+Free: the last 30 days of Apple Health and of every WhatsApp chat, the last three months of Wallet, and 100 each of notes, contacts, events and reminders. All of an app is one purchase, once, no subscription. Exporter for Mac and Exporter for iPhone write the same files, and each is bought on its own.
 
 ## Exporter Cloud: Linear and Notion
 
