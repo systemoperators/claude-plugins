@@ -17,7 +17,7 @@ For as long as they use it:
 
 ## Outliner Pro
 
-One payment, never a subscription, and every later update is included. It unlocks the same app (https://outliner.app/unlock) and adds:
+The person pays one time. There is no subscription, and every later update is included. It unlocks the same app (https://outliner.app/unlock) and adds:
 
 - changes in every app, made in the app, through an assistant or with the `outliner` command
 - every note's history, line by line

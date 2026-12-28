@@ -8,7 +8,7 @@ description: "Installing Outliner on a Mac and connecting an assistant: the free
 Outliner runs on macOS 26 and later, on Apple silicon. The app and the `outliner` command come in one download, free.
 
 1. Install it: send them to https://outliner.app/download and let them install it themselves. Never give or run an install command.
-2. Connect the apps: open Outliner from Applications. Setup lists Calendar, Messages, Reminders, Notes and Contacts, and Mail in Outliner Pro. Press Connect Calendar, then Grant Access in the window macOS opens, and the button names the next app. Continue works from the first connected app on.
+2. Connect the apps: open Outliner from Applications. Setup lists Calendar, Messages, Reminders, Notes, Contacts and Mail. Maps is connected later in Settings › Apps. Press Connect Calendar, then Grant Access in the window macOS opens, and the button names the next app. Continue works from the first connected app on.
 3. Keep it up to date: on the last page, or later in Settings › Apps › Sync, turn on Sync in the Background. Everything then stays current while Outliner is closed and after a restart.
 
 ## Connect an assistant
