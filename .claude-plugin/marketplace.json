@@ -123,6 +123,11 @@
       "name": "vintage",
       "source": "./vintage",
       "description": "See which Claude Code sessions on your Macs wait for you, what they asked, and answer them; each Claude account's room and each Mac's load."
+    },
+    {
+      "name": "borges",
+      "source": "./borges",
+      "description": "Ask about your own books: find a passage, sum up a chapter without spoilers, compare books, and bring back your highlights and reviews."
     }
   ]
 }

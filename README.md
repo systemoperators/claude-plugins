@@ -32,6 +32,10 @@ Real alarms on your iPhone, set from a conversation, with [Superclock](https://s
 
 Find, read, save and edit files in your [Folder](https://folder.dev) folders. Connects to Folder's MCP server at `https://mcp.folder.dev/mcp` (sign in on Folder's own page and choose the folders it may use), with skills for working with files and setting up. See [folder/README.md](folder/README.md).
 
+### Borges
+
+Ask about your own books with [Borges](https://borges.ai): Kindle, Apple Books, highlights and Goodreads. Connects to Borges's MCP server at `https://mcp.borges.ai/mcp`, where three free classics need no account and your own books open after you sign in on Borges's own page. See [borges/README.md](borges/README.md).
+
 ### Wander
 
 Search, read, create and edit notes in [Wander](https://wander.md). Connects to Wander's MCP server at `https://mcp.wander.md/mcp` (sign in on Wander's own page and pick the vaults it may use), with skills for working with notes and setting up. See [wander/README.md](wander/README.md).
