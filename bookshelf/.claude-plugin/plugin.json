@@ -1,8 +1,8 @@
 {
   "name": "bookshelf",
   "displayName": "Bookshelf",
-  "version": "1.0.0",
-  "description": "Ask Claude about your own books. It finds where a book says something, explains a passage, sums up a chapter without spoilers, compares two books, and brings back your highlights and reviews, each with the chapter or page it came from. Borges reads your Kindle books, Apple Books and Goodreads shelves once you connect them in the Borges app on your Mac. Without an account you can start with three free classics. Claude only reads your library here and cannot change it.",
+  "version": "1.1.0",
+  "description": "Ask about your Kindle books, highlights and Goodreads. Claude finds where a book says something, sums up a chapter without spoilers, brings back what you underlined, picks your next read from your Goodreads shelves and drafts your review. Goodreads connects in a minute. Kindle and Apple Books come from the Borges app for Mac. Three free classics, Moby-Dick among them, work without an account. Claude reads your library and cannot change it.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"
@@ -17,10 +17,11 @@
   "keywords": [
     "Bookshelf",
     "Kindle",
-    "Apple Books",
     "Goodreads",
-    "book highlights",
+    "Apple Books",
+    "Kindle highlights",
     "book summary",
-    "reading notes"
+    "book review",
+    "what to read next"
   ]
 }
