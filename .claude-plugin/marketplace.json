@@ -133,6 +133,11 @@
       "name": "borgesai",
       "source": "./borgesai",
       "description": "Ask about your own books: find a passage, sum up a chapter without spoilers, compare books, and bring back your highlights and reviews."
+    },
+    {
+      "name": "bookshelf",
+      "source": "./bookshelf",
+      "description": "Ask about your own books: find a passage, sum up a chapter without spoilers, compare books, and bring back your highlights and reviews."
     }
   ]
 }
