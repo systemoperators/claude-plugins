@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "borges": {
+      "type": "http",
+      "url": "https://mcp.borges.ai/mcp"
+    }
+  }
+}
