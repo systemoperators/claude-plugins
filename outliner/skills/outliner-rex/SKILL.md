@@ -8,7 +8,7 @@ description: "Outliner in the Rex terminal: one line in Rex's config puts Outlin
 Outliner Pro brings the file. Add this line to `~/.config/rex/init.lua`, then run `rex config reload`:
 
 ```lua
-dofile("/Applications/Outliner Pro.app/Contents/Resources/rex/outliner.lua")
+dofile("/Applications/Outliner.app/Contents/Resources/rex/outliner.lua")
 ```
 
 ## The command palette
