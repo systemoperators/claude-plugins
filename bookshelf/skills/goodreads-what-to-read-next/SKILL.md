@@ -9,4 +9,6 @@ If `list_reviews` says Goodreads is not connected, say what connecting it gives 
 - A year of reading: use the finished dates from `list_reviews`. Give the number of books, the best rated, and one thing the ratings show.
 - How they rated a book: quote their stars and their review as written.
 
+When they choose a book, offer to put it on their to-read shelf with `add_goodreads_book`.
+
 **Rule**: Never suggest a book they already finished. Say when the shelves are too small to show a taste.
