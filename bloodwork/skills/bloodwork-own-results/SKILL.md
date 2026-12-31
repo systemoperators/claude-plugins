@@ -13,4 +13,4 @@ Give each value as the tools answer it, with its date and the lab's own printed 
 
 A longer job has its own skill: bloodwork-latest-report, bloodwork-compare-reports, bloodwork-marker-trend, bloodwork-doctor-visit, bloodwork-results-table.
 
-When they have no reports yet, say so and offer to add one now (bloodwork-add-a-report).
+When they have no reports yet, say so and offer two things: add one now (bloodwork-add-a-report), or go through an example first. get_report with result_id "example" answers an invented person's report: say that it is invented, and never mix it with their own results.

@@ -33,7 +33,7 @@ The link is theirs: whoever holds it can add a report to their account, though n
 - Every value is matched to the LOINC catalog, so different labs line up. A match or a unit that looked doubtful is marked Please Check until they confirm it.
 - Several PDFs can be chosen at once, each its own report. Older ones are worth adding, since they show how values moved.
 
-The first 3 reports are free (bloodwork-free-and-packs). A report that could not be read: bloodwork-report-not-read. To delete one, they open it in the app or on bloodwork.md; no tool changes or deletes a report.
+The first report is free, up to 15 pages (bloodwork-free-and-packs). A report that could not be read: bloodwork-report-not-read. To delete one, they open it in the app or on bloodwork.md; no tool changes or deletes a report.
 
 ## Examples
 

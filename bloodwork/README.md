@@ -9,7 +9,7 @@ Try asking:
 
 Claude reads your results with your lab's own ranges, and can save a report you attach once you have checked every value, or give you a private link for your lab's PDF. It never changes or deletes one, and gives no medical advice.
 
-Your first 3 reports are free. More come in packs in the Bloodwork iPhone app, and reading your results stays free.
+Your first report is free. More come in packs (https://bloodwork.md/pricing), and reading your results stays free.
 
 You need a Bloodwork account; connecting opens its sign-in. Then ask Claude to add a report and choose your lab's PDF on the page it opens.
 
@@ -26,7 +26,7 @@ You need a Bloodwork account; connecting opens its sign-in. Then ask Claude to a
   - bloodwork-compare-reports: Two blood test reports in Bloodwork side by side: every test both hold, what went up or down, what the lab flagged in one and not the other, and what only one report has. Use when the person asks to compare blood tests, what changed since last time, or for before and after a diet, a medicine or a training block.
   - bloodwork-condition-tests: The blood tests followed for a condition, and how often a cited guideline repeats them, beside when the person last had each one. Use when the person says they have a condition such as hypothyroidism, diabetes or kidney disease and asks which blood tests to keep an eye on, whether they are due, or what their doctor may order.
   - bloodwork-doctor-visit: A one-page summary of the person's blood tests to take to a doctor: what the lab flagged, how those values moved, what has not been measured in a while, and questions to ask. Use when the person has an appointment coming, asks what to ask their doctor about their results, or wants their blood tests summed up to print or send.
-  - bloodwork-free-and-packs: Bloodwork's free reports and its packs: how many are free, what a long report counts as, where packs are bought and where they work. Use when the person asks what Bloodwork costs, whether it is free or a subscription, how many reports they have left, or how to add more.
+  - bloodwork-free-and-packs: Bloodwork's free reports and its packs: how many are free, what a long report counts as, how a pack is bought and where it works. Use when the person asks what Bloodwork costs, whether it is free or a subscription, how many reports they have left, or how to add more.
   - bloodwork-hormones: Hormones in Bloodwork: testosterone, estradiol, progesterone, FSH, LH, prolactin, SHBG, cortisol and DHEA-S, from the person's own reports over time with their lab's ranges, and what each test measures. Use when the person asks about their hormones, testosterone, estradiol, progesterone, FSH, LH, prolactin, cortisol or DHEA-S, or which tests are followed in menopause.
   - bloodwork-inflammation: Inflammation markers in Bloodwork: C-reactive protein, the sedimentation rate, fibrinogen and homocysteine, from the person's own reports over time with their lab's ranges, and what each test measures. Use when the person asks about their CRP, ESR or sedimentation rate, fibrinogen or homocysteine, or which inflammation tests they have had.
   - bloodwork-iron: Iron and ferritin in Bloodwork: ferritin, iron, iron-binding capacity, iron saturation and transferrin, with the hemoglobin beside them, from the person's own reports over time with their lab's ranges, and what each test measures. Use when the person asks about their iron, ferritin, transferrin or iron saturation, or which blood tests are followed for anemia.

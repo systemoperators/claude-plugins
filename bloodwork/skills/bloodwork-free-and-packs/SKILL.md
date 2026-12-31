@@ -1,20 +1,20 @@
 ---
 name: bloodwork-free-and-packs
-description: "Bloodwork's free reports and its packs: how many are free, what a long report counts as, where packs are bought and where they work. Use when the person asks what Bloodwork costs, whether it is free or a subscription, how many reports they have left, or how to add more."
+description: "Bloodwork's free reports and its packs: how many are free, what a long report counts as, how a pack is bought and where it works. Use when the person asks what Bloodwork costs, whether it is free or a subscription, how many reports they have left, or how to add more."
 ---
 
 # Free reports and packs
 
-- The first 3 reports are free with an account. Everyone who connects Bloodwork here has one.
-- After that, reports come in packs of 5, 20 or 60, bought in the Bloodwork iPhone app (https://apps.apple.com/app/id6757708871?pt=128232389&ct=bloodwork-plugin-packs). They count on the site and here too.
+- The first report is free, up to 15 pages. Everyone who connects Bloodwork here has an account.
+- After that, reports come in packs of 5, 20 or 60. There is no subscription, and a pack counts on the site, in the iPhone app and here. What they cost and where to buy one: https://bloodwork.md/pricing. The iPhone app sells them too (https://apps.apple.com/app/id6757708871?pt=128232389&ct=bloodwork-plugin-packs).
 - Up to 5 pages is one report. A longer PDF counts as one more for every 5 pages.
 - A report that cannot be read gives its credit back. Adding the same file twice counts once.
 - Reading results here, looking tests up and everything already added stay free.
 
-add_blood_test_report says how many reports the account can still add. Packs cannot be bought through Bloodwork's tools or on the site. Never quote a price: it differs by App Store country and the app shows it. When they have none left, give them the app's link.
+add_blood_test_report says how many reports the account can still add. When none are left it says how to get more: give them what it answers, as it is. No tool buys a pack or charges anyone. Quote a price only when a tool gave it, since the App Store's differ by country.
 
 ## Examples
 
 - "Is Bloodwork free?"
 - "How many reports do I have left?"
-- "How do I add more than three?"
+- "How do I add more reports?"

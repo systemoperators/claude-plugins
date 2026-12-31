@@ -15,13 +15,13 @@ Call list_my_results. The first call connects Bloodwork: the person signs in on 
 
 There is nothing to read, so the first report is the next step. Do not list features.
 
-1. Say it in two sentences: Bloodwork reads the PDF their lab gave them and keeps each value with the lab's range; the first 3 reports are free.
+1. Say it in two sentences: Bloodwork reads the PDF their lab gave them and keeps each value with the lab's range; the first report is free.
 2. Ask if they have a lab PDF at hand: in the lab's email, or in its patient portal under results.
 3. When they do, call add_blood_test_report and give them the link as it is. They open it, choose the file and press Add This Report, with no second sign-in.
 4. When they say it is added, call get_report. Reading usually takes under a minute; if it is still being read, say so and try once more shortly after.
 5. Go through it with them (bloodwork-latest-report). One report is a start: older PDFs show how values moved, so offer to add those next.
 
-Only paper? The iPhone app scans it with the camera. No results at all? The reference works now: "What is in a lipid panel?", "What does ferritin measure?". An example report with made-up values is in the app.
+Only paper? The iPhone app scans it with the camera. No report at hand? Do not end there. Offer the example: "I can show you what you would get, on an invented person's report." Call get_report with result_id "example". Say first that the person and the values are invented. Then go through it the way you would theirs (bloodwork-latest-report), and offer to add their own. The reference works too: "What is in a lipid panel?", "What does ferritin measure?".
 
 They say they added reports before? Then they signed in here with another Apple ID or email. In the assistant's settings, disconnect Bloodwork, connect it again and use Switch account.
 
@@ -36,6 +36,7 @@ Say how many and the newest one's date, then offer two things: what changed sinc
 ## First things to ask
 
 - "Go through my latest blood test"
+- "Show me an example report"
 - "What changed since last time?"
 - "How has my ferritin moved?"
 - "I see my doctor on Thursday, sum up my results"
