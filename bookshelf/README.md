@@ -1,6 +1,6 @@
 # Bookshelf
 
-Ask about your Kindle books, highlights and Goodreads.
+Ask Claude about the books you read and your Goodreads shelves.
 
 Try asking:
 - What should I read next from my Goodreads shelves?
@@ -14,12 +14,12 @@ Three free classics work without an account: Moby-Dick, Romeo and Juliet, and Pr
 
 ## What you need
 
-Goodreads connects at https://borges.ai/account and needs no Mac. For Kindle and Apple Books, get the Borges app for Mac at https://borges.ai/download and sign in with the same account you use here. Books you bought on Kindle are downloaded in Safari with the app. Claude can open the text of a book once Borges has saved it to your account.
+Goodreads connects at https://borges.ai/account and needs no Mac. For Kindle and Apple Books, get the Borges app for Mac at https://borges.ai/download and sign in with the same account you use here. Claude can open the text of a book once Borges has saved it to your account.
 
 ## What the plugin holds
 
 - the Bookshelf connector at https://mcp.borges.ai/mcp. Your own books open after you sign in on Borges's own page. The plugin carries no key or password
-- nine skills: connect your books, download Kindle books, ask your books, summaries and study pages, reading without spoilers, comparing books, highlights, what to read next from Goodreads, and writing and posting a review
+- eight skills: connect your books, ask your books, summaries and study pages, reading without spoilers, comparing books, highlights, what to read next from Goodreads, and writing and posting a review
 
 ## Install
 
