@@ -27,7 +27,7 @@ Use this for questions about keys, scales and why chords fit. People ask:
 
 - Pass the song's name as song and the artist as artist where a tool takes them (get_chord_shapes, find_easiest_chords, get_strum_pattern), and use play_song to open the song with its sections, strum and tempo.
 - Use the chords the person gives. When they give none and you know the common chords of the song, use those and say so; they can paste theirs.
-- Chords only, never lyrics.
+- Give chords and never lyrics.
 
 ## Plain answers
 

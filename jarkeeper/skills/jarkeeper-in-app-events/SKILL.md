@@ -10,17 +10,17 @@ An in-app event is a card on the app's product page and in search results while 
 ## Apple's limits
 
 - An event runs at most 31 days and can be shown up to 14 days before it starts.
-- Per language: a name of 30 characters, a short description of 50, a long one of 120.
-- A card of 1920 by 1080 and a details page of 1080 by 1920, per language.
-- Up to 15 approved and 10 published at once. Each goes through App Review as its own submission, refused while another is in review, and review is slow in the last week of December, so holiday events are sent by mid-December.
+- Each language has a name of 30 characters, a short description of 50 and a long one of 120.
+- Each language has a card of 1920 by 1080 and a details page of 1080 by 1920.
+- Up to 15 approved and 10 published at once. Each goes through App Review as its own submission and is refused while another is in review. Review is slow in the last week of December, so send holiday events by mid-December.
 
 ## What to run
 
-- The card shows only what the live app does, in the listing's languages.
-- A season people already plan for: a new year habit, a year's backup, tax season once the app shows tax numbers.
-- A "Major Update" card beside every release with something new.
+- The card shows only what the live app does and says it in the listing's languages.
+- Pick a season people already plan for (a new year habit, a year's backup, tax season once the app shows tax numbers).
+- Put a "Major Update" card beside every release with something new.
 - A challenge works for an app used daily; a special event for a one-off job.
 
 ## Reading it
 
-The lift is short and fades after the event; events bring people back more than they bring new ones. Read page views and downloads over the event's days against the days before with get_app_numbers. No tool here creates or sends an event.
+The lift is short and fades after the event; events bring people back more than they bring new ones. Read page views and downloads with get_app_numbers split_by week: the event's weeks beside the ones before and after. No tool here creates or sends an event.

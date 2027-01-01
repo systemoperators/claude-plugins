@@ -11,7 +11,7 @@ Use this for questions about chords, capos, keys and tunings: "why is F so hard"
 
 - One chord or a few, how to play them: get_chord_shapes (guitar, ukulele, bass, mandolin, banjo, piano; any tuning they name), up to 12 names, each once. With easy, the version with no barre and at most three fingers, and what it plays instead. Jazz chords work too: maj7, 9, 13, 7#9, dim7, m7b5 and aug.
 - A song's chords made easier, or where to put a capo: find_easiest_chords with every chord in the order played, up to 64.
-- A song they name: pass the song's name as song and the artist as artist to get_chord_shapes and find_easiest_chords, and use play_song to open it with its sections, strum and tempo. Chords only, never lyrics.
+- A song they name: pass the song's name as song and the artist as artist to get_chord_shapes and find_easiest_chords, and use play_song to open it with its sections, strum and tempo. Give chords and never lyrics.
 - Why chords fit, or what key a song is in: explain_chords with the chords. The notes of a key or scale: get_scale.
 - A song in another key: transpose_chords with their chart and the key or semitones; on guitar it also says the capo that keeps the shapes.
 - A shape, what is it called: find_chord_name with one fret per string, lowest string first.

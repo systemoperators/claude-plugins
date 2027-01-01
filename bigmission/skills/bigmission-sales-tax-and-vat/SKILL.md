@@ -14,7 +14,7 @@ Since South Dakota v. Wayfair (2018), a state can require tax collection from an
 - Delaware, Montana, New Hampshire and Oregon have no sales tax.
 - SaaS sold to consumers is taxable in 19 states and DC, partly in Alabama, Arizona and Mississippi. Register only where the product is taxable and the threshold is crossed.
 
-Bigmission keeps the count from Stripe sales in Taxes and Dates › Sales Tax: a row per place with its sales against its rule. Then what that means: nothing to do, close, register there, or quarters to file. A place's page has the steps to register and Mark Registered, Turn On Stripe Tax, and each quarter's Mark Filed, Mark Paid and Export CSV. Stripe Tax works out and collects the tax; Bigmission never applies a rate itself.
+Bigmission keeps the count from Stripe sales in Taxes › Sales tax: a row per place with its sales against its rule. Then what that means: nothing to do, close, register there, or quarters to file. A place's page has the steps to register and Mark Registered, Turn On Stripe Tax, and each quarter's Mark Filed, Mark Paid and Export CSV. Stripe Tax works out and collects the tax; Bigmission never applies a rate itself.
 
 ## EU and UK VAT
 
@@ -22,6 +22,7 @@ Bigmission keeps the count from Stripe sales in Taxes and Dates › Sales Tax: a
 - EU: one registration in the non-Union OSS covers all 27 countries, with one quarterly return.
 - UK: register with HMRC.
 - Selling through Stripe, the company is the merchant of record: it collects the VAT and pays it on the OSS return.
+- Selling through Stripe's Managed Payments, Stripe is the merchant of record: it adds 3.5% to its fees and files the tax itself in more than 80 countries, the EU, the UK and the US among them. Elsewhere the tax stays the company's.
 - Selling through the App Store, Apple is the merchant of record and pays the VAT; the company reports nothing for it.
 - A sale to an EU business is reverse charged: the buyer accounts for the VAT.
 - A service bought from an EU or UK supplier carries no VAT for a US company.

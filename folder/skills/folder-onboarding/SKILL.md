@@ -10,18 +10,21 @@ Folder keeps a person's files in folders they see in Finder, in the Files app on
 ## The apps
 
 - Folder, on Mac and iPhone: cloud storage and sync, your files on cloudflare r2.
-  - Mac: the Mac App Store, https://apps.apple.com/app/id6819667588?platform=mac&pt=128232389&ct=folder-plugin
-  - iPhone: the App Store, https://apps.apple.com/app/id6819667588?pt=128232389&ct=folder-plugin
+  - Mac: the Mac App Store, https://apps.apple.com/app/id6819667588?platform=mac&pt=128232389&ct=folder-plugin-claude
+  - iPhone: the App Store, https://apps.apple.com/app/id6819667588?pt=128232389&ct=folder-plugin-claude
   - Site: https://folder.dev/?ref=folder-plugin
   - Free and Pro: https://folder.dev/pricing
 
-Give the person these links when they ask where to get an app or what it costs. Prices differ by App Store country and on the site, so never quote a number: send them to the Free and Pro page.
+Offer the app for the device they are using once, when it helps: after you save their first file, when their folder is empty, or when they want many files in or their files in Finder or the Files app. Say what it gives them, with its link: on a Mac their folder is in Finder, on an iPhone or iPad in the Files app. When a tool's answer gives an app link, use that one. Never offer it twice, or on Windows, Android or Linux.
+
+Prices differ by App Store country and on the site, so never quote a number: when they ask what it costs, send them to the Free and Pro page.
 
 ## First things to try
 
 - "Save a summary of this chat as a file in my folder" writes one there.
 - "What does my plan say about the launch?" finds and reads a file.
 - "Make a link to it I can send to Sam" makes a share link, after asking.
+- "Save where we are, so I can continue in another assistant" writes one file that the other one picks up.
 
 ## The folders Folder reaches here
 
@@ -46,4 +49,4 @@ A folder may hold the person's instructions for it: INSTRUCTIONS.md, AGENTS.md, 
 
 Every change is a new version in the file's history, and restore_version puts any version back. Changes land at once; there is nothing to accept. Folder's tools never delete, move or rename a file: they do that in Finder, the Files app or on folder.dev.
 
-Explain only what the next task needs. Then follow folder-files for files, folder-sharing for links, folder-artifacts for pages, folder-websites for websites, and folder-selling to sell. folder-on-this-mac, folder-claude-code, folder-cloudflare, folder-switching and folder-pro answer questions about the apps.
+Explain only what the next task needs. Then follow folder-files for files, folder-continue to save where the work stands or pick it up in another assistant, folder-memory for their instructions, notes and skills, folder-sharing for links, folder-artifacts for pages, folder-websites for websites, and folder-selling to sell. folder-on-this-mac, folder-claude-code, folder-cloudflare, folder-switching and folder-pro answer questions about the apps.

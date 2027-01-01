@@ -21,7 +21,7 @@ get_tuning has Standard (E A D G), Drop D and 5 Strings (B E A D G). An upright 
 - Pass the song's name as song and the artist as artist to get_chord_shapes, find_easiest_chords and get_strum_pattern, so each answer is about that song.
 - play_song with the song and the artist opens it in the player: its sections, its rhythm and its tempo.
 - The whole song: find_easiest_chords with instrument bass and every chord in the order played, up to 64. Give the chords section by section: verse, chorus, bridge.
-- Chords only, never lyrics. A line you build from the chords is a line that fits them; say it is not the record's own part.
+- Give chords and never lyrics. A line you build from the chords is a line that fits them; say it is not the record's own part.
 
 ## A bass line from the chords
 
@@ -33,4 +33,4 @@ get_tuning has Standard (E A D G), Drop D and 5 Strings (B E A D G). An upright 
 
 - A named rhythm with a tempo: get_strum_pattern with instrument bass, the pattern ("palm-muted eighths", "down up", "6/8") and the tempo; on bass it is the rhythm the plucking hand plays.
 - A click: start_metronome with the bpm and the meter; subdivision 3 for triplets, 2 for eighths.
-- Practise the line with start_metronome until each note lands on the click, then raise the bpm by 5.
+- Practice the line with start_metronome until each note lands on the click, then raise the bpm by 5.

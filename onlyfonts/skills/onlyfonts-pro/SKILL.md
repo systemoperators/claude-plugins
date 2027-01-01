@@ -25,6 +25,6 @@ In the app the Pro sheet opens only when a Pro step is tapped, and Settings has 
 
 ## In the chat
 
-Nothing here needs Pro or an account, so no tool refuses for it. Pro is bought and used in the app.
+Nothing here needs Pro. Only making a new font needs an account, and it costs credits, which are separate from Pro. Pro is bought and used in the app.
 
 Never quote a price: it differs by App Store country. The App Store link in onlyfonts-onboarding shows it.

@@ -22,7 +22,7 @@ The mandolin is tuned G D A E, like a violin, in pairs of strings. The 5-string 
 - Pass the song's name as song and the artist as artist to get_chord_shapes and find_easiest_chords, so each answer is about that song.
 - play_song with the song and the artist opens it in the player: its sections and its tempo.
 - The whole song: find_easiest_chords with instrument mandolin or banjo and every chord in the order played, up to 64. It tries a capo on every fret up to 7. On a 5-string banjo the capo does not reach the short fifth string: raise that string the same number of frets, or hook it under a fifth-string spike.
-- Chords only, never lyrics: the chords of each section and where they change, never the words.
+- Give the chords of each section and where they change, and never the words of the song.
 
 ## Chords
 

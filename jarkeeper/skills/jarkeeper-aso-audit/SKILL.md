@@ -1,11 +1,13 @@
 ---
 name: jarkeeper-aso-audit
-description: "An App Store listing audit with Jarkeeper: the name, subtitle, keyword field, description, screenshots and ratings checked against the App Store's limits and the app's own ranks, with one fix for each. Use when the person asks to audit or review their App Store listing, for an ASO audit, why their page does not convert, or what to fix first on their product page."
+description: "An App Store listing audit with Jarkeeper: the name, subtitle, keyword field, description, screenshots and ratings checked against the App Store's limits and the app's own ranks. It gives one fix for each. Use when the person asks to audit or review their App Store listing, for an ASO audit, why their page does not convert, or what to fix first on their product page."
 ---
 
 # Audit an App Store listing
 
-An audit ends in a short list: one fix per field, the strongest first, each with the number it should move. A fix that cannot be measured is a guess.
+An audit ends in a short list with one fix per field. The strongest comes first and each names the number it should move. A fix that cannot be measured is a guess.
+
+Judge only what was seen. Each finding quotes the words or the figure it rests on and names the country. A part nobody could read is "not assessed". Say what would show it. Do not guess and do not count it against the listing.
 
 ## Read the listing
 
@@ -15,12 +17,21 @@ An audit ends in a short list: one fix per field, the strongest first, each with
 
 ## Field by field
 
-- Name (30 characters): the most weight in search. The brand and the one word the app should rank for.
-- Subtitle (30 characters): the second most. No word the name already covers.
-- Keyword field (100 characters): single words, commas and no spaces, no word already in the name or subtitle (jarkeeper-keywords).
+- Name (30 characters): it carries the most weight in search. It holds the brand and the one word the app should rank for.
+- Subtitle (30 characters): it carries the second most. It repeats no word the name already covers.
+- Keyword field (100 characters): it holds single words with commas and no spaces. It repeats no word of the name or subtitle. check_keyword_field reads it once App Store Connect is connected; before that, ask the person for it (jarkeeper-keywords).
 - Description: App Store search does not read it, people and web crawlers do. The first sentence names the app and says what it does.
-- Screenshots: the first two are what most people see. The everyday thing a buyer recognises first, every slot filled on the main device, each language with its own set (jarkeeper-screenshots).
+- Screenshots: the tools give how many there are, not what they show. Ask the person for the pictures before judging them. The first two are what most people see. Put the everyday thing a buyer recognises first, fill every slot on the main device and give each language its own set (jarkeeper-screenshots).
 - Ratings: few ratings or an unanswered low one weighs on the page (jarkeeper-ratings).
+
+## The report
+
+1. One line that says whether search, the first look or the page itself loses people and which figure shows it.
+2. A table with a row per field. It says what is there now, whether that is good, to fix or not assessed, and the evidence.
+3. The three fixes to make first and the number each should move.
+4. What already works and should stay.
+
+No score out of 100: nothing in the App Store gives one.
 
 ## Making the fixes
 

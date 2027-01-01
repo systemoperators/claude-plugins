@@ -20,9 +20,9 @@ list_keywords gives the app's searches with their popularity and difficulty. Bef
 
 Some stores search two or more of an app's languages. The US searches English (U.S.) and Spanish (Mexico). Mexico and Latin America search Spanish (Mexico) and English (U.K.), Spain searches Spanish, Catalan and English (U.K.), and Canada English and French (Canada). So:
 
-- An app with an English (U.S.) listing gains a second field in the US with a Spanish (Mexico) one, in Spanish words people search.
+- An app with an English (U.S.) listing gains a second field in the US when it adds Spanish (Mexico). Write that field in Spanish words people search.
 - A word another of those languages already carries in that store is spent twice. list_localizations lists every language with its fields and says where a word is carried twice.
 
 ## Writing it
 
-The person changes the name, subtitle and keywords in App Store Connect; give them the finished words for each language, checked with check_keyword_field.
+The person changes the name, subtitle and keywords in App Store Connect. Check the finished words for each language with check_keyword_field and give them over.

@@ -22,7 +22,7 @@ The piano has no tuning, no capo and no strum here; everything else works.
 - Pass the song's name as song and the artist as artist to get_chord_shapes and find_easiest_chords, so each answer is about that song.
 - play_song with the song and the artist opens it in the player: its sections and its tempo.
 - The whole song: find_easiest_chords with instrument piano and every chord in the order played, up to 64. It picks the inversion of each chord that moves the right hand least, with the note for the left hand. Give the chords section by section: verse, chorus, bridge.
-- Chords only, never lyrics: the chords of each section and where they change, never the words.
+- Give the chords of each section and where they change, and never the words of the song.
 
 ## Chords
 

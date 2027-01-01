@@ -1,7 +1,7 @@
 {
   "name": "onlyfonts",
   "displayName": "OnlyFonts",
-  "version": "1.6.3",
+  "version": "1.7.0",
   "description": "Ask Claude for free fonts and icons for whatever you are making, and get the code to use them on a website. Ask for a font like a paid one and get the closest free fonts, each shown in your own words. Every font and icon is free for any project, commercial too, with no account. Claude finds them but cannot install a font: the free OnlyFonts app installs fonts on your Mac, iPhone and iPad.",
   "author": {
     "name": "system operator",

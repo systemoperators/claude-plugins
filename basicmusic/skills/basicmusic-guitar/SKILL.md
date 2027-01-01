@@ -23,7 +23,7 @@ get_tuning has Standard (E A D G B E), Drop D, Half Step Down, DADGAD, Open G, O
 - play_song with the song and the artist opens it in the player: its sections, its strum and its tempo.
 - The whole song: find_easiest_chords with every chord in the order played, repeats and all, up to 64. It tries a capo on every fret up to 7, swaps easier versions for hard chords (Fmaj7 for F, E7 for E), names the hardest change and the finger that stays down. Give the chords section by section: verse, chorus, bridge.
 - A song played a half step down: find_easiest_chords with tuned_down, or the tuning Half Step Down.
-- Chords only, never lyrics: the chords of each section and where they change, never the words.
+- Give the chords of each section and where they change, and never the words of the song.
 
 ## Chords
 
@@ -35,7 +35,7 @@ get_tuning has Standard (E A D G B E), Drop D, Half Step Down, DADGAD, Open G, O
 ## Strum, tempo and tuning
 
 - A named strum with a tempo ("folk strum at 100"): get_strum_pattern with the pattern, the tempo, their chords and instrument guitar. list_strum_patterns gives the patterns for a meter (4/4, 3/4, 6/8) or a level.
-- A click to practise with: start_metronome with the bpm and the meter; subdivision 3 for triplets, 2 for eighths.
+- A click to practice with: start_metronome with the bpm and the meter; subdivision 3 for triplets, 2 for eighths.
 - Tuning: get_tuning with the tuning they name.
 
 ## Keep it short

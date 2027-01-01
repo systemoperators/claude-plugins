@@ -32,4 +32,4 @@ Use this when someone has a shape and wants its name. People ask:
 
 - Easier ways to play it: get_chord_shapes with easy.
 - Why it fits in their song: explain_chords with the song's chords.
-- A song they name: pass the song's name as song and the artist as artist to get_chord_shapes and find_easiest_chords. Chords only, never lyrics.
+- A song they name: pass the song's name as song and the artist as artist to get_chord_shapes and find_easiest_chords. Give chords and never lyrics.

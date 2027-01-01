@@ -40,5 +40,5 @@ Use this when someone writes their own music. People ask:
 
 ## Keep it theirs
 
-- Chords only, never lyrics: the words are theirs to write.
+- Give chords and never lyrics. The words are theirs to write.
 - Two or three choices at most, each with what it feels like.

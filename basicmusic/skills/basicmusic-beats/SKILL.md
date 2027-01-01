@@ -1,6 +1,6 @@
 ---
 name: basicmusic-beats
-description: "Beats in the Basic Music app: a band of drums, bass and piano that plays your chords at your tempo, fourteen styles from pop and rock to bossa nova, lo-fi and trap, drum pads, a beat under your own songs, and what is free and what needs Pro. Use when the person wants a backing track, a drum beat to practise with, a band to play along with, a lo-fi or boom bap beat for their chords, or asks about Beats in Basic Music."
+description: "Beats in the Basic Music app: a band of drums, bass and piano that plays your chords at your tempo, fourteen styles from pop and rock to bossa nova, lo-fi and trap, drum pads, a beat under your own songs, and what is free and what needs Pro. Use when the person wants a backing track, a drum beat to practice with, a band to play along with, a lo-fi or boom bap beat for their chords, or asks about Beats in Basic Music."
 ---
 
 # Beats: a band that plays your chords
@@ -10,7 +10,7 @@ Beats gives the person something to play along with, in the Basic Music app on i
 ## How it works
 
 - Open the Beats tab and tap a style under Start Playing. It plays at once with its own chords and tempo.
-- Fourteen styles: Pop, Rock, Boom Bap, House, Techno, R&B, Funk, Reggae, Bossa Nova, Jazz Swing, Ballad 6/8, Waltz 3/4, Lo-Fi and Trap, straight or swung, at any tempo.
+- Fourteen styles: Pop, Rock, Boom Bap, House, Techno, R&B, Funk, Reggae, Bossa Nova, Jazz Swing, Ballad 6/8, Waltz 3/4, Lo-Fi and Trap. Each plays straight or swung at any tempo.
 - Your Chords shows the beat a bar at a time. Tap a bar to pick its chord: the key's chords first, Change Key, or Any Chord. Hold a bar to put two chords in it.
 - The drums play the style, the bass and piano play the chords. Each can be turned off: turn the piano off and play the chords yourself.
 - Edit the Drums changes each step; Drum Pads plays the drums by hand while the beat runs, or records a fill that snaps to the grid.

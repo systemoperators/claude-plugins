@@ -1,11 +1,11 @@
 ---
 name: basicmusic-practice-routine
-description: "A daily practice routine from the minutes someone has, with the Basic Music tools: on guitar or ukulele, tuning, a warm-up, one-minute chord changes, a strum and a song; on piano, a warm-up, chord changes and a song. Use when someone asks what to practise, how to get better at their instrument, or wants a routine for the minutes they have."
+description: "A daily practice routine from the minutes someone has, with the Basic Music tools: on guitar or ukulele, tuning, a warm-up, one-minute chord changes, a strum and a song; on piano, a warm-up, chord changes and a song. Use when someone asks what to practice, how to get better at their instrument, or wants a routine for the minutes they have."
 ---
 
 # A practice routine with Basic Music
 
-Use this when someone asks what to practise, how to get better at an instrument, or wants a routine for the minutes they have. For example: "what should I practise today on guitar", "I have 10 minutes a day for ukulele".
+Use this when someone asks what to practice, how to get better at an instrument, or wants a routine for the minutes they have. For example: "what should I practice today on guitar", "I have 10 minutes a day for ukulele".
 
 ## The day's minutes on guitar or ukulele, the way the Basic Music app plans them
 
@@ -31,5 +31,5 @@ get_tuning and get_strum_pattern have no piano, so a piano day has no tuning and
 ## Keep it honest
 
 - Short and every day beats long and once a week; say so.
-- Ask what they want to play: a song they love is the best reason to practise. Its chords go through find_easiest_chords with the song and the artist. Chords only, never lyrics.
+- Ask what they want to play: a song they love is the best reason to practice. Its chords go through find_easiest_chords with the song and the artist. Give chords and never lyrics.
 - The Basic Music app keeps the counts and the minutes; in the chat, the person keeps them.

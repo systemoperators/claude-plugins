@@ -5,7 +5,7 @@ description: "Basic Music for Mac: the tuner, metronome, chords, songs, practice
 
 # Basic Music on the Mac
 
-Basic Music for Mac is the same tuner, metronome and chord book as on iPhone and iPad, from the Mac App Store (link in basicmusic-onboarding). Every instrument and tuning is free, with no ads, no sign-in and no subscription, and it works offline.
+Basic Music for Mac is the same tuner, metronome and chord book as on iPhone and iPad, from the Mac App Store (link in basicmusic-onboarding). Every instrument and tuning is free and works offline. There are no ads, no sign-in and no subscription.
 
 ## Listening
 
@@ -18,10 +18,10 @@ The tuner and the metronome open in a small window from the menu bar, so the per
 
 ## The rest of the app
 
-- Chords: every chord for the instrument, piano too, with the easiest fingers. Type or paste a song's chords, or pick a song file and Basic Music hears its chords.
-- Songs to Start With: 20 songs old enough to belong to everyone, with words and chords.
+- Chords: every chord with its easiest fingers for the instrument, and for the piano too. Type or paste a song's chords, or pick a song file and Basic Music hears its chords.
+- Songs to Start With: 20 songs with words and chords that are old enough to belong to everyone.
 - A capo on any fret, a half step down, and Transpose to any key.
-- Listen to Me Play, Your Takes and Beats, as on the iPhone (basicmusic-listen-to-me, basicmusic-beats).
+- Listen to Me Play, Your Takes and Beats work as they do on the iPhone (basicmusic-listen-to-me and basicmusic-beats).
 
 ## Pro
 

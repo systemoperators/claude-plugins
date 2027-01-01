@@ -1,8 +1,8 @@
 {
   "name": "jarkeeper",
   "displayName": "Jarkeeper",
-  "version": "0.6.3",
-  "description": "Ask Claude how your App Store apps are doing: downloads, sales, subscriptions and reviews, and where each app ranks in App Store search, from Apple's own numbers. With Read and Track, Claude can also track a keyword or follow a competitor. It never sends anything to the App Store. It is free for your own apps: connect jarkeeper and sign in with Apple, then add your App Store Connect key at jarkeeper.com.",
+  "version": "0.7.1",
+  "description": "Ask Claude how your App Store apps are doing. It reads their downloads, sales, subscriptions and reviews and where each app ranks in App Store search. The numbers come from Apple's own reports. With Read and Track, Claude can also track a keyword or follow a competitor. It never sends anything to the App Store. One app is free, and every app is free until payments open. Connect Jarkeeper and sign in with Apple or Google, then add your App Store Connect key at jarkeeper.com.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"

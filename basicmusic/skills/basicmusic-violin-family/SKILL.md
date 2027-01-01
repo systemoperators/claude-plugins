@@ -28,7 +28,7 @@ These instruments have no frets, so Basic Music gives no chord shapes for them. 
 
 - play_song with the song and the artist opens it in the player: its sections and its tempo.
 - Its key and scale: explain_chords with its chords says the key; get_scale gives that key's notes. Say which open strings are in the scale.
-- Chords only, never lyrics.
+- Give chords and never lyrics.
 
 ## Scales and practice
 

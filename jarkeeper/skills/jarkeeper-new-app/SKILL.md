@@ -9,14 +9,14 @@ Some choices here cannot be undone, so they come first.
 
 ## Before the record
 
-- One bundle id for the iPhone and the Mac app, one record, so a purchase on one counts on the other. Extensions take it as a prefix.
+- Use one bundle id and one record for the iPhone and the Mac app, so that a purchase on one counts on the other. Extensions take it as a prefix.
 - The name: find_store_apps with the words shows apps already called that, and search_store shows who comes first for the word it should be found by. A name another app holds is refused when the record is made.
-- A record that has been through review stays in the account: it can be renamed or taken off sale, never deleted. So the names are checked before it is made.
+- A record that has been through review stays in the account: it can be renamed or taken off sale and cannot be deleted. So the names are checked before it is made.
 
-## The listing, in order
+## The listing in order
 
-1. Name (30 characters) and subtitle (30): the most weight in search.
-2. Keyword field (100 characters), single words, none already in the name or subtitle (jarkeeper-keywords).
+1. Name (30 characters) and subtitle (30): they carry the most weight in search.
+2. Keyword field (100 characters): single words that are not in the name or subtitle yet (jarkeeper-keywords).
 3. Category, price and availability.
 4. Description, promotional text, screenshots for the main device in every language, support and privacy policy links.
 5. App Privacy answers, the age rating questions and the content rights question. Apple refuses the submission while one is missing.

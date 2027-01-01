@@ -1,6 +1,6 @@
 ---
 name: basicmusic-listen-to-me
-description: "Listen to Me in the Basic Music app: a strummed chord named and drawn for your instrument, each chord of a song marked on time, late or missed as you play along, and Your Takes timing every stroke with three things to practise next. Free, heard on the device. Use when the person asks what chord they are playing by ear, for an app that hears their guitar or ukulele, how to check their timing, or about Listen to Me or Your Takes."
+description: "Listen to Me in the Basic Music app: a strummed chord named and drawn for your instrument, each chord of a song marked on time, late or missed as you play along, and Your Takes timing every stroke with three things to practice next. It is free, and the sound stays on the device. Use when the person asks what chord they are playing by ear, for an app that hears their guitar or ukulele, how to check their timing, or about Listen to Me or Your Takes."
 ---
 
 # Listen to Me and Your Takes
@@ -19,8 +19,8 @@ In a song's ⋯ menu, turn on Listen to Me, then start the song. The chords run 
 
 - Playing along with one of their own songs (typed, pasted or kept) records a take under the song. A song to start with keeps no take: copy it to their songs first.
 - A take shows each stroke against the beat, early or late, how many chord changes came in clean, and the change that held them up most.
-- Headphones are needed for the timing: through the speaker the click is in the recording.
-- A take ends with what to practise next: the hard change for one minute, the song's strum at its goal tempo, and the whole song a little slower. The strum is free; the one-minute change and the song's practice are Pro (basicmusic-pro).
+- Headphones are needed for the timing. Without them the click from the speaker is in the recording.
+- A take ends with what to practice next: the hard change for one minute, the song's strum at its goal tempo, and the whole song a little slower. The strum is free; the one-minute change and the song's practice are Pro (basicmusic-pro).
 
 ## Private
 
