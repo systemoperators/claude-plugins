@@ -1,6 +1,6 @@
 # Bookshelf
 
-Ask about your Kindle books, highlights and Goodreads.
+Claude reads your Kindle books, Apple Books and Goodreads.
 
 Try asking:
 - What should I read next from my Goodreads shelves?

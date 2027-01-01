@@ -1,8 +1,8 @@
 {
   "name": "bookshelf",
   "displayName": "Bookshelf",
-  "version": "1.2.0",
-  "description": "Ask about your Kindle books, highlights and Goodreads. Claude finds where a book says something, sums up a chapter without spoilers, brings back what you underlined and picks your next read. It also updates your Goodreads: shelves, stars, reviews and progress, and asks you before each change. Goodreads connects in a minute. Kindle and Apple Books come from the Borges app for Mac. Three free classics, Moby-Dick among them, work without an account.",
+  "version": "1.3.0",
+  "description": "Claude reads your Kindle books, Apple Books and Goodreads. Ask what a book says, sum up a chapter without spoilers, get back what you underlined and pick your next read. Claude writes your Goodreads reviews and updates your shelves, stars and progress, and it asks you before each change. The Borges app for Mac downloads the Kindle books you bought as PDF and EPUB and brings them to Claude. Goodreads connects in a minute. Three free classics, Moby-Dick among them, work without an account.",
   "author": {
     "name": "system operator",
     "url": "https://systemoperator.com"
@@ -19,9 +19,10 @@
     "Kindle",
     "Goodreads",
     "Apple Books",
+    "download Kindle books",
     "Kindle highlights",
     "book summary",
-    "book review",
+    "Goodreads review",
     "what to read next"
   ]
 }
