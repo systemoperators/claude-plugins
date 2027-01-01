@@ -13,7 +13,7 @@ The person can ask:
 
 ## The tools
 
-- list_apple_notes: The person asks for their recent, pinned or shared notes, the notes in a folder, or a person's notes.
+- list_apple_notes: The person asks for their recent, pinned or shared notes, the notes in a folder or of a person, or their notes by when they were created, edited or opened or by title.
 - create_apple_note: The person asks to save something as a new note: a title, plain text, or formatted markdown with headings, lists, checklists and tables.
 - append_to_apple_note: The person asks to add lines to the end of a note, or to today's note with ref @today. A line that is only a file, ![[/full/path/photo.jpg]], puts that picture, PDF or file there.
 - update_apple_note: The person asks to rename a note, replace its text, pin it, tag it or save its files to a folder. It also replaces a picture or file (change_file and with) and takes one out (remove_file). To put a picture, PDF or file between lines, send the text with a line that is only ![[/full/path/file]] where it goes, and keep every line fetch shows for what is already there.
